@@ -348,8 +348,8 @@
       "desc": "Plexii gives each task on your Mac or PC its own desk, with a five-minute start, focus timers and live body doubling.",
       "cat": "reviews",
       "need": [
-        "start",
         "focus",
+        "start",
         "free"
       ]
     },

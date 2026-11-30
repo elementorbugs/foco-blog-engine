@@ -232,7 +232,7 @@ async function rebuild({ live = false, quiet = false } = {}) {
   const needs = Object.entries(dir.needs || {});
   const needOrder = Object.keys(dir.needs || {});
   const main = c => { const i = needOrder.indexOf((c.need || []).filter(n => n !== 'free')[0]); return i < 0 ? 99 : i; };
-  rendered.sort((a, b) => main(a) - main(b)); // stable: keeps JSON order inside a need
+  rendered.sort((a, b) => main(a) - main(b) || (a.cat === 'lists' ? 0 : 1) - (b.cat === 'lists' ? 0 : 1)); // list guides lead each need; stable otherwise
   const tabs = [['all', 'All'], ...needs].map(([k, l], i) => `<button type="button" class="fa-tab" role="tab" data-cat="${k}" aria-selected="${i === 0}">${l}</button>`).join('');
   const cards = rendered.map(c => `<a class="fa-card" href="${SITE}/${c.slug}/" data-cats="${(c.need || []).join(' ')}"><img class="fa-img" src="${c.img}" alt="${esc(c.title)}" loading="lazy" width="768" height="403"/><span class="fa-body">${icons(c)}<span class="fa-tag">${dir.categories[c.cat] || 'Guide'}${c.cat !== 'lists' && (c.need || []).includes('free') ? ' · Free plan' : ''}</span><span class="fa-title">${esc(c.title)}</span><span class="fa-desc">${esc(c.desc)}</span><span class="fa-more">Read the guide →</span></span></a>`).join('');
   const block = `${START}<style>${CSS}${HERO_CSS}</style><h2 id="adhd-app-index" class="fa-h">Browse every ADHD app guide</h2><p class="fa-intro">Start with what you're struggling with. Each card opens a full review, comparison or guide.</p>${stats}<div class="fa-tabs" role="tablist" aria-label="Filter ADHD app guides by need">${tabs}</div><p class="fa-count">${rendered.length} guides</p><div class="fa-grid">${cards}</div><script>${JS}</script></div>`;
