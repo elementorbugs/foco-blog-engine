@@ -1126,7 +1126,7 @@
     "best-apps-for-adults-with-adhd"
   ],
   "needs": {
-    "start": "Can't get started",
+    "start": "Task paralysis",
     "focus": "Can't stay focused",
     "plan": "Planning and time",
     "habits": "Habits and routines",
