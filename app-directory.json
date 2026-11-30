@@ -1,7 +1,7 @@
 {
   "hostPostId": 1080,
   "hostSlug": "best-adhd-app",
-  "note": "Source of truth for the app directory on /best-adhd-app/. Only posts ABOUT APPS belong here (no printables, guides or coaches). Tabs are NEEDS (card.need, a list: the first is the main one; \"free\" = the app has a usable free plan per our own post). card.cat is the post TYPE shown as the small tag (reviews, compare, alternatives, lists). New cards get a need from NEED_HINTS in rebuild-app-directory.js; check it. Rebuild: node rebuild-app-directory.js --live. Icons: \"apps\" maps a key to its name + official App Store icon. A card shows card.apps, or the apps named in its title.",
+  "note": "Source of truth for the app directory on /best-adhd-app/. Only posts ABOUT APPS belong here (no printables, guides or coaches). Tabs are NEEDS (card.need, a list: the first is the main one; \"free\" in need = the app has a usable free plan per our own post; it only adds a \"Free plan\" tag, there is no Free tab (Adi, 2026-11-30)). card.cat is the post TYPE shown as the small tag (reviews, compare, alternatives, lists). New cards get a need from NEED_HINTS in rebuild-app-directory.js; check it. Rebuild: node rebuild-app-directory.js --live. Icons: \"apps\" maps a key to its name + official App Store icon. A card shows card.apps, or the apps named in its title.",
   "categories": {
     "reviews": "Review",
     "compare": "Comparison",
@@ -977,6 +977,7 @@
       "desc": "12 free ADHD apps by need, and where each free plan stops.",
       "cat": "lists",
       "need": [
+        "plan",
         "free"
       ]
     },
@@ -1127,12 +1128,11 @@
   ],
   "needs": {
     "start": "Task paralysis",
-    "focus": "Can't stay focused",
+    "focus": "Focus",
     "plan": "Planning and time",
     "habits": "Habits and routines",
     "calm": "Calm and coaching",
     "ai": "AI helpers",
-    "women": "Women and moms",
-    "free": "Free apps"
+    "women": "Women and moms"
   }
 }
