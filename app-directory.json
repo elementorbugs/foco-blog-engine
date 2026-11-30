@@ -1,14 +1,12 @@
 {
   "hostPostId": 1080,
   "hostSlug": "best-adhd-app",
-  "note": "Source of truth for the app directory on /best-adhd-app/. Only posts ABOUT APPS belong here (no printables, guides or coaches). One category per card. Rebuild: node rebuild-app-directory.js --live Icons: \"apps\" maps a key to its name + official App Store icon (uploaded to WP media). A card shows card.apps, or the apps named in its title.",
+  "note": "Source of truth for the app directory on /best-adhd-app/. Only posts ABOUT APPS belong here (no printables, guides or coaches). Tabs are NEEDS (card.need, a list: the first is the main one; \"free\" = the app has a usable free plan per our own post). card.cat is the post TYPE shown as the small tag (reviews, compare, alternatives, lists). New cards get a need from NEED_HINTS in rebuild-app-directory.js; check it. Rebuild: node rebuild-app-directory.js --live. Icons: \"apps\" maps a key to its name + official App Store icon. A card shows card.apps, or the apps named in its title.",
   "categories": {
-    "reviews": "Reviews",
-    "compare": "Comparisons",
-    "paralysis": "Task Paralysis",
-    "focus": "Focus and Productivity",
-    "women": "Women and Moms",
-    "alternatives": "Alternatives"
+    "reviews": "Review",
+    "compare": "Comparison",
+    "alternatives": "Alternatives",
+    "lists": "Guide"
   },
   "apps": {
     "aligned": {
@@ -290,385 +288,612 @@
       "slug": "mellow-flow-app-review",
       "title": "Mellow Flow App Review: Price, Refunds and Who It Fits",
       "desc": "Short answer: MellowFlow (also written Mellow Flow) is a web program of short lessons based on...",
-      "cat": "reviews"
+      "cat": "reviews",
+      "need": [
+        "calm"
+      ]
     },
     {
       "slug": "one-sec-app-review",
       "title": "one sec App Review: Does a Pause Beat a Blocker?",
       "desc": "one sec is a screen time app that adds a short pause, like a deep breath, before a distracting...",
-      "cat": "reviews"
+      "cat": "reviews",
+      "need": [
+        "focus",
+        "free"
+      ]
     },
     {
       "slug": "freedom-app-review",
       "title": "Freedom App Review: Block Every Device at Once",
       "desc": "Freedom is an app and website blocker that blocks distractions on your phone, tablet and...",
-      "cat": "reviews"
+      "cat": "reviews",
+      "need": [
+        "focus",
+        "free"
+      ]
     },
     {
       "slug": "elevate-app-review",
       "title": "Elevate App Review: Is Brain Training Worth It?",
       "desc": "Elevate is a brain training app with 40+ short games for reading, writing, speaking, memory...",
-      "cat": "reviews"
+      "cat": "reviews",
+      "need": [
+        "focus",
+        "free"
+      ]
     },
     {
       "slug": "sweepy-app-review",
       "title": "Sweepy App Review: Cleaning Schedule for ADHD Homes",
       "desc": "Sweepy is a home cleaning app for iPhone, iPad and Android that shows how dirty each room is,...",
-      "cat": "reviews"
+      "cat": "reviews",
+      "need": [
+        "habits",
+        "women"
+      ]
     },
     {
       "slug": "dubbii-review",
       "title": "Dubbii Review: Body Doubling App for ADHD Chores",
       "desc": "Dubbii is a body doubling app from ADHD Love for iPhone, iPad and Android.",
-      "cat": "reviews"
+      "cat": "reviews",
+      "need": [
+        "focus"
+      ]
     },
     {
       "slug": "plexii-review",
       "title": "Plexii Review: A Desktop Workspace With ADHD Focus Tools",
       "desc": "Plexii gives each task on your Mac or PC its own desk, with a five-minute start, focus timers and live body doubling.",
-      "cat": "reviews"
+      "cat": "reviews",
+      "need": [
+        "start",
+        "focus",
+        "free"
+      ]
     },
     {
       "slug": "appblock-review",
       "title": "AppBlock Review: Is the App Blocker Free and Safe?",
       "desc": "AppBlock blocks phone apps and sites by schedule, limit or location, with a Strict Mode that is hard to undo.",
-      "cat": "reviews"
+      "cat": "reviews",
+      "need": [
+        "focus",
+        "free"
+      ]
     },
     {
       "slug": "flow-club-review",
       "title": "Flow Club Review: Body Doubling Sessions for ADHD",
       "desc": "Flow Club is a paid virtual coworking service where small groups work together on video.",
-      "cat": "reviews"
+      "cat": "reviews",
+      "need": [
+        "focus"
+      ]
     },
     {
       "slug": "things-3-review",
       "title": "Things 3 Review: Price, Pros and Cons for ADHD",
       "desc": "Things 3 is a to-do app for Apple devices only, bought once per device type with no...",
-      "cat": "reviews"
+      "cat": "reviews",
+      "need": [
+        "plan"
+      ]
     },
     {
       "slug": "brainway-app-review",
       "title": "Brainway App Review: Price, Pros, Cons and ADHD Fit",
       "desc": "Brainway is a subscription app that charts how your habits, sleep and mood line up with...",
-      "cat": "reviews"
+      "cat": "reviews",
+      "need": [
+        "habits"
+      ]
     },
     {
       "slug": "habitify-review",
       "title": "Habitify Review: Habit Tracker App Pros, Cons and Price",
       "desc": "Habitify is a habit tracker app for iPhone, iPad, Mac, Apple Watch and Android that logs...",
-      "cat": "reviews"
+      "cat": "reviews",
+      "need": [
+        "habits",
+        "free"
+      ]
     },
     {
       "slug": "cold-turkey-blocker-review",
       "title": "Cold Turkey Blocker Review: Strict Blocking for ADHD",
       "desc": "Cold Turkey Blocker is a Windows and Mac app that blocks websites, apps or your whole...",
-      "cat": "reviews"
+      "cat": "reviews",
+      "need": [
+        "focus",
+        "free"
+      ]
     },
     {
       "slug": "pomofocus-app-review",
       "title": "Pomofocus App Review: A Free Pomodoro Timer for ADHD?",
       "desc": "A free Pomodoro timer in your browser, with no official phone app. What it does, what Premium costs, and who it suits.",
-      "cat": "reviews"
+      "cat": "reviews",
+      "need": [
+        "focus",
+        "free"
+      ]
     },
     {
       "slug": "joon-app-review",
       "title": "Joon App Review: The ADHD Chore Game for Kids",
       "desc": "Joon is a chore app for kids ages 6 to 12 with ADHD: parents assign tasks, and...",
-      "cat": "reviews"
+      "cat": "reviews",
+      "need": [
+        "habits",
+        "women",
+        "free"
+      ]
     },
     {
       "slug": "reclaim-ai-review",
       "title": "Reclaim AI Review: Is It Worth It for ADHD?",
       "desc": "Reclaim AI is a calendar tool that books your tasks, habits, focus time and breaks around your...",
-      "cat": "reviews"
+      "cat": "reviews",
+      "need": [
+        "plan",
+        "ai",
+        "free"
+      ]
     },
     {
       "slug": "sunsama-review",
       "title": "Sunsama Review: Is the Daily Planner Worth It for ADHD?",
       "desc": "Sunsama is a paid daily planner that walks you through planning each morning, pulls tasks from...",
-      "cat": "reviews"
+      "cat": "reviews",
+      "need": [
+        "plan"
+      ]
     },
     {
       "slug": "recordo-app-review",
       "title": "Recordo App Review: An AI ADHD Planner With Chat Coaches",
       "desc": "Recordo is an ADHD planner where you talk or type your thoughts into a chat, and AI turns them...",
-      "cat": "reviews"
+      "cat": "reviews",
+      "need": [
+        "plan",
+        "ai"
+      ]
     },
     {
       "slug": "liven-app-review",
       "title": "Liven App Review 2026: Is It Legit? Cost, Quiz, Cancel",
-      "desc": "Updated November 3, 2026 · Prices and ratings checked today · Not tested hands-on, based on...",
-      "cat": "reviews"
+      "desc": "A quiz-led self-help program: cost, how to cancel, and ADHD fit.",
+      "cat": "reviews",
+      "need": [
+        "calm"
+      ]
     },
     {
       "slug": "bepresent-app-review",
       "title": "BePresent App Review 2026: Is It Free, Safe, Worth It?",
-      "desc": "Updated November 3, 2026 · Prices and ratings checked today · Not tested hands-on, based on...",
-      "cat": "reviews"
+      "desc": "A screen time blocker: is it free, is it safe, and does it help with ADHD?",
+      "cat": "reviews",
+      "need": [
+        "focus"
+      ]
     },
     {
       "slug": "clarify-app-review",
       "title": "Clarify App Review 2026: Is It Good for ADHD? Cost, Cancel",
-      "desc": "Updated November 3, 2026 · Prices and ratings checked today · Not tested hands-on, based on...",
-      "cat": "reviews"
+      "desc": "The Fabulous team's focus app: real prices, how to cancel, ADHD fit.",
+      "cat": "reviews",
+      "need": [
+        "habits"
+      ]
     },
     {
       "slug": "habitica-review",
       "title": "Habitica Review 2026: Is the Habit Tracker Good for ADHD?",
-      "desc": "Updated November 3, 2026 · Prices and ratings checked today · Not tested hands-on, based on...",
-      "cat": "reviews"
+      "desc": "A free habit tracker that plays like a game, with real stakes.",
+      "cat": "reviews",
+      "need": [
+        "habits",
+        "free"
+      ]
     },
     {
       "slug": "wisey-app-review",
       "title": "Wisey App Review: Is It Legit or a Scam?",
-      "desc": "Updated November 3, 2026 · Prices and ratings checked today · Not tested hands-on, based on...",
-      "cat": "reviews"
+      "desc": "An ADHD quiz app: real prices, how to cancel, and whether it's legit.",
+      "cat": "reviews",
+      "need": [
+        "calm"
+      ]
     },
     {
       "slug": "structured-app-review",
       "title": "Structured App Review: Is It Worth It for ADHD?",
-      "desc": "Updated November 3, 2026 · Prices and ratings checked today · Not tested hands-on, based on...",
-      "cat": "reviews"
+      "desc": "A visual timeline for your day: what's free and what Pro adds.",
+      "cat": "reviews",
+      "need": [
+        "plan",
+        "free"
+      ]
     },
     {
       "slug": "tiimo-app-review",
       "title": "Tiimo App Review: Is It Worth It for ADHD?",
-      "desc": "Updated November 3, 2026 · Prices and ratings checked today · Not tested hands-on, based on...",
-      "cat": "reviews"
+      "desc": "A calm visual planner: what the free version does, and where it stops.",
+      "cat": "reviews",
+      "need": [
+        "plan",
+        "free"
+      ]
     },
     {
       "slug": "chillio-app-review",
       "title": "Chillio App Review: Is It Legit for ADHD?",
-      "desc": "Updated November 2, 2026 · Prices and ratings checked today · Not tested hands-on, based on...",
-      "cat": "reviews"
+      "desc": "The cat planner: real prices, add-ons, and how to cancel or get a refund.",
+      "cat": "reviews",
+      "need": [
+        "calm"
+      ]
     },
     {
       "slug": "brain-fm-review",
       "title": "Brain.fm Review: Is It Worth $99.99 for ADHD?",
-      "desc": "Updated October 29, 2026 · Prices and ratings checked today · Not tested hands-on, based on...",
-      "cat": "reviews"
+      "desc": "Focus music: what it costs and what its ADHD study found.",
+      "cat": "reviews",
+      "need": [
+        "focus"
+      ]
     },
     {
       "slug": "brainrot-app-review",
       "title": "Brainrot App Review: Is It Free, and Does It Work?",
-      "desc": "Updated October 29, 2026 · Prices and ratings checked today · Not tested hands-on, based on...",
-      "cat": "reviews"
+      "desc": "A doomscroll blocker: is it free, and do users say it works?",
+      "cat": "reviews",
+      "need": [
+        "focus"
+      ]
     },
     {
       "slug": "endel-app-review",
       "title": "Endel App Review: Is Endel Worth It for ADHD?",
-      "desc": "Updated October 29, 2026 · Prices and ratings checked today · Not tested hands-on, based on...",
-      "cat": "reviews"
+      "desc": "Soundscapes for focus and sleep: prices and what its study shows.",
+      "cat": "reviews",
+      "need": [
+        "focus",
+        "calm"
+      ]
     },
     {
       "slug": "fabulous-app-review",
       "title": "Fabulous App Review: Is It Worth It for ADHD?",
-      "desc": "Updated October 29, 2026 · Prices and ratings checked today · Not tested hands-on, based on...",
-      "cat": "reviews"
+      "desc": "A guided routine coach: what Premium costs and simpler options.",
+      "cat": "reviews",
+      "need": [
+        "habits"
+      ]
     },
     {
       "slug": "focusmate-review",
       "title": "Focusmate Review: Is It Worth It for ADHD?",
-      "desc": "Updated October 29, 2026 · Prices checked today · Not tested hands-on, based on Focusmate's...",
-      "cat": "reviews"
+      "desc": "Video body doubling with one partner: free plan, Plus, and ADHD fit.",
+      "cat": "reviews",
+      "need": [
+        "focus",
+        "free"
+      ]
     },
     {
       "slug": "screenzen-review",
       "title": "ScreenZen Review: Is the Free App Blocker Worth It?",
-      "desc": "Updated October 29, 2026 · Prices and ratings checked today · Not tested hands-on, based on...",
-      "cat": "reviews"
+      "desc": "A free, donation-funded app blocker: is it safe, and how it compares.",
+      "cat": "reviews",
+      "need": [
+        "focus",
+        "free"
+      ]
     },
     {
       "slug": "bloom-app-blocker-review",
       "title": "Bloom App Blocker Review: Is the $39 Card Worth It?",
-      "desc": "Updated October 29, 2026 · Prices and ratings checked today · Not tested hands-on, based on...",
-      "cat": "reviews"
+      "desc": "A tap-to-unlock blocker card with no subscription. Is it worth it?",
+      "cat": "reviews",
+      "need": [
+        "focus"
+      ]
     },
     {
       "slug": "opal-app-review",
       "title": "Opal App Review: Is It Worth $99.99 a Year for ADHD?",
       "desc": "Opal is a screen time app that blocks the apps and sites you choose on a...",
-      "cat": "reviews"
+      "cat": "reviews",
+      "need": [
+        "focus",
+        "free"
+      ]
     },
     {
       "slug": "brick-app-review",
       "title": "Brick App Review: Does the Phone Blocker Help ADHD?",
       "desc": "Brick is a $59 magnetic puck that locks the apps you choose until you tap your...",
-      "cat": "reviews"
+      "cat": "reviews",
+      "need": [
+        "focus"
+      ]
     },
     {
       "slug": "focus-friend-app-review",
       "title": "Focus Friend by Hank Green: Honest App Review",
       "desc": "Focus Friend is a cozy focus timer from Hank Green and Honey B Games.",
-      "cat": "reviews"
+      "cat": "reviews",
+      "need": [
+        "focus"
+      ]
     },
     {
       "slug": "saner-ai-review",
       "title": "Saner.AI Review",
       "desc": "The AI assistant for scattered notes, email and Slack: who it fits, where it stops.",
-      "cat": "reviews"
+      "cat": "reviews",
+      "need": [
+        "ai",
+        "free"
+      ]
     },
     {
       "slug": "finch-app-review",
       "title": "Finch App Review",
       "desc": "The self-care pet app: tiny goals, no penalty, and its limits.",
-      "cat": "reviews"
+      "cat": "reviews",
+      "need": [
+        "habits",
+        "calm",
+        "free"
+      ]
     },
     {
       "slug": "mindflow-ai-review",
       "title": "Mindflow AI Review",
       "desc": "The voice-first AI coach for ADHD, reviewed.",
-      "cat": "reviews"
+      "cat": "reviews",
+      "need": [
+        "calm",
+        "ai"
+      ]
     },
     {
       "slug": "llama-life-review",
       "title": "Llama Life Review",
       "desc": "A countdown on every task: who it fits, where it stops.",
-      "cat": "reviews"
+      "cat": "reviews",
+      "need": [
+        "start",
+        "focus"
+      ]
     },
     {
       "slug": "routinery-app-review",
       "title": "Routinery App Review",
       "desc": "Routines as timed steps with a voice guide: who it fits, where it stops.",
-      "cat": "reviews"
+      "cat": "reviews",
+      "need": [
+        "habits",
+        "free"
+      ]
     },
     {
       "slug": "numo-app-review",
       "title": "Numo App Review",
       "desc": "The ADHD community app: Squads, points and lessons, reviewed.",
-      "cat": "reviews"
+      "cat": "reviews",
+      "need": [
+        "calm"
+      ]
     },
     {
       "slug": "forest-app-for-adhd",
       "title": "Forest App for ADHD",
       "desc": "Does the tree timer help you start? Plus 3 alternatives.",
-      "cat": "reviews"
+      "cat": "reviews",
+      "need": [
+        "focus",
+        "free"
+      ]
     },
     {
       "slug": "ellie-planner-review",
       "title": "Ellie Planner Review",
       "desc": "Brain dump, then time-block your day: who it fits, where it stops.",
-      "cat": "reviews"
+      "cat": "reviews",
+      "need": [
+        "plan",
+        "free"
+      ]
     },
     {
       "slug": "inflow-review",
       "title": "Inflow Review",
       "desc": "CBT-based lessons and coaching for ADHD, reviewed.",
-      "cat": "reviews"
+      "cat": "reviews",
+      "need": [
+        "calm"
+      ]
     },
     {
       "slug": "aligned-app-review",
       "title": "Aligned App Review",
       "desc": "The AI coach you talk to: what it does well, where it stops.",
-      "cat": "reviews"
+      "cat": "reviews",
+      "need": [
+        "calm",
+        "ai"
+      ]
     },
     {
       "slug": "routineflow-review",
       "title": "RoutineFlow Review: Is the ADHD Routine App Worth It?",
       "desc": "Routines as a chain of timed steps, built for ADHD mornings and evenings.",
-      "cat": "reviews"
+      "cat": "reviews",
+      "need": [
+        "habits",
+        "free"
+      ]
     },
     {
       "slug": "forest-vs-flora",
       "title": "Forest vs Flora",
       "desc": "Same grow-a-tree timer: Forest for app blocking and stats, Flora for friends, to-dos and habits.",
-      "cat": "compare"
+      "cat": "compare",
+      "need": [
+        "focus"
+      ]
     },
     {
       "slug": "todoist-vs-notion",
       "title": "Todoist vs Notion for ADHD",
       "desc": "A ready-made task list with fast capture, or a blank workspace you build yourself.",
-      "cat": "compare"
+      "cat": "compare",
+      "need": [
+        "plan"
+      ]
     },
     {
       "slug": "todoist-vs-trello",
       "title": "Todoist vs Trello for ADHD",
       "desc": "A fast list with reminders and repeats, or a visual board of cards you drag.",
-      "cat": "compare"
+      "cat": "compare",
+      "need": [
+        "plan"
+      ]
     },
     {
       "slug": "goblin-tools-vs-chatgpt",
       "title": "Goblin Tools vs ChatGPT for ADHD Task Breakdown",
       "desc": "Instant steps with zero setup, or an AI assistant that knows your situation.",
-      "cat": "compare"
+      "cat": "compare",
+      "need": [
+        "start",
+        "ai",
+        "free"
+      ]
     },
     {
       "slug": "structured-vs-todoist",
       "title": "Structured vs Todoist for ADHD: Which Planner Fits?",
       "desc": "A visual timeline for time blindness, or fast capture and a list for every project.",
-      "cat": "compare"
+      "cat": "compare",
+      "need": [
+        "plan"
+      ]
     },
     {
       "slug": "finch-vs-habitica",
       "title": "Finch vs Habitica for ADHD: Which Habit App Fits?",
       "desc": "Gentle self-care with no penalty, or habits that play like a game with real stakes.",
-      "cat": "compare"
+      "cat": "compare",
+      "need": [
+        "habits",
+        "free"
+      ]
     },
     {
       "slug": "tiimo-vs-structured",
       "title": "Tiimo vs Structured",
       "desc": "Two visual day planners compared for ADHD.",
-      "cat": "compare"
+      "cat": "compare",
+      "need": [
+        "plan"
+      ]
     },
     {
       "slug": "foco-vs-tiimo",
       "title": "FOCO vs Tiimo",
       "desc": "Visual day planning vs starting one stuck task.",
-      "cat": "compare"
+      "cat": "compare",
+      "need": [
+        "plan"
+      ]
     },
     {
       "slug": "foco-vs-goblin-tools",
       "title": "FOCO vs Goblin Tools",
       "desc": "Two task breakdown apps, head to head.",
-      "cat": "compare"
+      "cat": "compare",
+      "need": [
+        "start",
+        "ai"
+      ]
     },
     {
       "slug": "goblin-tools-vs-tiimo",
       "title": "Goblin Tools vs Tiimo",
       "desc": "Free breakdown tool vs visual planner.",
-      "cat": "compare"
+      "cat": "compare",
+      "need": [
+        "plan"
+      ]
     },
     {
       "slug": "foco-vs-inflow",
       "title": "FOCO vs Inflow",
       "desc": "Learning about ADHD vs getting a task started.",
-      "cat": "compare"
+      "cat": "compare",
+      "need": [
+        "start",
+        "calm"
+      ]
     },
     {
       "slug": "foco-vs-amazing-marvin",
       "title": "FOCO vs Amazing Marvin",
       "desc": "A deep custom system vs a fast way to start.",
-      "cat": "compare"
+      "cat": "compare",
+      "need": [
+        "start",
+        "plan"
+      ]
     },
     {
       "slug": "tiimo-vs-ticktick",
       "title": "Tiimo vs TickTick for ADHD: Which One Fits Your Brain?",
       "desc": "A calm, visual day or one system for tasks, calendar and habits.",
-      "cat": "compare"
+      "cat": "compare",
+      "need": [
+        "plan"
+      ]
     },
     {
       "slug": "tiimo-vs-todoist",
       "title": "Tiimo vs Todoist for ADHD: Which One Fits Your Brain?",
       "desc": "A visual day plan or a fast, flexible task list.",
-      "cat": "compare"
+      "cat": "compare",
+      "need": [
+        "plan"
+      ]
     },
     {
       "slug": "ticktick-vs-structured",
       "title": "TickTick vs Structured for ADHD: Which Planner Fits?",
       "desc": "One app for everything or a simple visual timeline for your day.",
-      "cat": "compare"
+      "cat": "compare",
+      "need": [
+        "plan"
+      ]
     },
     {
       "slug": "todoist-vs-ticktick",
       "title": "Todoist vs TickTick",
       "desc": "Fast capture or an all-in-one toolkit: which fits an ADHD brain.",
-      "cat": "compare"
+      "cat": "compare",
+      "need": [
+        "plan"
+      ]
     },
     {
       "slug": "best-apps-for-adhd-task-paralysis",
       "title": "10 Best Apps for ADHD Task Paralysis",
       "desc": "The apps that help most when you know what to do and still can't start.",
-      "cat": "paralysis",
+      "cat": "lists",
       "apps": [
         "foco",
         "goblin-tools",
@@ -679,19 +904,26 @@
         "sunsama",
         "todoist",
         "habitica"
+      ],
+      "need": [
+        "start"
       ]
     },
     {
       "slug": "ai-task-breakdown",
       "title": "AI Task Breakdown",
       "desc": "How AI shrinks a task you're dreading into first steps.",
-      "cat": "paralysis"
+      "cat": "lists",
+      "need": [
+        "start",
+        "ai"
+      ]
     },
     {
       "slug": "best-adhd-planner",
       "title": "9 Best ADHD Planner Apps",
       "desc": "FOCO, Tiimo, Structured, TickTick, Reclaim AI and more, with real prices.",
-      "cat": "focus",
+      "cat": "lists",
       "apps": [
         "foco",
         "tiimo",
@@ -700,116 +932,207 @@
         "sunsama",
         "reclaim",
         "motion"
+      ],
+      "need": [
+        "plan"
       ]
     },
     {
       "slug": "best-productivity-apps-for-adhd",
       "title": "Best Productivity Apps for ADHD",
       "desc": "8 work and focus tools that suit ADHD brains.",
-      "cat": "focus",
+      "cat": "lists",
       "apps": [
         "foco",
         "goblin-tools",
         "tiimo",
         "sunsama",
         "ticktick"
+      ],
+      "need": [
+        "focus"
       ]
     },
     {
       "slug": "why-you-keep-abandoning-adhd-planner-apps",
       "title": "Why You Keep Abandoning Planner Apps",
       "desc": "The novelty loop, and what makes an app actually stick.",
-      "cat": "focus"
+      "cat": "lists",
+      "need": [
+        "plan"
+      ]
     },
     {
       "slug": "adhd-task-apps-for-freelancers",
       "title": "ADHD Task Apps for Freelancers",
       "desc": "Setups that work without a boss or fixed hours.",
-      "cat": "focus"
+      "cat": "lists",
+      "need": [
+        "plan"
+      ]
     },
     {
       "slug": "best-free-adhd-apps",
       "title": "Best Free ADHD Apps in 2026: 12 Picks by Need",
       "desc": "12 free ADHD apps by need, and where each free plan stops.",
-      "cat": "focus"
+      "cat": "lists",
+      "need": [
+        "free"
+      ]
     },
     {
       "slug": "best-ai-calendar-apps-for-adhd",
       "title": "10 Best AI Calendar Apps for ADHD",
       "desc": "10 AI calendars that plan and reschedule your day.",
-      "cat": "focus"
+      "cat": "lists",
+      "need": [
+        "plan",
+        "ai"
+      ]
     },
     {
       "slug": "best-adhd-apps-for-adult-women",
       "title": "Best ADHD Apps for Women",
       "desc": "Apps for mental load and late-diagnosis ADHD.",
-      "cat": "women",
+      "cat": "lists",
       "apps": [
         "foco",
         "goblin-tools",
         "inflow",
         "habitica",
         "todoist"
+      ],
+      "need": [
+        "women"
       ]
     },
     {
       "slug": "family-calendar-apps-for-adhd-moms",
       "title": "Family Calendar Apps for ADHD Moms",
       "desc": "10 shared calendars that carry the family load.",
-      "cat": "women"
+      "cat": "lists",
+      "need": [
+        "plan",
+        "women"
+      ]
     },
     {
       "slug": "structured-app-alternative",
       "title": "Structured Alternatives",
       "desc": "7 alternatives to Structured, including free ones.",
-      "cat": "alternatives"
+      "cat": "alternatives",
+      "need": [
+        "plan"
+      ]
     },
     {
       "slug": "tiimo-alternative",
       "title": "Tiimo Alternative",
       "desc": "An ADHD app built for starting, not just scheduling.",
-      "cat": "alternatives"
+      "cat": "alternatives",
+      "need": [
+        "start",
+        "plan"
+      ]
     },
     {
       "slug": "goblin-tools-alternative",
       "title": "Goblin Tools Alternatives",
       "desc": "6 task breakdown apps compared, with screenshots.",
-      "cat": "alternatives"
+      "cat": "alternatives",
+      "need": [
+        "start",
+        "ai"
+      ]
     },
     {
       "slug": "todoist-alternatives",
       "title": "Todoist Alternatives",
       "desc": "When a plain to-do list keeps failing you.",
-      "cat": "alternatives"
+      "cat": "alternatives",
+      "need": [
+        "plan"
+      ]
     },
     {
       "slug": "ticktick-alternative",
       "title": "TickTick Alternative",
       "desc": "An ADHD app for actually starting the task.",
-      "cat": "alternatives"
+      "cat": "alternatives",
+      "need": [
+        "start",
+        "plan"
+      ]
     },
     {
       "slug": "motion-app-alternative",
       "title": "Motion Alternative",
       "desc": "When auto-scheduling still leaves you stuck.",
-      "cat": "alternatives"
+      "cat": "alternatives",
+      "need": [
+        "start",
+        "plan"
+      ]
     },
     {
       "slug": "sunsama-alternative",
       "title": "Sunsama Alternatives",
       "desc": "9 daily-planning apps compared for ADHD.",
-      "cat": "alternatives"
+      "cat": "alternatives",
+      "need": [
+        "plan"
+      ]
     },
     {
       "slug": "habitica-alternative",
       "title": "Habitica Alternative",
       "desc": "An ADHD app without the penalty for missed days.",
-      "cat": "alternatives"
+      "cat": "alternatives",
+      "need": [
+        "habits"
+      ]
+    },
+    {
+      "slug": "best-app-blocker-apps",
+      "title": "Best App Blocker Apps for ADHD: 8 Picks Compared",
+      "desc": "App blockers ranked by how hard they are to switch off.",
+      "cat": "lists",
+      "need": [
+        "focus"
+      ]
+    },
+    {
+      "slug": "best-procrastination-apps",
+      "title": "Best Procrastination Apps: 12 Picks Compared",
+      "desc": "Apps for the task you keep putting off.",
+      "cat": "lists",
+      "need": [
+        "start"
+      ]
+    },
+    {
+      "slug": "adhd-cleaning-apps",
+      "title": "Best ADHD Cleaning Apps: 9 Picks Compared",
+      "desc": "Apps that turn a messy home into small, doable chores.",
+      "cat": "lists",
+      "need": [
+        "habits"
+      ]
     }
   ],
   "discoverCategory": "app-reviews-comparisons",
   "ignore": [
     "todoist-alternative-for-adhd",
     "best-apps-for-adults-with-adhd"
-  ]
+  ],
+  "needs": {
+    "start": "Can't get started",
+    "focus": "Can't stay focused",
+    "plan": "Planning and time",
+    "habits": "Habits and routines",
+    "calm": "Calm and coaching",
+    "ai": "AI helpers",
+    "women": "Women and moms",
+    "free": "Free apps"
+  }
 }

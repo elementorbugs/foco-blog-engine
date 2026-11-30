@@ -18,7 +18,7 @@ const DIR_FILE = path.join(__dirname, 'app-directory.json');
 // Bump STYLE_V on every CSS/markup change. It goes into the live block, and a copy of this script older than the
 // live block refuses to push (an old checkout or worktree once overwrote the mobile fix). Copies from before data-v
 // look for the bare opening tag, no longer find it, and stop.
-const STYLE_V = 2;
+const STYLE_V = 3;
 const START = `<div class="foco-appdex" id="foco-appdex" data-v="${STYLE_V}">`;
 const START_RE = /<div class="foco-appdex" id="foco-appdex"(?: data-v="(\d+)")?>/;
 const END = '</div><!-- /wp:html -->';
@@ -74,11 +74,34 @@ function autoCategory(slug, title = '') {
 }
 
 // Adds or updates a card. Returns the card. Throws on an unknown category.
+// Tabs are needs (dir.needs); card.cat is the post type shown as the tag. A need key passed as the
+// category (create-post.js --directory=focus, or the old paralysis/women) makes a "lists" card with that need.
+const LEGACY_NEED = { paralysis: 'start', women: 'women' };
+// Need guessed from the slug + title + desc when a card arrives without one (daily discover, create-post).
+// First match is the main need. Check the result: a card with no need shows only under "All".
+const NEED_HINTS = [
+  ['start', /paralysis|procrastinat|can.?t start|task breakdown|break(s|ing)? (down|tasks)|goblin|get started|starting/i],
+  ['focus', /block|screen time|doomscroll|focus|pomodoro|timer|body doubl|cowork|distract|noise|music|soundscape/i],
+  ['plan', /planner|plan |calendar|schedul|time.?block|to-?do|task (list|app|manager)|todoist|ticktick|notion|visual day/i],
+  ['habits', /habit|routine|chore|clean|streak/i],
+  ['calm', /anxiety|mood|calm|stress|self-help|self care|self-care|lessons|cbt|coach|therapy|meditat/i],
+  ['ai', /ai|chatgpt|assistant/i],
+  ['women', /moms?|mother|women|parent|kids|family/i],
+];
+function guessNeeds(card) {
+  const text = [card.slug.replace(/-/g, ' '), card.title, card.desc].join(' ');
+  return NEED_HINTS.filter(([, re]) => re.test(text)).map(([k]) => k).slice(0, 2);
+}
+
 function addCard({ slug, cat, title, desc }) {
   const dir = readDir();
-  if (!dir.categories[cat]) throw new Error(`unknown category "${cat}" (use: ${Object.keys(dir.categories).join(', ')})`);
+  let need = null;
+  if (LEGACY_NEED[cat] || (dir.needs && dir.needs[cat] && !dir.categories[cat])) { need = [LEGACY_NEED[cat] || cat]; cat = 'lists'; }
+  if (!dir.categories[cat]) throw new Error(`unknown category "${cat}" (use a type: ${Object.keys(dir.categories).join(', ')}, or a need: ${Object.keys(dir.needs || {}).join(', ')})`);
   const existing = dir.cards.find(c => c.slug === slug);
   const card = { slug, title: title || (existing && existing.title) || slug, desc: desc || (existing && existing.desc) || '', cat };
+  card.need = need || (existing && existing.need && existing.need.length ? existing.need : guessNeeds(card));
+  if (!card.need.length) console.warn(`  directory: no need found for ${slug}; set "need" in app-directory.json or it shows only under All`);
   if (existing) Object.assign(existing, card);
   else {
     // keep cards grouped by category, in category order, newest first inside a category
@@ -205,15 +228,19 @@ async function rebuild({ live = false, quiet = false } = {}) {
   };
   const covered = new Set(rendered.flatMap(appsOf));
   const updated = new Date().toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
-  const stats = `<ul class="fa-stats"><li class="fa-stat"><b>${rendered.length}</b>app guides</li><li class="fa-stat"><b>${covered.size}+</b>apps covered</li><li class="fa-stat"><b>${Object.keys(dir.categories).length}</b>categories</li><li class="fa-stat"><b>${updated}</b>last updated</li></ul>`;
-  const cats = Object.entries(dir.categories);
-  const tabs = [['all', 'All'], ...cats].map(([k, l], i) => `<button type="button" class="fa-tab" role="tab" data-cat="${k}" aria-selected="${i === 0}">${l}</button>`).join('');
-  const cards = rendered.map(c => `<a class="fa-card" href="${SITE}/${c.slug}/" data-cats="${c.cat}"><img class="fa-img" src="${c.img}" alt="${esc(c.title)}" loading="lazy" width="768" height="403"/><span class="fa-body">${icons(c)}<span class="fa-tag">${dir.categories[c.cat]}</span><span class="fa-title">${esc(c.title)}</span><span class="fa-desc">${esc(c.desc)}</span><span class="fa-more">Read the guide →</span></span></a>`).join('');
-  const block = `${START}<style>${CSS}${HERO_CSS}</style><h2 id="adhd-app-index" class="fa-h">Browse every ADHD app guide</h2><p class="fa-intro">Reviews, comparisons and alternatives, plus guides by problem. Each card opens the full guide.</p>${stats}<div class="fa-tabs" role="tablist" aria-label="Filter ADHD app guides">${tabs}</div><p class="fa-count">${rendered.length} guides</p><div class="fa-grid">${cards}</div><script>${JS}</script></div>`;
+  const stats = `<ul class="fa-stats"><li class="fa-stat"><b>${rendered.length}</b>app guides</li><li class="fa-stat"><b>${covered.size}+</b>apps covered</li><li class="fa-stat"><b>${Object.keys(dir.needs || {}).length}</b>categories</li><li class="fa-stat"><b>${updated}</b>last updated</li></ul>`;
+  const needs = Object.entries(dir.needs || {});
+  const needOrder = Object.keys(dir.needs || {});
+  const main = c => { const i = needOrder.indexOf((c.need || []).filter(n => n !== 'free')[0]); return i < 0 ? 99 : i; };
+  rendered.sort((a, b) => main(a) - main(b)); // stable: keeps JSON order inside a need
+  const tabs = [['all', 'All'], ...needs].map(([k, l], i) => `<button type="button" class="fa-tab" role="tab" data-cat="${k}" aria-selected="${i === 0}">${l}</button>`).join('');
+  const cards = rendered.map(c => `<a class="fa-card" href="${SITE}/${c.slug}/" data-cats="${(c.need || []).join(' ')}"><img class="fa-img" src="${c.img}" alt="${esc(c.title)}" loading="lazy" width="768" height="403"/><span class="fa-body">${icons(c)}<span class="fa-tag">${dir.categories[c.cat] || 'Guide'}${c.cat !== 'lists' && (c.need || []).includes('free') ? ' · Free plan' : ''}</span><span class="fa-title">${esc(c.title)}</span><span class="fa-desc">${esc(c.desc)}</span><span class="fa-more">Read the guide →</span></span></a>`).join('');
+  const block = `${START}<style>${CSS}${HERO_CSS}</style><h2 id="adhd-app-index" class="fa-h">Browse every ADHD app guide</h2><p class="fa-intro">Start with what you're struggling with. Each card opens a full review, comparison or guide.</p>${stats}<div class="fa-tabs" role="tablist" aria-label="Filter ADHD app guides by need">${tabs}</div><p class="fa-count">${rendered.length} guides</p><div class="fa-grid">${cards}</div><script>${JS}</script></div>`;
   if (/&&/.test(block)) throw new Error('"&&" in block would break on WordPress');
   if (!CSS.includes('@media (max-width:560px){') || !/@media \(max-width:560px\)\{[^@]*img\.fa-img\{display:none/.test(CSS)) throw new Error('mobile rule hiding .fa-img is missing from CSS (regressed twice already)');
 
-  const counts = {}; rendered.forEach(c => counts[c.cat] = (counts[c.cat] || 0) + 1);
+  const counts = {}; rendered.forEach(c => (c.need || []).forEach(n => counts[n] = (counts[n] || 0) + 1));
+  rendered.filter(c => !(c.need || []).filter(n => n !== 'free').length).forEach(c => log('  no need (All only): ' + c.slug));
   log(`  directory: ${rendered.length} card(s) ${JSON.stringify(counts)}`);
   skipped.forEach(s => log('  skipped: ' + s));
   if (!live) return { rendered: rendered.length, skipped, pushed: false };
@@ -271,7 +298,7 @@ async function discover({ quiet = false } = {}) {
   return added;
 }
 
-module.exports = { addCard, autoCategory, rebuild, readDir, discover, appNamesFromTitle, findStoreApp };
+module.exports = { addCard, autoCategory, guessNeeds, rebuild, readDir, discover, appNamesFromTitle, findStoreApp };
 
 if (require.main === module) {
   const args = process.argv.slice(2);
