@@ -1,14 +1,14 @@
 [
   {
-    "old": "The ADHD task paralysis app for work",
-    "new": "The ADHD task paralysis app for work"
+    "old": "<span class=\"eyebrow\">The ADHD task paralysis app for work</span>",
+    "new": "<span class=\"eyebrow\">The ADHD task paralysis app for work</span>"
   },
   {
-    "old": "From stuck to done.",
-    "new": "From stuck to done."
+    "old": "<h1>From stuck to done.<br>",
+    "new": "<h1>From stuck to done.<br>"
   },
   {
-    "old": "Get to work, one tiny step at a time.",
-    "new": "Get to work, one tiny step at a time."
+    "old": "<span class=\"accent\">Get to work, one tiny step at a time.</span></h1>",
+    "new": "<span class=\"accent\">Get to work, one tiny step at a time.</span></h1>"
   }
 ]
