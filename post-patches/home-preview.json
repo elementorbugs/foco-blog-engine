@@ -1,6 +1,6 @@
 [
   {
-    "old": "style=\"margin:20px 0 4px;font-size:17px;line-height:1.5;font-weight:700;color:#fff\"",
-    "new": "style=\"margin:22px 0 2px !important;font-size:16px !important;line-height:1.5 !important;font-weight:700 !important;color:#fff !important\""
+    "old": "<h1>The ADHD planner that actually gets you",
+    "new": "<h1 style=\"font-size:clamp(32px,4.6vw,60px) !important;line-height:1.12 !important\">The ADHD planner that actually gets you"
   }
 ]
