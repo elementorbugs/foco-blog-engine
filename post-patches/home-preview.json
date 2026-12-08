@@ -1,6 +1,14 @@
 [
   {
-    "old": "<span class=\"eyebrow\">The ADHD task paralysis app for work</span><h1>From stuck to done.<br><span class=\"accent\">Get to work, one tiny step at a time.</span></h1>",
-    "new": "<p class=\"fh-pre\" style=\"margin:0 0 18px;max-width:560px;font-size:16px;line-height:1.6;color:#c9c1e0\"><span style=\"border-bottom:2px solid #8b6cf0;padding-bottom:2px\">For ADHD brains who've tried every planner, know exactly what needs doing, and still end the day without starting…</span></p><h1>The ADHD planner that actually gets you <span class=\"accent\">started.</span></h1><p class=\"sub\" style=\"margin:16px 0 0\">Dump the mess in your head, get one tiny step, and start in seconds.</p>"
+    "old": "The ADHD task paralysis app for work",
+    "new": "The ADHD task paralysis app for work"
+  },
+  {
+    "old": "From stuck to done.",
+    "new": "From stuck to done."
+  },
+  {
+    "old": "Get to work, one tiny step at a time.",
+    "new": "Get to work, one tiny step at a time."
   }
 ]
