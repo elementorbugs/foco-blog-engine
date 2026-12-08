@@ -1,6 +1,14 @@
 [
   {
-    "old": "gets you <span class=\"accent\">started.</span>",
-    "new": "gets you <span class=\"accent\" style=\"font-size:inherit !important;line-height:inherit !important;display:inline !important;font-weight:inherit !important\">started.</span>"
+    "old": "font-size:16px;line-height:1.6;color:#c9c1e0",
+    "new": "font-size:14px;line-height:1.7;color:#a99fc4"
+  },
+  {
+    "old": "<span><b>No setup.</b> No guilt when you miss a day.</span>",
+    "new": ""
+  },
+  {
+    "old": "<div class=\"micro\">",
+    "new": "<p class=\"fh-noguilt\" style=\"margin:20px 0 4px;font-size:17px;line-height:1.5;font-weight:700;color:#fff\">No setup. No guilt when you miss a day.</p><div class=\"micro\">"
   }
 ]
