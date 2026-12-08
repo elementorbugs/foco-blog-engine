@@ -1,18 +1,6 @@
 [
   {
-    "old": "<div class=\"demo-card\"><div class=\"phone vid\"><video src=\"https://www.tryfoco.com/wp-content/uploads/2026/10/foco-home-say.mp4\" poster=\"https://www.tryfoco.com/wp-content/uploads/2026/10/foco-home-say.jpg\" autoplay muted loop playsinline>",
-    "new": "<div class=\"demo-card\"><div class=\"phone vid\"><video data-lazy src=\"https://www.tryfoco.com/wp-content/uploads/2026/10/foco-home-say.mp4\" poster=\"https://www.tryfoco.com/wp-content/uploads/2026/10/foco-home-say.jpg\" preload=\"none\" muted loop playsinline>"
-  },
-  {
-    "old": "<div class=\"demo-card\"><div class=\"phone vid\"><video src=\"https://www.tryfoco.com/wp-content/uploads/2026/11/foco-home-scan-v2.mp4\" poster=\"https://www.tryfoco.com/wp-content/uploads/2026/11/foco-home-scan-v2-poster.jpg\" autoplay muted loop playsinline>",
-    "new": "<div class=\"demo-card\"><div class=\"phone vid\"><video data-lazy src=\"{{media:foco-home-scan-v3.mp4}}\" poster=\"{{media:foco-home-scan-v3-poster.jpg}}\" preload=\"none\" muted loop playsinline>"
-  },
-  {
-    "old": "<div class=\"demo-card\"><div class=\"phone vid\"><video src=\"https://www.tryfoco.com/wp-content/uploads/2026/10/foco-home-done.mp4\" poster=\"https://www.tryfoco.com/wp-content/uploads/2026/10/foco-home-done.jpg\" autoplay muted loop playsinline>",
-    "new": "<div class=\"demo-card\"><div class=\"phone vid\"><video data-lazy src=\"https://www.tryfoco.com/wp-content/uploads/2026/10/foco-home-done.mp4\" poster=\"https://www.tryfoco.com/wp-content/uploads/2026/10/foco-home-done.jpg\" preload=\"none\" muted loop playsinline>"
-  },
-  {
-    "old": "on screen. Just this step.</p></div> </div> </div></section>",
-    "new": "on screen. Just this step.</p></div> </div> </div></section><script id=\"fh-lazy-video\">(function(){function go(){var vs=[].slice.call(document.querySelectorAll(\".fh video[data-lazy]\"));if(!vs.length)return;if(!(\"IntersectionObserver\" in window)){vs.forEach(function(v){v.play().catch(function(){})});return;}var o=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){v.play().catch(function(){})}else{v.pause()}})},{rootMargin:\"300px 0px\"});vs.forEach(function(v){o.observe(v)})}if(document.readyState===\"loading\")document.addEventListener(\"DOMContentLoaded\",go);else go();})();</script>"
+    "old": "<span class=\"eyebrow\">The ADHD task paralysis app for work</span><h1>From stuck to done.<br><span class=\"accent\">Get to work, one tiny step at a time.</span></h1>",
+    "new": "<p class=\"fh-pre\" style=\"margin:0 0 18px;max-width:560px;font-size:16px;line-height:1.6;color:#c9c1e0\"><span style=\"border-bottom:2px solid #8b6cf0;padding-bottom:2px\">For ADHD brains who've tried every planner, know exactly what needs doing, and still end the day without starting…</span></p><h1>The ADHD planner that actually gets you <span class=\"accent\">started.</span></h1><p class=\"sub\" style=\"margin:16px 0 0\">Dump the mess in your head, get one tiny step, and start in seconds.</p>"
   }
 ]
