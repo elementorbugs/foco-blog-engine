@@ -1,38 +1,14 @@
 [
  {
-  "old": "href=\"https://www.tryfoco.com/wp-content/uploads/2026/11/foco-adhd-app-list-2026.pdf\"",
-  "new": "href=\"{{media:adhd-apps-list.pdf}}\""
+  "old": "<h3 id=\"best-adhd-apps-for-adults\">Adults</h3>\n<p>Our guide to the <a href=\"https://www.tryfoco.com/best-apps-for-adults-with-adhd/\">best apps for adults with ADHD</a> matches nine apps to the most common sticking points.</p>",
+  "new": "<h3 id=\"best-adhd-apps-for-adults\">Adults</h3>\n<p>Most adults with ADHD already know what they need to do. The hard part is <strong>task initiation</strong>: getting from knowing to doing.</p>\n<p>The second common gap is <a href=\"https://www.tryfoco.com/time-blindness-adhd/\">time blindness</a>, where \"later\" never feels real until it's urgent. The best apps for ADHD adults make the next step smaller or make time visible, and the ones that fail add more setup.</p>\n<ul>\n<li><strong>Can't start:</strong> FOCO, the app we make, turns the task into one small first step and stays with you while you do it.</li>\n<li><strong>Need a free breakdown:</strong> Goblin Tools splits a task into steps for free.</li>\n<li><strong>Time slips away:</strong> Tiimo or Structured put the day on a visual timeline.</li>\n<li><strong>Start fine, then drift:</strong> Llama Life or Forest keep you on one task and off your phone.</li>\n<li><strong>Want to understand your ADHD:</strong> Inflow is a program built on CBT.</li>\n<li><strong>Habits keep collapsing:</strong> Finch or Habitica make them feel kind or fun.</li>\n</ul>\n<h4 id=\"what-adhd-adults-on-reddit-recommend\">What do ADHD adults on Reddit recommend?</h4>\n<p>We read 652 comments in 12 app-recommendation threads on r/ADHD, r/adhdwomen and r/ADHD_Programmers, started between February 2025 and November 2026. We counted each app once per comment that named it.</p>\n<p>Paper came out on top: 69 comments mentioned pen and paper or a notebook, more than any single app. Among apps, Finch, TickTick and Todoist came up most.</p>\n<div class=\"foco-table-wrap\" style=\"overflow-x:auto\"><table>\n<thead><tr><th>App</th><th>Comments that named it</th><th>Threads it appeared in (of 12)</th></tr></thead>\n<tbody>\n<tr><td>Finch</td><td>41</td><td>8</td></tr>\n<tr><td>TickTick</td><td>29</td><td>11</td></tr>\n<tr><td>Todoist</td><td>25</td><td>7</td></tr>\n<tr><td>AI chatbots (ChatGPT, Claude, Gemini)</td><td>24</td><td>6</td></tr>\n<tr><td>Google Calendar</td><td>23</td><td>8</td></tr>\n<tr><td>Goblin Tools</td><td>20</td><td>8</td></tr>\n<tr><td>Apple Reminders</td><td>14</td><td>6</td></tr>\n<tr><td>Obsidian</td><td>14</td><td>5</td></tr>\n</tbody></table></div>\n<p>TickTick was the most widespread, showing up in 11 of the 12 threads. Most of Finch's mentions came from three threads in early 2025.</p>\n<p>In their own words, people explained why an app stuck:</p>\n<ul>\n<li>\"Love Goblin tools to break down tasks, sometimes it's the only way I can make any progress\" (<a href=\"https://www.reddit.com/r/adhdwomen/comments/1vow3lc/sharing_the_apps_that_actually_help_with_my_adhd/p3vqzvw/\" target=\"_blank\" rel=\"nofollow noopener\">r/adhdwomen, August 2026</a>)</li>\n<li>\"I like Todoist because the interface stays fairly simple but it has all the bells and whistles.\" (<a href=\"https://www.reddit.com/r/adhdwomen/comments/1wzxqu3/todo_list_apps/pefvsym/\" target=\"_blank\" rel=\"nofollow noopener\">r/adhdwomen, October 2026</a>)</li>\n<li>\"I use ScreenZen (free), it makes it very easy to block or limit any app.\" (<a href=\"https://www.reddit.com/r/adhdwomen/comments/1vow3lc/sharing_the_apps_that_actually_help_with_my_adhd/p3teagg/\" target=\"_blank\" rel=\"nofollow noopener\">r/adhdwomen, August 2026</a>)</li>\n</ul>\n<p>A mention isn't always praise: some comments called Finch too gamified and others said Goblin Tools kept crashing. Treat this as a picture of what people try, not a ranking of what works.</p>"
  },
  {
-  "old": "Which ADHD apps fit students, parents and work?",
-  "new": "Which ADHD apps fit your situation?"
+  "old": "<h3>Which app fits your biggest sticking point?</h3>\n<p>Our guide to the <a href=\"https://www.tryfoco.com/best-apps-for-adults-with-adhd/\">best apps for adults with ADHD</a> matches nine apps to the most common sticking points.</p>",
+  "new": "<h3>What is the best app for adults with ADHD?</h3>\n<p>There isn't one best app, because adults with ADHD get stuck in different places. Match the app to your biggest problem: starting, time, focus, understanding or habits. The <a href=\"#best-adhd-apps-for-adults\">adults section above</a> pairs each problem with an app.</p>"
  },
  {
-  "old": "href=\"https://tryfoco.com/adhd-1-3-5-rule/\"",
-  "new": "href=\"https://www.tryfoco.com/adhd-1-3-5-rule/\""
- },
- {
-  "old": "href=\"https://tryfoco.com/adhd-brain-dump/\"",
-  "new": "href=\"https://www.tryfoco.com/adhd-brain-dump/\""
- },
- {
-  "old": "href=\"https://tryfoco.com/adhd-glossary/\"",
-  "new": "href=\"https://www.tryfoco.com/adhd-glossary/\""
- },
- {
-  "old": "href=\"https://tryfoco.com/best-adhd-apps-for-adult-women/\"",
-  "new": "href=\"https://www.tryfoco.com/best-adhd-apps-for-adult-women/\""
- },
- {
-  "old": "href=\"https://tryfoco.com/body-doubling-adhd/\"",
-  "new": "href=\"https://www.tryfoco.com/body-doubling-adhd/\""
- },
- {
-  "old": "href=\"https://tryfoco.com/task-initiation-deficit-explained/\"",
-  "new": "href=\"https://www.tryfoco.com/task-initiation-deficit-explained/\""
- },
- {
-  "old": "href=\"https://tryfoco.com/working-memory-adhd/\"",
-  "new": "href=\"https://www.tryfoco.com/working-memory-adhd/\""
+  "old": "\"name\":\"Which app fits your biggest sticking point?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Our guide to the best apps for adults with ADHD matches nine apps to the most common sticking points.\"}",
+  "new": "\"name\":\"What is the best app for adults with ADHD?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"There isn't one best app, because adults with ADHD get stuck in different places. Match the app to your biggest problem: starting, time, focus, understanding or habits.\"}"
  }
 ]

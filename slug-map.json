@@ -313,9 +313,11 @@
       "pillar": "best-adhd-app"
     },
     "best-apps-for-adults-with-adhd": {
-      "id": null,
-      "status": "draft",
-      "pillar": "best-adhd-app"
+      "id": 1047,
+      "status": "redirected",
+      "redirect_to": "best-adhd-app",
+      "pillar": "best-adhd-app",
+      "note": "Merged into /best-adhd-app/#best-adhd-apps-for-adults on 2026-12-10 (301, post trashed)"
     }
   },
   "infrastructure": {

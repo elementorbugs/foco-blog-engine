@@ -7,11 +7,11 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: 'dry-run, draft, publish, patch (edits from post-patches/<slug>.json), fetch (saves a live post or draft into the repo), seo-title (sets the RankMath SEO title from the title input and/or the focus keyword from the keyword input), or delete-draft (drafts only)'
+        description: 'dry-run, draft, publish, patch (edits from post-patches/<slug>.json), fetch (saves a live post or draft into the repo), seo-title (sets the RankMath SEO title from the title input and/or the focus keyword from the keyword input), delete-draft (drafts only), or redirect (301 to the redirect_to URL, then trash the post)'
         type: choice
         required: true
         default: draft
-        options: [dry-run, draft, publish, patch, fetch, seo-title, delete-draft]
+        options: [dry-run, draft, publish, patch, fetch, seo-title, delete-draft, redirect]
       file:
         description: 'Post file, e.g. posts-new/post-my-slug.html'
         type: string
@@ -52,6 +52,10 @@ on:
         description: 'Full rewrite: the file replaces the content of an existing post'
         type: boolean
         default: false
+      redirect_to:
+        description: 'redirect only: the URL the post 301s to'
+        type: string
+        default: ''
 
 permissions:
   contents: write
@@ -77,6 +81,7 @@ jobs:
       SKIP_COVER: ${{ inputs.skip_cover }}
       SKIP_PEXELS: ${{ inputs.skip_pexels }}
       USE_LOCAL: ${{ inputs.use_local }}
+      REDIRECT_TO: ${{ inputs.redirect_to }}
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
@@ -87,7 +92,7 @@ jobs:
             echo "::error::file must look like posts-new/post-my-slug.html"
             exit 1
           fi
-          if [ "$ACTION" != "delete-draft" ] && [ "$ACTION" != "patch" ] && [ "$ACTION" != "fetch" ] && [ "$ACTION" != "seo-title" ] && [ -z "$KEYWORD" ]; then
+          if [ "$ACTION" != "delete-draft" ] && [ "$ACTION" != "patch" ] && [ "$ACTION" != "fetch" ] && [ "$ACTION" != "seo-title" ] && [ "$ACTION" != "redirect" ] && [ -z "$KEYWORD" ]; then
             echo "::error::keyword is required for $ACTION"
             exit 1
           fi
@@ -186,6 +191,12 @@ jobs:
         run: |
           slug="$(basename "$POST_FILE" .html)"
           node scripts/delete-draft.js "${slug#post-}"
+
+      - name: Redirect and trash post
+        if: inputs.action == 'redirect'
+        run: |
+          slug="$(basename "$POST_FILE" .html)"
+          node scripts/redirect-post.js "${slug#post-}" "$REDIRECT_TO"
 
       - name: Save app directory changes
         if: inputs.action == 'draft' || inputs.action == 'publish'
