@@ -1,0 +1,14 @@
+{
+ "adhd-weekly-planner": [
+  {
+   "old": "<p>\"Do the invoices\" does not start. \"Open the invoice folder\" starts,",
+   "new": "<p>\"Do the invoices\" does not start (<a href=\"https://www.tryfoco.com/why-adhd-makes-you-forget-to-send-invoices/\">here is why invoices get stuck</a>). \"Open the invoice folder\" starts,"
+  }
+ ],
+ "adhd-task-apps-for-freelancers": [
+  {
+   "old": "isn't just a productivity issue, it's a billing issue: hours worked and hours logged quietly drift apart.</p>",
+   "new": "isn't just a productivity issue, it's a billing issue: hours worked and hours logged quietly drift apart.</p>\n\n<p>The same gap explains <a href=\"https://www.tryfoco.com/why-adhd-makes-you-forget-to-send-invoices/\">why ADHD makes you forget to send invoices</a>, even when the work is done.</p>"
+  }
+ ]
+}
