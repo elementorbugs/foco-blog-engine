@@ -37,6 +37,9 @@ async function patchOne(slug, edits) {
   if (!post) throw new Error(`No post or page with slug ${slug}`);
 
   let content = post.content.raw;
+  // An entry { "title": "..." } sets the WP post title (the visible H1) instead of editing content.
+  const titleEdit = edits.find(e => typeof e.title === 'string');
+  edits = edits.filter(e => typeof e.title !== 'string');
   for (const { old: from, new: to } of edits) {
     const count = content.split(from).length - 1;
     if (count !== 1) throw new Error(`Nothing changed in ${slug}: expected 1 match, found ${count}: ${from.slice(0, 80)}`);
@@ -46,10 +49,10 @@ async function patchOne(slug, edits) {
   const put = await fetch(`https://${host}/wp-json/wp/v2/${type}/${post.id}`, {
     method: 'POST',
     headers: { ...headers, 'Content-Type': 'application/json' },
-    body: JSON.stringify({ content }),
+    body: JSON.stringify(titleEdit ? { content, title: titleEdit.title } : { content }),
   });
   if (put.status !== 200) throw new Error(`Update of ${slug} failed: HTTP ${put.status}`);
-  console.log(`Patched ${type.slice(0,-1)} #${post.id} ${slug} (${post.status}): ${edits.length} edit(s).`);
+  console.log(`Patched ${type.slice(0,-1)} #${post.id} ${slug} (${post.status}): ${edits.length} edit(s)${titleEdit ? ', new title' : ''}.`);
 }
 
 (async () => {
