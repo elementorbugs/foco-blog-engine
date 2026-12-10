@@ -1,0 +1,24 @@
+{
+ "adhd-executive-function": [
+  {
+   "old": "<p>The most helpful apps take over one specific skill: visual timers for time blindness, quick capture and reminders for working memory, and task breakdown or body doubling for getting started. FOCO, the app we make, breaks a stuck task into one tiny first step and stays with you while you work.</p>",
+   "new": "<p>Apps that take over one specific skill help most, such as timers for time blindness, reminders for working memory and task breakdown for getting started. See our picks of the <a href=\"https://www.tryfoco.com/best-apps-for-executive-dysfunction/\">best apps for executive dysfunction</a>, sorted by skill.</p>"
+  },
+  {
+   "old": "\"text\":\"The most helpful apps take over one specific skill: visual timers for time blindness, quick capture and reminders for working memory, and task breakdown or body doubling for getting started. FOCO, the app we make, breaks a stuck task into one tiny first step and stays with you while you work.\"",
+   "new": "\"text\":\"Apps that take over one specific skill help most, such as timers for time blindness, reminders for working memory and task breakdown for getting started. See our picks of the best apps for executive dysfunction, sorted by skill.\""
+  }
+ ],
+ "best-apps-for-adhd-task-paralysis": [
+  {
+   "old": "which is why an ADHD brain can know the plan and still not start.</p>",
+   "new": "which is why an ADHD brain can know the plan and still not start.</p>\n\n<p>If your struggle is wider than starting, see our <a href=\"https://www.tryfoco.com/best-apps-for-executive-dysfunction/\">best apps for executive dysfunction</a>, sorted by skill.</p>"
+  }
+ ],
+ "best-productivity-apps-for-adhd": [
+  {
+   "old": "<p>Pick one - preferably one that addresses your single biggest executive function struggle. Use it daily for 4 weeks.</p>",
+   "new": "<p>Pick one - preferably one that addresses your <a href=\"https://www.tryfoco.com/best-apps-for-executive-dysfunction/\">single biggest executive function struggle</a>. Use it daily for 4 weeks.</p>"
+  }
+ ]
+}
