@@ -910,6 +910,25 @@
       ]
     },
     {
+      "slug": "best-apps-for-executive-dysfunction",
+      "title": "Best Apps for Executive Dysfunction (2026): 8 Picks",
+      "desc": "8 apps sorted by the executive function they support: starting, time, memory, routines and more.",
+      "cat": "lists",
+      "apps": [
+        "foco",
+        "goblin-tools",
+        "tiimo",
+        "structured",
+        "focusmate",
+        "routinery",
+        "finch"
+      ],
+      "need": [
+        "start",
+        "plan"
+      ]
+    },
+    {
       "slug": "ai-task-breakdown",
       "title": "AI Task Breakdown",
       "desc": "How AI shrinks a task you're dreading into first steps.",
