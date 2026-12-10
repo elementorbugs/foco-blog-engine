@@ -1,0 +1,60 @@
+name: GSC report
+
+# Pulls Search Console data with gsc-pull.js (queries, pages, query+page) and pushes the
+# JSON to the `gsc-reports` branch (reports/gsc/<date>/ and reports/gsc/latest/), so cloud
+# sessions can read fresh data with git. Never touches main.
+# Run: Actions → GSC report → Run workflow. Uses the same GSC_* secrets as daily.yml.
+
+on:
+  workflow_dispatch:
+    inputs:
+      days:
+        description: 'Days of data (default 90)'
+        required: false
+        default: '90'
+
+permissions:
+  contents: write
+
+jobs:
+  report:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Pull GSC data
+        env:
+          GSC_PROPERTY: ${{ secrets.GSC_PROPERTY }}
+          GSC_CLIENT_ID: ${{ secrets.GSC_CLIENT_ID }}
+          GSC_CLIENT_SECRET: ${{ secrets.GSC_CLIENT_SECRET }}
+          GSC_REFRESH_TOKEN: ${{ secrets.GSC_REFRESH_TOKEN }}
+        run: node gsc-pull.js --days=${{ inputs.days || '90' }}
+
+      - name: Push report to gsc-reports branch
+        run: |
+          DATE=$(date -u +%Y-%m-%d)
+          mkdir -p /tmp/gsc && cp keyword-research/gsc-raw-*.json keyword-research/gsc-pull-meta.json /tmp/gsc/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin gsc-reports >/dev/null; then
+            git fetch --depth=1 origin gsc-reports
+            git checkout -B gsc-reports FETCH_HEAD
+          else
+            git checkout --orphan gsc-reports
+            git rm -rf --quiet .
+          fi
+          mkdir -p "reports/gsc/$DATE"
+          cp /tmp/gsc/* "reports/gsc/$DATE/"
+          rm -rf reports/gsc/latest && cp -r "reports/gsc/$DATE" reports/gsc/latest
+          git add reports
+          git commit -m "GSC report $DATE" || echo "No changes"
+          git push origin gsc-reports
