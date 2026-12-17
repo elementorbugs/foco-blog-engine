@@ -280,10 +280,29 @@
       "name": "one sec",
       "icon": "https://www.tryfoco.com/wp-content/uploads/2026/11/app-icon-one-sec.png",
       "appStoreId": 1532875441
+    },
+    "cat-on-chair": {
+      "name": "Cat on Chair",
+      "icon": "https://www.tryfoco.com/wp-content/uploads/2026/12/app-icon-cat-on-chair-1.png",
+      "appStoreId": 6746562271
+    },
+    "mellow-flow": {
+      "name": "Mellow Flow",
+      "icon": "https://www.tryfoco.com/wp-content/uploads/2026/12/app-icon-mellow-flow.png",
+      "appStoreId": 6743442157
     }
   },
   "autoCategory": "see AUTO_RULES in rebuild-app-directory.js: slug words vs/versus/comparison -> compare, alternative(s) -> alternatives, ends in review -> reviews; then the same on the title",
   "cards": [
+    {
+      "slug": "cat-on-chair-review",
+      "title": "Cat on Chair Review: A Cozy Focus Timer for ADHD?",
+      "desc": "Short answer: Cat on Chair is a Pomodoro timer for Apple devices where a hand-drawn cat keeps...",
+      "cat": "reviews",
+      "need": [
+        "focus"
+      ]
+    },
     {
       "slug": "mellow-flow-app-review",
       "title": "Mellow Flow App Review: Price, Refunds and Who It Fits",
