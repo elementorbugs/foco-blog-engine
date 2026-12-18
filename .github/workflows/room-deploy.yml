@@ -1,0 +1,63 @@
+name: Body Doubling Room Deploy
+
+# Deploys tools/body-doubling-room to tryfoco.com/body-doubling/ from main, with the WordPress
+# credentials stored as GitHub secrets. This is the preferred way to deploy the room, so the live
+# page always matches main. deploy.js refuses to run from anything but an up-to-date main, and
+# refuses to overwrite a live page that was built from code not in main (see the header of deploy.js).
+# Use force only once you have compared the live page with the repo by hand.
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Skip the safety checks (only after comparing live with the repo by hand)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: room-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    steps:
+      - name: Checkout main with history (needed for the live build check)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Deploy the room
+        env:
+          WP_HOST: ${{ secrets.WP_HOST }}
+          WP_USER: ${{ secrets.WP_USER }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          git checkout -q main
+          if [ "$FORCE" = "true" ]; then
+            node tools/body-doubling-room/deploy/deploy.js --force
+          else
+            node tools/body-doubling-room/deploy/deploy.js
+          fi
+
+      - name: Check the live page
+        run: |
+          sleep 5
+          HOST="${{ secrets.WP_HOST }}"
+          HOST="${HOST#https://}"; HOST="${HOST#http://}"; HOST="${HOST%/}"
+          PAGE=$(curl -s -H 'Cache-Control: no-cache' "https://$HOST/body-doubling/?nocache=$GITHUB_SHA")
+          echo "$PAGE" | grep -oE '<title>[^<]+</title>' || true
+          if echo "$PAGE" | grep -q "foco-room-build\" content=\"$GITHUB_SHA\""; then
+            echo "Live page carries build $GITHUB_SHA"
+          else
+            echo "::warning::Live page does not show build $GITHUB_SHA yet. Purge Varnish in Cloudways, then check again."
+          fi

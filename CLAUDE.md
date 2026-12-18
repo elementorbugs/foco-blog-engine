@@ -305,6 +305,14 @@ Always idempotent - re-runs are safe.
 - Never push content edits via WP REST without first GETting current WP content as base. Local file in `posts-new/` is a draft; WP post is source of truth after first push.
 - Never auto-publish in posts 1-10 even if `--publish` is passed (script enforces this).
 
+## Body doubling room (/body-doubling/)
+
+The room is NOT a WordPress post. It is `tools/body-doubling-room/` (index.html, room.js, room.css, config.js), folded into one document and served by the Code Snippet "FOCO body doubling room".
+- **The repo's `main` is the only source of truth.** Never edit the snippet in wp-admin and never deploy from a local copy with uncommitted or unpushed changes: the next deploy wipes whatever is not in main (on 2026-12-18 live held an extra FAQ and an "online" kicker that were in no commit).
+- **Deploy:** `gh workflow run room-deploy.yml --ref main` (cloud or anywhere), or locally `node tools/body-doubling-room/deploy/deploy.js` from an up-to-date main. Then purge Varnish.
+- **Safety checks in deploy.js:** refuses unless on a clean main equal to origin/main, and refuses if the live page's `<meta name="foco-room-build">` commit is not in your history. `--force` (workflow input `force`) skips both; use it only after comparing live with the repo by hand.
+- **SEO title + meta description** live only in `index.html`; deploy.js copies them to RankMath. Since 2026-12-18 the room targets broad body doubling queries (app, online, study, coworking), not ADHD (Adi's call): keep ADHD out of its title, meta, H1 and FAQ.
+
 ## Slug Mapping - pillars + spokes
 
 **Always verify a slug returns 200 before linking** (or accept that it's a known draft target):

@@ -14,6 +14,8 @@ Pruned quarterly. Keep under 60 lines.
 
 - **RankMath title appends " - SiteName" automatically.** Don't put the brand name in the H1/title field yourself — it doubles. Page title should be just the topic; RankMath adds the suffix.
 
+- **The room page drifted from git (2026-12-18).** Live /body-doubling/ had an FAQ and H1 wording in no commit, so a deploy from the repo would have deleted them. Fold any live-only change into the repo before deploying, deploy only from main (room-deploy.yml), and keep deploy.js's build-stamp check on.
+
 ## Content selection / cloud sync
 
 - **The daily automation runs from GitHub, NOT your local repo.** `.github/workflows/daily.yml` runs `0 15 * * *` (18:00 Israel), does a fresh `actions/checkout` of `github.com/elementorbugs/foco-blog-engine`, and runs `node daily-generate.js --count=3 --pull-gsc`. So ANY local change to engine code or data (priority-queue.json, daily-generate.js, blocked-keywords.json, create-post.js) has ZERO effect on the daily run until it is **committed AND pushed**. This caused the "off-list keywords" bug: the 15-keyword `priority-queue.json` and the queue-respecting logic lived only locally (`??` untracked + ` M` uncommitted), so the cloud kept running the old master-plan picker and produced off-list posts (adhd-signs-in-3-year-olds, adhd-sex, adhd-job). **A local `--dry-run` proves local behavior, NOT cloud behavior — they can diverge.** When the user reports the automation misbehaving: FIRST run `git status` and diff local vs `origin/main`; the fix is usually `git push`, not a code change. Fixed + pushed 2026-06-06 (commits fd1ce80, b28625f).

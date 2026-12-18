@@ -2,6 +2,13 @@
 //   node tools/body-doubling-room/deploy/deploy.js            media + build + page (draft) + snippet
 //   node tools/body-doubling-room/deploy/deploy.js --build    only rebuild the snippet file (no network)
 //   node tools/body-doubling-room/deploy/deploy.js --publish  same as default, but publish the page
+//   --force                                                   skip the two safety checks below (only when you know why)
+// Safety checks, so a deploy never wipes changes (added 2026-12-18 after live had edits that were not in git):
+//   1. Deploys only from a clean checkout of main that is up to date with origin/main.
+//   2. Every build stamps <meta name="foco-room-build" content="<commit>"> into the page. Before pushing, the
+//      live page is fetched and its stamp must be a commit that is already in your history. If live was built
+//      from code you don't have (another machine, an unpushed branch), the deploy stops instead of overwriting it.
+// Preferred way to deploy: GitHub -> Actions -> "Body Doubling Room Deploy" (runs from main with the secrets).
 // How it works: images go to the WordPress media library (deploy/media-map.json remembers them), the
 // room (HTML + CSS + JS + config) is folded into one standalone document, and a Code Snippet serves that
 // document for the "body-doubling" page instead of the theme. Rollback: wp-admin -> Snippets -> deactivate
@@ -18,9 +25,12 @@ const SNIPPET_NAME = 'FOCO body doubling room';
 const args = process.argv.slice(2);
 const BUILD_ONLY = args.includes('--build');
 const PUBLISH = args.includes('--publish');
+const FORCE = args.includes('--force');
+const { execSync } = require('child_process');
+const git = (cmd) => execSync('git ' + cmd, { cwd: SITE, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim();
 
-const env = {};
-fs.readFileSync(path.join(SITE, '.env'), 'utf8').split(/\r?\n/).forEach((l) => {
+const env = { WP_HOST: process.env.WP_HOST, WP_USER: process.env.WP_USER, WP_APP_PASSWORD: process.env.WP_APP_PASSWORD };
+if (fs.existsSync(path.join(SITE, '.env'))) fs.readFileSync(path.join(SITE, '.env'), 'utf8').split(/\r?\n/).forEach((l) => {
   if (!l || l.trim().startsWith('#')) return;
   const i = l.indexOf('=');
   if (i > 0) env[l.slice(0, i).trim()] = l.slice(i + 1).trim().replace(/^"|"$/g, '');
@@ -87,10 +97,44 @@ function build(map) {
   html = html.replace(/https:\/\/www\.tryfoco\.com\/body-doubling\/img\/og-room\.png/g, map['img/og-room.png'] || '$&');
   html = html.replace('<link rel="icon"', '<link rel="icon"'); // keep any icon as is
   if (!/rel="icon"/.test(html)) html = html.replace('</title>', '</title>\n<link rel="icon" href="https://www.tryfoco.com/wp-content/uploads/2026/05/cropped-App-Icon-scaled-1-32x32.png" sizes="32x32">');
+  html = html.replace('</title>', '</title>\n<meta name="foco-room-build" content="' + buildCommit() + '">');
   if (html.includes("FOCOROOM")) throw new Error('heredoc marker found inside the document');
   const leftovers = (html.match(/["'(]img\/[a-z0-9_\-/]+\.(png|jpe?g)/gi) || []).filter((s) => !map[s.slice(1)]);
   if (leftovers.length) console.warn('  unmapped image paths:', leftovers.slice(0, 5));
   return html;
+}
+function buildCommit() {
+  if (BUILD_ONLY) return 'build-only';
+  try { return git('rev-parse HEAD'); } catch (e) { return 'unknown'; }
+}
+// SEO title + description live in index.html only; RankMath gets the same strings.
+function headMeta() {
+  const html = fs.readFileSync(path.join(ROOM, 'index.html'), 'utf8');
+  const t = (html.match(/<title>([^<]+)<\/title>/) || [])[1];
+  const d = (html.match(/<meta name="description" content="([^"]+)"/) || [])[1];
+  if (!t || !d) throw new Error('index.html needs a <title> and a meta description');
+  return { title: t, description: d };
+}
+// ---------- safety checks ----------
+function checkCheckout() {
+  const branch = git('rev-parse --abbrev-ref HEAD');
+  if (branch !== 'main' && branch !== 'HEAD') throw new Error('deploy from main, not "' + branch + '" (merge first)');
+  const dirty = git('status --porcelain -- tools/body-doubling-room');
+  if (dirty) throw new Error('uncommitted changes in tools/body-doubling-room. Commit and push them first:\n' + dirty);
+  git('fetch -q origin main');
+  const behind = git('rev-list --count HEAD..origin/main');
+  if (behind !== '0') throw new Error('your checkout is ' + behind + ' commit(s) behind origin/main. Run git pull first');
+  const ahead = git('rev-list --count origin/main..HEAD');
+  if (ahead !== '0') throw new Error('you have ' + ahead + ' commit(s) not pushed to origin/main. Push them first');
+}
+async function checkLive() {
+  const res = await fetch(BASE + '/' + SLUG + '/', { headers: { 'Cache-Control': 'no-cache' } });
+  const html = await res.text();
+  const stamp = (html.match(/<meta name="foco-room-build" content="([0-9a-f]{7,40})"/) || [])[1];
+  if (!stamp) throw new Error('the live page has no build stamp, so it may hold changes that are not in git. Compare it by hand, then run again with --force');
+  try { git('cat-file -e ' + stamp + '^{commit}'); execSync('git merge-base --is-ancestor ' + stamp + ' HEAD', { cwd: SITE, stdio: 'ignore' }); }
+  catch (e) { throw new Error('live was built from commit ' + stamp + ', which is not in your history. Deploying would overwrite it. Find and merge that code first'); }
+  console.log('live build ' + stamp.slice(0, 7) + ' is in history: safe to replace');
 }
 function snippetCode(html, pageId) {
   return `// FOCO body doubling room: serves the standalone room for page ${pageId} (/${SLUG}/) instead of the theme.
@@ -117,7 +161,7 @@ FOCOROOM;
 async function ensurePage() {
   const found = await wp('GET', '/wp-json/wp/v2/pages?slug=' + SLUG + '&status=any&_fields=id,status,link');
   const content = '<!-- wp:paragraph --><p>The FOCO body doubling room is served by the "FOCO body doubling room" Code Snippet. Edit tools/body-doubling-room in the repo, then run deploy.js.</p><!-- /wp:paragraph -->';
-  const body = { title: 'Free Body Doubling App: Live Online Focus Room', slug: SLUG, content, comment_status: 'closed', ping_status: 'closed' };
+  const body = { title: headMeta().title.replace(/\s*\|\s*FOCO$/, ''), slug: SLUG, content, comment_status: 'closed', ping_status: 'closed' };
   if (PUBLISH) body.status = 'publish';
   let res;
   if (found.json && found.json[0]) res = await wp('POST', '/wp-json/wp/v2/pages/' + found.json[0].id, body);
@@ -128,8 +172,8 @@ async function ensurePage() {
     objectID: id, objectType: 'post',
     meta: {
       rank_math_focus_keyword: 'body doubling app,free body doubling,virtual body doubling,body doubling online',
-      rank_math_title: 'Free Body Doubling App for ADHD: Live Focus Room | FOCO',
-      rank_math_description: 'Free body doubling app for ADHD, right in your browser. Join a live online focus room, pick 15 to 90 minutes and work next to real people. No camera, no sign up.',
+      rank_math_title: headMeta().title,
+      rank_math_description: headMeta().description,
     },
   });
   console.log('page: #' + id + ' status ' + res.json.status + ' ' + res.json.link);
@@ -151,6 +195,8 @@ async function pushSnippet(code) {
     console.log('built ' + SNIPPET_FILE);
     return;
   }
+  if (FORCE) console.warn('--force: skipping safety checks');
+  else { checkCheckout(); await checkLive(); }
   const map = await uploadMedia();
   const page = await ensurePage();
   const code = snippetCode(build(map), page.id);

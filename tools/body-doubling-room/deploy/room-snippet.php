@@ -13,6 +13,7 @@ add_action('template_redirect', function () {
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#06030c">
 <title>Free Body Doubling App: Live Online Focus Room | FOCO</title>
+<meta name="foco-room-build" content="build-only">
 <link rel="icon" href="https://www.tryfoco.com/wp-content/uploads/2026/05/cropped-App-Icon-scaled-1-32x32.png" sizes="32x32">
 <meta name="description" content="Free body doubling app, right in your browser. Join a live online focus room, pick 15 to 90 minutes and work, study or clean next to real people. No camera, no sign up.">
 <!-- Link previews (WhatsApp, Facebook, X, LinkedIn, Telegram). Set the final URL here when the room goes live. -->
