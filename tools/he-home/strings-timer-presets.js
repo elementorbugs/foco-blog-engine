@@ -20,7 +20,7 @@ const SHARED = Object.assign({}, LENGTHS, {
 });
 
 const seo = (n, word, extra) => ({
-  title: 'טיימר ' + word + ': טיימר ויזואלי אונליין בחינם | FOCO',
+  title: 'טיימר ' + word + ': טיימר ויזואלי אונליין בחינם | פוקו',
   description: 'טיימר ' + word + ' חינמי שרואים בעיניים: הצבע מתכווץ ככל שהזמן עובר. ' + extra + ' בלי הרשמה.',
 });
 

@@ -3,15 +3,15 @@
 // Keys of 40+ characters also match by prefix, so a long English paragraph needs only its opening.
 module.exports = {
   seo: {
-    title: 'FOCO: אפליקציה לניהול משימות לקשב וריכוז',
-    description: 'FOCO עוזרת להתחיל משימות כשהראש תקוע: מפרקת כל משימה לצעד קטן, עם טיימר, מוזיקה רגועה ויומן. לקשב וריכוז ולדחיינות.',
+    title: 'פוקו: אפליקציה לניהול משימות לקשב וריכוז',
+    description: 'פוקו עוזרת להתחיל משימות כשהראש תקוע: מפרקת כל משימה לצעד קטן, עם טיימר, מוזיקה רגועה ויומן. לקשב וריכוז ולדחיינות.',
   },
 
   // the explainer paragraph under the four cards (rebuilt word by word for its animation)
-  explainer: 'FOCO היא אפליקציה לניהול משימות לקשב וריכוז, שנבנתה בשביל התקיעות שלפני ההתחלה. בלי הגדרות ובלי מה ללמוד. מספרים לה ממה מתחמקים, מקבלים צעד קטן אחד שאפשר להתחיל עכשיו, ו-FOCO נשארת איתכם לאורך העבודה.',
+  explainer: 'פוקו היא אפליקציה לניהול משימות לקשב וריכוז, שנבנתה בשביל התקיעות שלפני ההתחלה. בלי הגדרות ובלי מה ללמוד. מספרים לה ממה מתחמקים, מקבלים צעד קטן אחד שאפשר להתחיל עכשיו, ופוקו נשארת איתכם לאורך העבודה.',
 
   // text that stays as it is (store names, app sound names, the reviewer's name)
-  keepAsIs: ['App Store', 'Google Play', 'FOCO', 'Study', 'Jazzy', 'Chill', 'Rainy', 'Silence', 'Litald123', 'English'],
+  keepAsIs: ['App Store', 'Google Play', 'Study', 'Jazzy', 'Chill', 'Rainy', 'Silence', 'Litald123', 'English'],
 
   text: {
     // hero
@@ -32,14 +32,14 @@ module.exports = {
     "A day that doesn't judge": 'יום שלא שופט',
     'Missed it? It moves to tomorrow. No red.': 'פספסתם? זה עובר למחר. בלי אדום.',
     'Focus with a companion': 'פוקוס עם חבר לדרך',
-    'FOCO stays with you while you work.': 'FOCO נשארת איתכם לאורך העבודה.',
+    'FOCO stays with you while you work.': 'פוקו נשארת איתכם לאורך העבודה.',
 
     // how it works
     'How the ADHD planner app works': 'איך האפליקציה עובדת',
     'From stuck to started': 'מתקיעות להתחלה,',
     'in three taps.': 'בשלוש לחיצות.',
     'Say it': 'אומרים',
-    'Hold the mic and talk. FOCO turns what you say into a task.': 'לוחצים על המיקרופון ומדברים. FOCO הופכת את מה שאמרתם למשימה.',
+    'Hold the mic and talk. FOCO turns what you say into a task.': 'לוחצים על המיקרופון ומדברים. פוקו הופכת את מה שאמרתם למשימה.',
     'Or snap your list': 'או מצלמים רשימה',
     'Photograph a handwritten to-do list. It lands in your calendar.': 'מצלמים רשימת משימות בכתב יד, והיא נכנסת ליומן.',
     'Start one small step': 'מתחילים צעד קטן אחד',
@@ -65,7 +65,7 @@ module.exports = {
     "Because your brain doesn't know where to begin.": 'כי המוח לא יודע מאיפה להתחיל.',
     'You download a new task app.': 'מורידים אפליקציית משימות חדשה.',
     'A week later, you stop opening it.': 'אחרי שבוע כבר לא פותחים אותה.',
-    'FOCO has no setup and nothing to maintain.': 'ב-FOCO אין הגדרות ואין מה לתחזק.',
+    'FOCO has no setup and nothing to maintain.': 'בפוקו אין הגדרות ואין מה לתחזק.',
     "Tell it what you're avoiding, get one tiny step, start.": 'מספרים לה ממה מתחמקים, מקבלים צעד קטן אחד, ומתחילים.',
     'One tiny step.': 'צעד קטן אחד.',
 
@@ -73,7 +73,7 @@ module.exports = {
     'AI task breakdown for ADHD': 'פירוק משימות עם AI',
     'One tap.': 'לחיצה אחת.',
     'Five tiny steps.': 'חמישה צעדים קטנים.',
-    "Tell FOCO the task you're avoiding. It plans the first steps for you": 'מספרים ל-FOCO על המשימה שמתחמקים ממנה. היא מתכננת בשבילכם את הצעדים הראשונים, לכל אחד הערכת זמן, כך שההתחלה לוקחת שלוש דקות ולא כוח רצון.',
+    "Tell FOCO the task you're avoiding. It plans the first steps for you": 'מספרים לפוקו על המשימה שמתחמקים ממנה. היא מתכננת בשבילכם את הצעדים הראשונים, לכל אחד הערכת זמן, כך שההתחלה לוקחת שלוש דקות ולא כוח רצון.',
     'Small first steps, timed': 'צעדים ראשונים קטנים, עם זמן',
     'Edit, reorder or add steps anytime': 'אפשר לערוך, לסדר מחדש ולהוסיף צעדים בכל רגע',
     'Works from text, voice or a photo': 'עובד מטקסט, מקול או מתמונה',
@@ -87,10 +87,10 @@ module.exports = {
     'Focus timer and AI body doubling': 'טיימר פוקוס וחבר AI לעבודה',
     'Stay in': 'להישאר',
     'the moment.': 'ברגע.',
-    'One step on screen, a timer, and a soundscape. The FOCO companion': 'צעד אחד על המסך, טיימר ופס קול. החבר של FOCO שומר אתכם מחוברים, כך שזה מרגיש פחות כמו לעבוד לבד.',
+    'One step on screen, a timer, and a soundscape. The FOCO companion': 'צעד אחד על המסך, טיימר ופס קול. החבר של פוקו שומר אתכם מחוברים, כך שזה מרגיש פחות כמו לעבוד לבד.',
     'Study, Jazzy, Chill or Rainy soundscapes': 'פסי קול: Study, Jazzy, Chill, Rainy',
     'AI focus companion': 'חבר פוקוס עם AI',
-    'Drift happens; FOCO brings you back': 'הדעת נודדת? FOCO מחזירה אתכם',
+    'Drift happens; FOCO brings you back': 'הדעת נודדת? פוקו מחזירה אתכם',
     'Focus sounds': 'צלילי פוקוס',
     'Some brains need rain.': 'יש מוחות שצריכים גשם.',
     'Some need jazz. Some need nothing at all.': "יש שצריכים ג'אז. ויש שצריכים שקט מוחלט.",
@@ -103,7 +103,7 @@ module.exports = {
     'ADHD progress tracking': 'מעקב התקדמות',
     'See proof': 'הוכחה',
     "you're moving.": 'שאתם מתקדמים.',
-    'Finish a step and FOCO celebrates it with you, then counts it': 'מסיימים צעד, ו-FOCO חוגגת איתכם ואז סופרת: את הסשן הזה, את הסך היומי, את הרצף ואת דקות הפוקוס לאורך זמן. ניצחונות קטנים שרואים.',
+    'Finish a step and FOCO celebrates it with you, then counts it': 'מסיימים צעד, ופוקו חוגגת איתכם ואז סופרת: את הסשן הזה, את הסך היומי, את הרצף ואת דקות הפוקוס לאורך זמן. ניצחונות קטנים שרואים.',
     'Streaks and focus minutes': 'רצפים ודקות פוקוס',
     'Focus sessions finished': 'סשנים של פוקוס שהושלמו',
     'Tasks and steps done, and where your minutes went': 'משימות וצעדים שבוצעו, ולאן הלכו הדקות',
@@ -114,12 +114,12 @@ module.exports = {
     'starting.': 'מתחילים.',
     'App Store · 16 ratings': 'App Store · 16 דירוגים',
     'Google Play · 28 ratings': 'Google Play · 28 דירוגים',
-    '"When I have too much on my mind, FOCO helps me turn my thoughts into manageable tasks.': '"כשיש לי יותר מדי בראש, FOCO עוזרת לי להפוך את המחשבות למשימות שאפשר לעמוד בהן. אפשר לפרק דברים לצעדים קטנים ולהתמקד במה שבא אחר כך." (תורגם מאנגלית)',
+    '"When I have too much on my mind, FOCO helps me turn my thoughts into manageable tasks.': '"כשיש לי יותר מדי בראש, פוקו עוזרת לי להפוך את המחשבות למשימות שאפשר לעמוד בהן. אפשר לפרק דברים לצעדים קטנים ולהתמקד במה שבא אחר כך." (תורגם מאנגלית)',
     'freeze in front of a task they know they need to do, five or more times a day': 'קופאים מול משימה שהם יודעים שצריך לעשות, חמש פעמים ביום או יותר',
     'say the first thing they feel is simply not knowing where to start': 'אומרים שהדבר הראשון שהם מרגישים הוא פשוט לא לדעת מאיפה להתחיל',
     'rate working alongside someone as helpful or life-changing': 'מדרגים עבודה לצד מישהו כמועילה או כמשנה חיים',
     'say the help they want most is breaking down the first step': 'אומרים שהעזרה שהם הכי רוצים היא פירוק הצעד הראשון',
-    'FOCO Research, n=194': 'מחקר של FOCO על 194 משיבים',
+    'FOCO Research, n=194': 'מחקר של פוקו על 194 משיבים',
 
     // pricing (Israeli App Store prices, 2026-12-18)
     'Pricing': 'מחירים',
@@ -144,25 +144,25 @@ module.exports = {
 
     // FAQ
     'FAQ': 'שאלות נפוצות',
-    'FOCO answers,': 'כל התשובות על FOCO,',
+    'FOCO answers,': 'כל התשובות על פוקו,',
     'in one place.': 'במקום אחד.',
     'What is task paralysis?': 'מה זה תקיעות במשימות?',
     'Task paralysis is the gap between knowing what you need to do and being able to start it.': 'תקיעות במשימות (task paralysis) היא הפער בין לדעת מה צריך לעשות לבין להצליח להתחיל. לא מתחמקים מהמשימה ולא שוכחים אותה, פשוט לא מצליחים לעשות את הצעד הראשון. היא מתוארת הרבה לצד הפרעת קשב, וקשורה ליכולת ליזום משימות, אחד התפקודים הניהוליים.',
     'Read the full breakdown of ADHD task paralysis': 'עוד על תקיעות במשימות (באנגלית)',
     'Can an app actually help with task paralysis?': 'אפליקציה באמת יכולה לעזור עם תקיעות?',
-    'It can if it targets the right moment. Most productivity apps assume you can start': 'כן, אם היא מכוונת לרגע הנכון. רוב אפליקציות הפרודוקטיביות מניחות שאפשר להתחיל, אז הן נותנות רשימה ארוכה יותר. FOCO נותנת תת-משימה אחת בכל פעם, אף פעם לא את כל המשימה, וחבר פוקוס עם AI נשאר איתכם בזמן העבודה. השילוב הזה מכוון בדיוק להתחלה, לא לתכנון.',
+    'It can if it targets the right moment. Most productivity apps assume you can start': 'כן, אם היא מכוונת לרגע הנכון. רוב אפליקציות הפרודוקטיביות מניחות שאפשר להתחיל, אז הן נותנות רשימה ארוכה יותר. פוקו נותנת תת-משימה אחת בכל פעם, אף פעם לא את כל המשימה, וחבר פוקוס עם AI נשאר איתכם בזמן העבודה. השילוב הזה מכוון בדיוק להתחלה, לא לתכנון.',
     'Compare apps for task paralysis': 'השוואת אפליקציות לתקיעות (באנגלית)',
-    'Is FOCO an ADHD planner app?': 'FOCO היא אפליקציה לניהול משימות לקשב וריכוז?',
-    'Yes. FOCO is an ADHD planner app with a built-in calendar and reminders, built around the hardest part': 'כן. FOCO היא אפליקציה לניהול משימות לקשב וריכוז, עם יומן ותזכורות מובנים, שנבנתה סביב החלק הכי קשה: להתחיל. מוסיפים משימות בקול, בטקסט או בצילום של רשימה בכתב יד, ונגיעה אחת מפרקת משימה לצעדים קטנים עם זמן.',
+    'Is FOCO an ADHD planner app?': 'פוקו היא אפליקציה לניהול משימות לקשב וריכוז?',
+    'Yes. FOCO is an ADHD planner app with a built-in calendar and reminders, built around the hardest part': 'כן. פוקו היא אפליקציה לניהול משימות לקשב וריכוז, עם יומן ותזכורות מובנים, שנבנתה סביב החלק הכי קשה: להתחיל. מוסיפים משימות בקול, בטקסט או בצילום של רשימה בכתב יד, ונגיעה אחת מפרקת משימה לצעדים קטנים עם זמן.',
     'Is this just another to-do app?': 'זו עוד אפליקציית משימות?',
-    "No. To-do apps assume you can start. FOCO assumes you can't, and solves that.": 'לא. אפליקציות משימות מניחות שאפשר להתחיל. FOCO מניחה שלא, ופותרת את זה.',
+    "No. To-do apps assume you can start. FOCO assumes you can't, and solves that.": 'לא. אפליקציות משימות מניחות שאפשר להתחיל. פוקו מניחה שלא, ופותרת את זה.',
     "What if I've tried everything already?": 'ומה אם כבר ניסיתי הכול?',
-    "That's exactly who FOCO is for. Most tools fail because they expect motivation. FOCO removes the need for it.": 'בדיוק בשבילכם FOCO נבנתה. רוב הכלים נכשלים כי הם מצפים למוטיבציה. FOCO מורידה את הצורך בה.',
+    "That's exactly who FOCO is for. Most tools fail because they expect motivation. FOCO removes the need for it.": 'בדיוק בשבילכם פוקו נבנתה. רוב הכלים נכשלים כי הם מצפים למוטיבציה. פוקו מורידה את הצורך בה.',
     'Do I need ADHD?': 'צריך הפרעת קשב כדי להשתמש?',
-    'No. If you struggle to start, FOCO helps. Diagnosed or not.': 'לא. אם קשה לכם להתחיל, FOCO עוזרת. עם אבחנה או בלי.',
+    'No. If you struggle to start, FOCO helps. Diagnosed or not.': 'לא. אם קשה לכם להתחיל, פוקו עוזרת. עם אבחנה או בלי.',
     'What if I lose focus again?': 'ומה אם הריכוז ילך שוב?',
-    "You will. That's normal. FOCO is built for that. It gently brings you back, without guilt.": 'הוא ילך. זה נורמלי. FOCO בנויה בדיוק בשביל זה, ומחזירה אתכם בעדינות, בלי רגשות אשם.',
-    'How much does FOCO cost?': 'כמה FOCO עולה?',
+    "You will. That's normal. FOCO is built for that. It gently brings you back, without guilt.": 'הוא ילך. זה נורמלי. פוקו בנויה בדיוק בשביל זה, ומחזירה אתכם בעדינות, בלי רגשות אשם.',
+    'How much does FOCO cost?': 'כמה פוקו עולה?',
     'The yearly plan is $59 a year and starts with a 7-day free trial in the App Store or Google Play.': 'המנוי השנתי עולה ₪199.90 לשנה ומתחיל ב-7 ימי ניסיון חינם. המנוי החודשי עולה ₪29.90 לחודש.',
     'Can I cancel anytime?': 'אפשר לבטל בכל רגע?',
     'Yes. No commitment. No tricks. You cancel in the App Store or Google Play.': 'כן. בלי התחייבות ובלי אותיות קטנות. מבטלים ב-App Store או ב-Google Play.',
@@ -170,21 +170,21 @@ module.exports = {
     // closing
     "You're not stuck.": 'אתם לא תקועים.',
     "You just don't have a starting point.": 'פשוט חסרה לכם נקודת התחלה.',
-    'FOCO gives you one.': 'FOCO נותנת לכם אחת.',
+    'FOCO gives you one.': 'פוקו נותנת לכם אחת.',
 
   },
 
   // alt text and aria labels
   attrs: {
-    'FOCO staring at an empty page while the clock ticks': 'FOCO בוהה בדף ריק בזמן שהשעון מתקתק',
-    'FOCO busy sorting pencils instead of the real task': 'FOCO עסוקה בסידור עפרונות במקום במשימה האמיתית',
-    'FOCO dazed by a phone while the clock spins': 'FOCO מהופנטת מהטלפון בזמן שהשעון רץ',
-    'FOCO sleepily flipping the calendar to tomorrow': 'FOCO מעבירה בעייפות את לוח השנה למחר',
-    'FOCO breaks Reply to important emails into five timed steps': 'FOCO מפרקת את "לענות למיילים חשובים" לחמישה צעדים עם זמן',
-    'FOCO day view with tasks for Wednesday': 'תצוגת היום ב-FOCO עם המשימות של יום רביעי',
-    'FOCO focus mode with soundscape options': 'מצב פוקוס ב-FOCO עם בחירת פסי קול',
-    'FOCO completion screen: You did it, step complete, Reply to important emails': 'מסך הסיום ב-FOCO: הצלחתם, הצעד הושלם',
-    'What FOCO does': 'מה FOCO עושה',
+    'FOCO staring at an empty page while the clock ticks': 'פוקו בוהה בדף ריק בזמן שהשעון מתקתק',
+    'FOCO busy sorting pencils instead of the real task': 'פוקו עסוקה בסידור עפרונות במקום במשימה האמיתית',
+    'FOCO dazed by a phone while the clock spins': 'פוקו מהופנטת מהטלפון בזמן שהשעון רץ',
+    'FOCO sleepily flipping the calendar to tomorrow': 'פוקו מעבירה בעייפות את לוח השנה למחר',
+    'FOCO breaks Reply to important emails into five timed steps': 'פוקו מפרקת את "לענות למיילים חשובים" לחמישה צעדים עם זמן',
+    'FOCO day view with tasks for Wednesday': 'תצוגת היום בפוקו עם המשימות של יום רביעי',
+    'FOCO focus mode with soundscape options': 'מצב פוקוס בפוקו עם בחירת פסי קול',
+    'FOCO completion screen: You did it, step complete, Reply to important emails': 'מסך הסיום בפוקו: הצלחתם, הצעד הושלם',
+    'What FOCO does': 'מה פוקו עושה',
     'Download on the App Store': 'להורדה ב-App Store',
     'Get it on Google Play': 'להורדה ב-Google Play',
     'Previous card': 'הכרטיס הקודם',

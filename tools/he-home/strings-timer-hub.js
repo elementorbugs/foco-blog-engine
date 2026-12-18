@@ -3,7 +3,7 @@ const T = require('./strings-timer.js');
 const EN = ' (באנגלית)';
 module.exports = {
   seo: {
-    title: 'טיימר אונליין ויזואלי: חינם, בלי הרשמה | FOCO',
+    title: 'טיימר אונליין ויזואלי: חינם, בלי הרשמה | פוקו',
     description: 'טיימר אונליין חינמי שרואים בעיניים: הצבע מתכווץ ככל שהדקות עוברות. לעבודה, ללימודים, לכיתה ולילדים. עובד בטלפון ובמחשב, בלי הרשמה.',
   },
   keepAsIs: T.keepAsIs, attrs: T.attrs, svgText: T.svgText, jsReplace: T.jsReplace,
@@ -71,6 +71,6 @@ module.exports = {
     'What do the halfway and last-minute cues do?': 'מה עושים הצלילים בחצי הזמן ובדקה האחרונה?',
     'They play a soft sound and brighten the wedge at the halfway mark and with one minute left, so you notice time passing before it runs out. Turn them off in settings.': 'הם משמיעים צליל רך ומאירים את הפרוסה בחצי הזמן וכשנשארה דקה, כדי ששמים לב שהזמן עובר לפני שהוא נגמר. אפשר לכבות אותם בהגדרות.',
     'Is there a visual timer app?': 'יש אפליקציה של טיימר ויזואלי?',
-    'FOCO, our ADHD planner for iPhone and Android, has a focus timer with a companion and calm music, and it breaks stuck tasks into small timed steps first.': 'ל-FOCO, האפליקציה שלנו לניהול משימות לאייפון ולאנדרואיד, יש טיימר פוקוס עם דמות מלווה ומוזיקה רגועה, והיא קודם מפרקת משימות תקועות לצעדים קטנים עם זמן.',
+    'FOCO, our ADHD planner for iPhone and Android, has a focus timer with a companion and calm music, and it breaks stuck tasks into small timed steps first.': 'לפוקו, האפליקציה שלנו לניהול משימות לאייפון ולאנדרואיד, יש טיימר פוקוס עם דמות מלווה ומוזיקה רגועה, והיא קודם מפרקת משימות תקועות לצעדים קטנים עם זמן.',
   }, require('./strings-timer-lengths.js')),
 };

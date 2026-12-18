@@ -3,7 +3,7 @@ const T = require('./strings-timer.js');
 const EN = ' (באנגלית)';
 module.exports = {
   seo: {
-    title: 'טיימר 10 דקות: טיימר ויזואלי אונליין בחינם | FOCO',
+    title: 'טיימר 10 דקות: טיימר ויזואלי אונליין בחינם | פוקו',
     description: 'טיימר 10 דקות חינמי שרואים בעיניים: ספרינט קצר שאפשר באמת לסיים. כותבים את המשימה, לוחצים התחלה ורואים את הצבע נעלם. בלי הרשמה.',
   },
   keepAsIs: T.keepAsIs, attrs: T.attrs, svgText: T.svgText, jsReplace: T.jsReplace,
