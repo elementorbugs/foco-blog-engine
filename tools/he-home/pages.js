@@ -21,6 +21,10 @@ module.exports = [
     title: 'על FOCO', menu: 'על פוקו', strings: 'strings-about.js',
   },
   {
+    key: 'get', src: 'pages-live/1152.rendered.html', en: '/get-foco/', path: '/he/get-foco/', slug: 'get-foco', parentSlug: 'he',
+    title: 'להורדת FOCO', strings: 'strings-get.js',
+  },
+  {
     key: 'features', src: 'pages-live/1157.rendered.html', en: '/features/', path: '/he/features/', slug: 'features', parentSlug: 'he',
     title: "הפיצ'רים של FOCO", menu: "פיצ'רים", strings: 'strings-features.js',
   },
