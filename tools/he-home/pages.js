@@ -32,4 +32,9 @@ module.exports = [
     key: 'timer-10', src: 'pages-live/5579.rendered.html', en: '/visual-timer/10-minute/', path: '/he/timer/10-minute/', slug: '10-minute', parentSlug: 'timer',
     title: 'טיימר 10 דקות', strings: 'strings-timer-10.js',
   },
+  // the other timer lengths: one Hebrew page each, text in strings-timer-presets.js
+  ...[[1, 5575], [2, 5576], [3, 5577], [15, 5580], [20, 5581], [25, 5582], [30, 5583], [45, 5584], [60, 5585]].map(([n, id]) => ({
+    key: 'timer-' + n, src: 'pages-live/' + id + '.rendered.html', en: '/visual-timer/' + n + '-minute/', path: '/he/timer/' + n + '-minute/',
+    slug: n + '-minute', parentSlug: 'timer', title: n === 1 ? 'טיימר דקה' : 'טיימר ' + n + ' דקות', strings: require('./strings-timer-presets.js')[n],
+  })),
 ];

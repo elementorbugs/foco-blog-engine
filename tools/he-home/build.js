@@ -34,11 +34,11 @@ function plainLinks(page, indent) {
 }
 
 function build(page) {
-  const S = require('./' + page.strings);
+  const S = typeof page.strings === 'string' ? require('./' + page.strings) : page.strings;
   let html = fs.readFileSync(path.join(ROOT, page.src), 'utf8');
   const missing = [];
   const used = new Set();
-  const textMap = Object.assign({}, COMMON.text, S.text);
+  const textMap = Object.assign({}, COMMON.text, S.shared || {}, S.text); // shared: used on some pages only, not reported as unused
   const attrMap = Object.assign({}, COMMON.attrs, S.attrs || {});
   const keepAsIs = COMMON.keepAsIs.concat(S.keepAsIs || []);
 
