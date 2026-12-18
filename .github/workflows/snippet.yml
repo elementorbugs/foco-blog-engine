@@ -1,0 +1,80 @@
+name: Code Snippet Sync
+
+# Fetches a Code Snippets plugin snippet into the repo, or deploys the repo file to it.
+# deploy refuses if the live snippet changed since the last fetch/deploy (see scripts/snippet-sync.js),
+# so a deploy never wipes an edit made in wp-admin. Both actions commit the file and its .base hash to main.
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: 'fetch (live -> repo) or deploy (repo -> live)'
+        type: choice
+        required: true
+        default: fetch
+        options: [fetch, deploy]
+      id:
+        description: 'Snippet ID (see homepage-backup/SNIPPETS.md)'
+        type: string
+        required: true
+      file:
+        description: 'Repo file, e.g. homepage-backup/post-app-cta-snippet.php'
+        type: string
+        required: true
+      force:
+        description: 'deploy only: skip the live-changed check'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snippet-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Check inputs
+        env:
+          ID: ${{ inputs.id }}
+          FILE: ${{ inputs.file }}
+        run: |
+          [[ "$ID" =~ ^[0-9]+$ ]] || { echo "::error::id must be a number"; exit 1; }
+          [[ "$FILE" =~ ^homepage-backup/[a-z0-9-]+\.php$ ]] || { echo "::error::file must look like homepage-backup/name.php"; exit 1; }
+
+      - name: Sync
+        env:
+          WP_HOST: ${{ secrets.WP_HOST }}
+          WP_USER: ${{ secrets.WP_USER }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+          ACTION: ${{ inputs.action }}
+          ID: ${{ inputs.id }}
+          FILE: ${{ inputs.file }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          args=("$ACTION" "$ID" "$FILE")
+          [ "$FORCE" = "true" ] && args+=(--force)
+          node scripts/snippet-sync.js "${args[@]}"
+
+      - name: Commit the file and its base hash
+        env:
+          ACTION: ${{ inputs.action }}
+          ID: ${{ inputs.id }}
+          FILE: ${{ inputs.file }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$FILE" "$FILE.base"
+          git diff --cached --quiet && { echo "Nothing new to save"; exit 0; }
+          git commit -m "Snippet #$ID $ACTION: $FILE"
+          git pull --rebase -q origin main
+          git push
