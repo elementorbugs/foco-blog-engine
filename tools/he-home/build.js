@@ -52,6 +52,9 @@ mid = mid.replace(/(alt|aria-label)="([^"]+)"/g, (m, a, v) => (S.attrs[norm(v)] 
 mid = mid.replace(/\u0000(\d+)\u0000/g, (m, i) => keep[+i]);
 html = html.slice(0, start) + mid + html.slice(end);
 
+// 3b. inline left alignment (it beats any stylesheet rule): flip it to the right
+html = html.replace(/text-align:\s*left/g, 'text-align:right');
+
 // 3a. the logo (header and footer) leads to the Hebrew home
 html = html.replace(/<a href="https:\/\/www\.tryfoco\.com\/" class="(logo|custom-logo-link)"/g, '<a href="https://www.tryfoco.com/he/" class="$1"');
 

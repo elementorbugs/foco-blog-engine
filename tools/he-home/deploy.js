@@ -25,12 +25,12 @@ const BASE = 'https://' + (env.WP_HOST || '').replace(/^https?:\/\//, '').replac
 const AUTH = 'Basic ' + Buffer.from(env.WP_USER + ':' + env.WP_APP_PASSWORD).toString('base64');
 
 async function wp(method, route, body) {
-  for (let i = 0; i < 4; i++) {
+  for (let i = 0; i < 6; i++) {
     const res = await fetch(BASE + route, { method, headers: { Authorization: AUTH, ...(body ? { 'Content-Type': 'application/json' } : {}) }, body: body ? JSON.stringify(body) : undefined });
     const text = await res.text();
     try { return { status: res.status, json: JSON.parse(text), text }; } catch (e) {}
     console.warn('  no JSON from ' + method + ' ' + route + ' (HTTP ' + res.status + '), retrying');
-    await new Promise((r) => setTimeout(r, 20000));
+    await new Promise((r) => setTimeout(r, 30000));
   }
   throw new Error('no JSON from ' + method + ' ' + route + ' (bot protection?)');
 }
