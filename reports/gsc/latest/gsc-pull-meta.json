@@ -1,10 +1,10 @@
 {
-  "lastRun": "2026-12-10T09:15:52.568Z",
-  "startDate": "2026-09-09",
-  "endDate": "2026-12-07",
+  "lastRun": "2026-12-18T06:48:02.939Z",
+  "startDate": "2026-09-17",
+  "endDate": "2026-12-15",
   "counts": {
-    "queries": 6580,
-    "pages": 474,
-    "queryPage": 10492
+    "queries": 8037,
+    "pages": 513,
+    "queryPage": 12770
   }
 }
