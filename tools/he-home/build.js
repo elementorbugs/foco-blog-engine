@@ -26,6 +26,15 @@ const used = new Set();
 // 1. the explainer paragraph is split into one span per word (for an animation): rebuild it word by word
 html = html.replace(/<p class="fhg-say">[\s\S]*?<\/p>/, () => '<p class="fhg-say">' + S.explainer.split(' ').map((w, i) => '<span class="fhg-w" style="--i:' + i + '">' + enc(w) + '</span>').join(' ') + '</p>');
 
+// 1b. "Do I need ADHD?" moves up to second place in the FAQ, so visitors without a diagnosis see it early
+{
+  const m = html.match(/<details><summary>Do I need ADHD\?<\/summary>[\s\S]*?<\/details>/);
+  const first = html.match(/<details open><summary>What is task paralysis\?<\/summary>[\s\S]*?<\/details>/);
+  if (!m || !first) throw new Error('FAQ items not found for reordering');
+  html = html.replace(m[0], '');
+  html = html.replace(first[0], first[0] + m[0]);
+}
+
 // 2. every other visible text node, looked up by its English text (exact, or by prefix for long ones)
 const keys = Object.keys(S.text).map((k) => [norm(k), S.text[k], k]);
 function lookup(t) {
