@@ -10,6 +10,27 @@
 const K = require('./chart-kit');
 
 module.exports = {
+  // ── Hebrew posts (2026-12-18): English Pexels queries, Hebrew H2 anchors ──
+  'kashev-vericuz': { postId: null, file: 'post-kashev-vericuz.html', pexelsPlans: [
+    { query: 'woman working laptop focused home office', anchor: '<h2>למה כל כך קשה להתרכז עם ADHD?</h2>' },
+    { query: 'phone face down desk notebook timer',      anchor: '<h2>אילו טכניקות ריכוז כדאי לנסות עכשיו?</h2>' },
+    { query: 'mother working from home laptop kitchen',  anchor: '<h2>איך מתמודדים עם הסחות דעת בעבודה מהבית?</h2>' },
+  ] },
+  'dachyanut': { postId: null, file: 'post-dachyanut.html', pexelsPlans: [
+    { query: 'woman staring at laptop overwhelmed',      anchor: '<h2>למה אנחנו דוחים משימות שאנחנו רוצים לעשות?</h2>' },
+    { query: 'hand writing first step notebook',         anchor: '<h2>איך מפסיקים לדחות ומתחילים?</h2>' },
+    { query: 'calm woman coffee planning morning',       anchor: '<h2>מה עושים כשהדחיינות חוזרת שוב ושוב?</h2>' },
+  ] },
+  'nihul-zman-adhd': { postId: null, file: 'post-nihul-zman-adhd.html', pexelsPlans: [
+    { query: 'clock desk calendar planning',             anchor: '<h2>למה ניהול זמן קשה יותר עם ADHD?</h2>' },
+    { query: 'daily planner three tasks notebook',       anchor: '<h2>אילו עקרונות עוזרים לנהל זמן עם ADHD?</h2>' },
+    { query: 'busy mother laptop child home',            anchor: '<h2>איך מתכננים יום כשיש ילדים, עבודה ועסק?</h2>' },
+  ] },
+  'shitat-pomodoro': { postId: null, file: 'post-shitat-pomodoro.html', pexelsPlans: [
+    { query: 'tomato kitchen timer desk',                anchor: '<h2>מה זו שיטת פומודורו?</h2>' },
+    { query: 'person taking break stretching office',    anchor: '<h2>למה הפסקות קצרות עוזרות להתרכז?</h2>' },
+    { query: 'student studying timer headphones',        anchor: '<h2>האם פומודורו מתאים לקשב וריכוז?</h2>' },
+  ] },
 
   // ── SPOKE: Why You Keep Abandoning ADHD Planner Apps ───────────────────
   // NOTE: this post uses CUSTOM light-native infographics (not the K.* dark-card

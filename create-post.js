@@ -108,6 +108,8 @@ const PEXELS_KEY = (!skipPexels && fs.existsSync(PEXELS_KEY_PATH)) ? fs.readFile
 
 if (!keyword) { console.error('❌ --keyword="..." is REQUIRED.'); process.exit(1); }
 if (!fs.existsSync(file)) { console.error('❌ File not found:', file); process.exit(1); }
+// Hebrew posts (H1 in Hebrew): RTL wrapper, Hebrew TOC/captions, Hebrew-aware FAQ and heading ids.
+const HE = /<h1[^>]*>[^<]*[\u0590-\u05FF]/.test(fs.readFileSync(file, 'utf8'));
 if (!fs.existsSync(COVERS_DIR)) fs.mkdirSync(COVERS_DIR, { recursive: true });
 
 const slug = path.basename(file).replace(/^post-/, '').replace(/\.html$/, '');
@@ -194,7 +196,7 @@ function parseAndValidate(html) {
   out.hasTldr = /class="foco-tldr"/.test(html);
   if (!out.hasTldr) out.warnings.push('No TL;DR box — GEO impact, will auto-inject if possible');
 
-  out.hasFaq = /<h2[^>]*>\s*FAQ|frequently asked/i.test(html);
+  out.hasFaq = /<h2[^>]*>\s*(FAQ|שאלות נפוצות)|frequently asked/i.test(html);
   if (!out.hasFaq) out.warnings.push('No FAQ section detected — FAQ schema will be skipped');
 
   out.hasKeyTakeaways = /class="foco-key-takeaways"|<h2[^>]*>\s*Key Takeaways/i.test(html);
@@ -295,17 +297,17 @@ function splitLongParagraphs(content, maxSentences = 3) {
 }
 
 // ─── STEP 3: TABLE OF CONTENTS ───────────────────────────────────────────────
-function slugifyHeading(t) { return t.toLowerCase().replace(/[^a-z0-9\s-]/g, '').trim().replace(/\s+/g, '-').replace(/-+/g, '-').slice(0, 60); }
+function slugifyHeading(t) { return t.toLowerCase().replace(/[^a-z0-9\u0590-\u05ff\s-]/g, '').trim().replace(/\s+/g, '-').replace(/-+/g, '-').slice(0, 60); }
 
 function injectTableOfContents(content) {
-  if (/<h2[^>]*>\s*Table of Contents\s*<\/h2>/i.test(content)) return { content, count: 0, msg: 'TOC already present' };
+  if (/<h2[^>]*>\s*(Table of Contents|תוכן עניינים)\s*<\/h2>/i.test(content)) return { content, count: 0, msg: 'TOC already present' };
   // A page can opt out (e.g. a download page where the files should come first): <!-- no-toc -->
   if (content.includes('<!-- no-toc -->')) return { content, count: 0, msg: 'TOC skipped (no-toc marker)' };
   const entries = [], used = new Set();
   let withIds = content.replace(/<h2(?:\s+[^>]*)?>([\s\S]*?)<\/h2>/g, (match, inner) => {
     const text = inner.replace(/<[^>]+>/g, '').trim();
     if (!text) return match;
-    if (/^(table of contents|the bottom line|key takeaways|faq|frequently asked questions)$/i.test(text)) return match;
+    if (/^(table of contents|the bottom line|key takeaways|faq|frequently asked questions|תוכן עניינים|נקודות עיקריות|שאלות נפוצות|מקורות)$/i.test(text)) return match;
     if (/id\s*=/.test(match)) {
       const idMatch = match.match(/id\s*=\s*["']([^"']+)["']/);
       if (idMatch) entries.push({ id: idMatch[1], text });
@@ -320,7 +322,7 @@ function injectTableOfContents(content) {
 
   if (entries.length < 3) return { content: withIds, count: 0, msg: 'not enough h2 sections for TOC' };
 
-  const toc = `\n<h2>Table of Contents</h2>\n<ol>\n${entries.map(e => `  <li><a href="#${e.id}">${e.text}</a></li>`).join('\n')}\n</ol>\n`;
+  const toc = `\n<h2>${HE ? 'תוכן עניינים' : 'Table of Contents'}</h2>\n<ol>\n${entries.map(e => `  <li><a href="#${e.id}">${e.text}</a></li>`).join('\n')}\n</ol>\n`;
 
   // Insert after Key Takeaways div, OR before first H2 if not found
   const ktClose = withIds.indexOf('</div>', withIds.indexOf('class="foco-key-takeaways"'));
@@ -355,7 +357,8 @@ function extractInternalLinks(content) {
 // Links can point at posts or at pages (tools like /body-doubling/), so look in both.
 async function checkSlugInWp(slug) {
   const post = await checkSlugOfType(slug, 'posts');
-  return post.exists ? post : checkSlugOfType(slug, 'pages');
+  // Nested pages (he/timer, he/timer/25-minute) are looked up by their last segment.
+  return post.exists ? post : checkSlugOfType(slug.split('/').pop(), 'pages');
 }
 
 function checkSlugOfType(slug, type) {
@@ -594,7 +597,7 @@ async function injectPexelsFromPlans(content, slug, plans) {
     if (!await downloadToFile(url, localPath)) continue;
     const media = await wpUploadJpg(localPath, `${slug}-${photo.id}.jpg`, altText);
     if (!media || !media.id) continue;
-    const fig = `\n\n<!-- wp:html --><figure class="foco-img" style="margin:28px 0"><img src="${media.source_url}" alt="${altText.replace(/"/g, '&quot;')}" loading="lazy" style="width:100%;height:auto;border-radius:14px;display:block;border:1px solid rgba(167,139,250,0.18)"/><figcaption style="font-size:13px;color:#B8B0CC;text-align:center;margin-top:8px;font-style:italic;opacity:0.75">Photo: ${photographer} via Pexels</figcaption></figure><!-- /wp:html -->\n`;
+    const fig = `\n\n<!-- wp:html --><figure class="foco-img" style="margin:28px 0"><img src="${media.source_url}" alt="${altText.replace(/"/g, '&quot;')}" loading="lazy" style="width:100%;height:auto;border-radius:14px;display:block;border:1px solid rgba(167,139,250,0.18)"/><figcaption style="font-size:13px;color:#B8B0CC;text-align:center;margin-top:8px;font-style:italic;opacity:0.75">${HE ? `צילום: ${photographer} דרך Pexels` : `Photo: ${photographer} via Pexels`}</figcaption></figure><!-- /wp:html -->\n`;
     content = content.slice(0, idx + anchorText.length) + fig + content.slice(idx + anchorText.length);
     added++;
   }
@@ -610,10 +613,11 @@ const FOCO_SHOTS = [
   { url: 'https://www.tryfoco.com/wp-content/uploads/2026/05/foco-app-screenshot-scaled.png', alt: 'FOCO app screenshot: focus mode with a built-in timer', cap: 'Inside the FOCO app: focus mode keeps you on one step', max: 300, radius: 22 },
 ];
 function focoShotFig(s) {
+  if (HE) s = Object.assign({}, s, s.max > 400 ? { alt: 'פוקו, אפליקציה לקשב וריכוז שבנויה סביב התחלת משימות', cap: 'פוקו נבנה בשביל ההתחלה, לא רק בשביל התכנון' } : { alt: 'צילום מסך מאפליקציית פוקו: מצב פוקוס עם טיימר', cap: 'בתוך פוקו: מצב פוקוס שומר אתכם על צעד אחד' });
   return `\n\n<!-- wp:html --><figure class="foco-img" style="margin:28px auto;max-width:${s.max}px;text-align:center"><img src="${s.url}" alt="${s.alt}" loading="lazy" style="width:100%;height:auto;border-radius:${s.radius}px;display:block;border:1px solid rgba(167,139,250,0.22)"/><figcaption style="font-size:13px;color:#B8B0CC;text-align:center;margin-top:8px;font-style:italic;opacity:0.8">${s.cap}</figcaption></figure><!-- /wp:html -->\n`;
 }
 function injectFocoScreenshots(content) {
-  const h2s = [...content.matchAll(/<h2[^>]*>([^<]+)<\/h2>/g)].filter(m => !/key takeaways|table of contents/i.test(m[1]));
+  const h2s = [...content.matchAll(/<h2[^>]*>([^<]+)<\/h2>/g)].filter(m => !/key takeaways|table of contents|נקודות עיקריות|תוכן עניינים/i.test(m[1]));
   if (!h2s.length) return { content, added: 0, msg: 'no H2 anchors' };
   let added = 0;
   // lifestyle shot after the first content H2
@@ -631,7 +635,7 @@ async function injectPexelsImages(content, kw, slug) {
   const allH2 = [...content.matchAll(/<h2[^>]*>([\s\S]*?)<\/h2>/gi)];
   const contentH2s = allH2.filter(m => {
     const t = m[1].replace(/<[^>]+>/g, '').trim();
-    return !/^(table of contents|key takeaways|faq|frequently asked questions|the bottom line)$/i.test(t);
+    return !/^(table of contents|key takeaways|faq|frequently asked questions|the bottom line|תוכן עניינים|נקודות עיקריות|שאלות נפוצות|מקורות)$/i.test(t);
   });
 
   const anchors = [];
@@ -662,7 +666,7 @@ async function injectPexelsImages(content, kw, slug) {
     if (!await downloadToFile(url, localPath)) continue;
     const media = await wpUploadJpg(localPath, `${slug}-${photo.id}.jpg`, altText);
     if (!media || !media.id) continue;
-    const fig = `\n\n<!-- wp:html --><figure class="foco-img" style="margin:24px 0"><img src="${media.source_url}" alt="${altText.replace(/"/g, '&quot;')}" loading="lazy" style="width:100%;height:auto;border-radius:14px;display:block"/><figcaption style="font-size:13px;color:#B8B0CC;text-align:center;margin-top:8px;font-style:italic;opacity:0.75">Photo: ${photographer} via Pexels</figcaption></figure><!-- /wp:html -->\n`;
+    const fig = `\n\n<!-- wp:html --><figure class="foco-img" style="margin:24px 0"><img src="${media.source_url}" alt="${altText.replace(/"/g, '&quot;')}" loading="lazy" style="width:100%;height:auto;border-radius:14px;display:block"/><figcaption style="font-size:13px;color:#B8B0CC;text-align:center;margin-top:8px;font-style:italic;opacity:0.75">${HE ? `צילום: ${photographer} דרך Pexels` : `Photo: ${photographer} via Pexels`}</figcaption></figure><!-- /wp:html -->\n`;
     content = content.slice(0, idx + after.length) + fig + content.slice(idx + after.length);
     added++;
   }
@@ -671,7 +675,7 @@ async function injectPexelsImages(content, kw, slug) {
 
 // ─── STEP 7: FAQ + HOWTO SCHEMA ──────────────────────────────────────────────
 function buildFaqSchema(content) {
-  const faqMatch = content.match(/<h2[^>]*>\s*FAQ[\s\S]*?(?=<h2[\s>]|$)/i);
+  const faqMatch = content.match(/<h2[^>]*>\s*(?:FAQ|שאלות נפוצות)[\s\S]*?(?=<h2[\s>]|$)/i);
   if (!faqMatch) return null;
   const block = faqMatch[0];
   const pairs = [];
@@ -797,9 +801,10 @@ function coverHtml(title, mascotPath) {
   // where the shell passes two chars, not a newline) into a real newline so the
   // split below breaks the line instead of printing "\n" as text on the cover.
   const titleHtml = title.replace(/\\n/g, '\n').split('\n').map(l => `<span>${l}</span>`).join('<br>');
-  return `<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+  return `<!DOCTYPE html><html><head><meta charset="utf-8">${HE ? '<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@800;900&display=swap" rel="stylesheet">' : ''}<style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{width:1200px;height:630px;overflow:hidden;font-family:'Inter',-apple-system,'Segoe UI',sans-serif}
+body{width:1200px;height:630px;overflow:hidden;font-family:${HE ? "'Heebo','Noto Sans Hebrew','DejaVu Sans'," : ''}'Inter',-apple-system,'Segoe UI',sans-serif}
+${HE ? '.title{direction:rtl;text-align:right;letter-spacing:0 !important}' : ''}
 .cover{width:1200px;height:630px;background:linear-gradient(135deg,${C.bg} 0%,${C.bg2} 30%,#1a0a2e 60%,#2d1257 100%);display:flex;align-items:center;position:relative;overflow:hidden}
 .cover::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 70% 30%,rgba(124,58,237,0.30),transparent 60%);pointer-events:none}
 .cover::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 50% 40% at 20% 90%,rgba(167,139,250,0.18),transparent 60%);pointer-events:none}
@@ -840,6 +845,7 @@ async function generateCover(slug, h1, coverTitleArg) {
   const ctx = await browser.newContext({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 1 });
   const pg = await ctx.newPage();
   await pg.goto('file:///' + htmlPath.replace(/\\/g, '/'));
+  await pg.evaluate(() => document.fonts.ready).catch(() => {});
   await pg.waitForTimeout(500);
   await pg.screenshot({ path: pngPath, type: 'png' });
   await browser.close();
@@ -1099,6 +1105,7 @@ async function generateCover(slug, h1, coverTitleArg) {
     }
   }
 
+  if (HE && !/class="foco-rtl"/.test(content)) content = `<div class="foco-rtl" dir="rtl" lang="he" style="direction:rtl;text-align:right">\n${content}\n</div>`;
   if (!dryRun) {
     const payload = { title: wpTitle, slug, content, categories: [classifyCategory(slug)], ...(mediaId && { featured_media: mediaId }) };
     if (postId) {
