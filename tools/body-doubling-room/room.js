@@ -1526,7 +1526,7 @@
         var n = lastRecap ? lastRecap.people : others().length;
         sub = (n ? 'Focused with ' + plural(n, 'other person', 'other people') : 'Focused with the FOCO table') + (sessionsToday > 1 ? ' · ' + plural(sessionsToday, 'session', 'sessions') + ' today' : '');
       } else {
-        sub = me ? 'Working on: ' + safeTask(me) : 'A live body doubling room for ADHD brains';
+        sub = me ? 'Working on: ' + safeTask(me) : 'A live online body doubling room';
       }
       x.fillStyle = '#b9b1cf';
       x.font = '500 ' + (story ? 44 : 38) + 'px Figtree';
@@ -1727,7 +1727,7 @@
     badge.innerHTML = '<i></i>Session recording · live room at <b>tryfoco.com/body-doubling</b>';
     document.getElementById('bdr').appendChild(badge);
     var title = el('div', 'bdr-tv-title');
-    title.innerHTML = '<span>Body double with me</span><em>ADHD · ' + (params.get('tv') || '1 hour pomodoro 25/5') + '</em>';
+    title.innerHTML = '<span>Body double with me</span><em>Focus room · ' + (params.get('tv') || '1 hour pomodoro 25/5') + '</em>';
     document.getElementById('bdr').appendChild(title);
     var cta = el('section', 'bdr-tv-cta');
     cta.innerHTML = '<p class="bdr-tv-cta-k">Focus with real people</p><h2>Join the live table, free</h2>' +
