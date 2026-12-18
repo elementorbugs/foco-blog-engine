@@ -1,0 +1,20 @@
+{
+ "flow-club-review": [
+  {
+   "old": "<p>We also post free <a href=\"https://www.tryfoco.com/body-doubling/\">body-doubling sessions</a> you can work along with.</p>",
+   "new": "<p>We also run a free <a href=\"https://www.tryfoco.com/body-doubling/\">online body doubling room</a> where you work next to real people, with no camera, no booking and no account.</p>"
+  }
+ ],
+ "dubbii-review": [
+  {
+   "old": "a focus timer runs with a body-doubling companion on screen, with no camera and no schedule. Our guide to <a href=\"https://www.tryfoco.com/task-initiation-deficit-explained/\">task initiation deficit</a> explains why that first step is often the hardest.</p>",
+   "new": "a focus timer runs with a body-doubling companion on screen, with no camera and no schedule. Our guide to <a href=\"https://www.tryfoco.com/task-initiation-deficit-explained/\">task initiation deficit</a> explains why that first step is often the hardest.</p>\n<p>If you want real people beside you without video, our free <a href=\"https://www.tryfoco.com/body-doubling/\">online body doubling room</a> is open 24/7: pick 15 to 90 minutes and work at one shared table, with no camera and no account.</p>"
+  }
+ ],
+ "body-doubling-adhd": [
+  {
+   "old": "<p>If you live alone and have no one available right now, the free FOCO body doubling session at the top of this page is built exactly for this. Press play and you have a session running in seconds.</p>",
+   "new": "<p>If you live alone and have no one available right now, the free FOCO body doubling session at the top of this page is built exactly for this. Press play and you have a session running in seconds.</p>\n<p>If you would rather work next to real people, our free <a href=\"https://www.tryfoco.com/body-doubling/\">online body doubling room</a> is open 24/7. Pick 15 to 90 minutes and focus at a shared table, with no camera and no account.</p>"
+  }
+ ]
+}
