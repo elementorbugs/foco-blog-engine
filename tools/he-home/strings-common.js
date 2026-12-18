@@ -27,7 +27,7 @@ module.exports = {
     'Terms': 'תנאי שימוש',
     'Accessibility': 'נגישות',
     'Cookie settings': 'הגדרות עוגיות',
-    '© 2026 FOCO. Built for ADHD minds.': '© 2026 פוקו. נבנתה בשביל מוחות עם קשב וריכוז.',
+    '© 2026 FOCO. Built for ADHD minds.': '© 2026 פוקו. נבנה בשביל מוחות עם קשב וריכוז.',
     'Made with care 💜': 'נעשה באהבה 💜',
 
     // cookie banner (from the consent snippet)
@@ -42,7 +42,7 @@ module.exports = {
     'AI splits it into steps': 'AI מפרק לצעדים',
     "You're not stuck.": 'אתם לא תקועים.',
     "You just don't have a starting point.": 'פשוט חסרה לכם נקודת התחלה.',
-    'FOCO gives you one.': 'פוקו נותנת לכם אחת.',
+    'FOCO gives you one.': 'פוקו נותן לכם אחת.',
     'FAQ': 'שאלות נפוצות',
   },
   attrs: {
