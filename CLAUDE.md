@@ -313,6 +313,14 @@ The room is NOT a WordPress post. It is `tools/body-doubling-room/` (index.html,
 - **Safety checks in deploy.js:** refuses unless on a clean main equal to origin/main, and refuses if the live page's `<meta name="foco-room-build">` commit is not in your history. `--force` (workflow input `force`) skips both; use it only after comparing live with the repo by hand.
 - **SEO title + meta description** live only in `index.html`; deploy.js copies them to RankMath. Since 2026-12-18 the room targets broad body doubling queries (app, online, study, coworking), not ADHD (Adi's call): keep ADHD out of its title, meta, H1 and FAQ.
 
+## Visual timer (/visual-timer/ + 11 preset pages)
+
+Same setup as the room: `tools/visual-timer/` folded into one document, served by Code Snippet #16 "FOCO visual timer".
+- **`main` is the only source of truth.** Never edit snippet #16 in wp-admin (on 2026-12-18 live held a Play UTM link that was in no commit).
+- **Deploy:** `gh workflow run timer-deploy.yml --ref main`, then purge Varnish. Same safety checks as the room (clean main, live `<meta name="foco-timer-build">` must be in history; `force` skips them).
+- Hub SEO title + meta description live only in `tools/visual-timer/index.html`; deploy.js copies them to RankMath. Hub FAQ is `faq.js`, preset pages come from `presets.js`.
+- Hub targets "visual timer", "visual timer for adhd", "classroom visual timer" (2026-12-18).
+
 ## Slug Mapping - pillars + spokes
 
 **Always verify a slug returns 200 before linking** (or accept that it's a known draft target):

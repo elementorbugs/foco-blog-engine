@@ -7,6 +7,14 @@
 // The build folds the tool into one document, cuts those regions out as {{VT:NAME}} tokens, and the snippet fills
 // them per page with PHP strtr(). The FAQ is rendered as static HTML and as FAQPage schema from the same source.
 // Rollback: wp-admin -> Snippets -> deactivate "FOCO visual timer", set the pages to draft.
+//   --force   skip the two safety checks below (only after comparing live with the repo by hand)
+// Safety checks, so a deploy never wipes changes (same as the body doubling room, added 2026-12-18 after live
+// held a Play Store UTM link that was in no commit):
+//   1. Deploys only from a clean checkout of main that is up to date with origin/main.
+//   2. Every build stamps <meta name="foco-timer-build" content="<commit>"> into every page. Before pushing, the
+//      live hub is fetched and its stamp must be a commit already in your history, or the deploy stops.
+// Preferred way to deploy: GitHub -> Actions -> "Visual Timer Deploy" (runs from main with the secrets).
+// SEO title + description of the hub live in index.html only; RankMath gets the same strings.
 const fs = require('fs');
 const path = require('path');
 
@@ -21,9 +29,12 @@ const PRESETS = require('../presets.js');
 const args = process.argv.slice(2);
 const BUILD_ONLY = args.includes('--build');
 const PUBLISH = args.includes('--publish');
+const FORCE = args.includes('--force');
+const { execSync } = require('child_process');
+const git = (cmd) => execSync('git ' + cmd, { cwd: SITE, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim();
 
-const env = {};
-fs.readFileSync(path.join(SITE, '.env'), 'utf8').split(/\r?\n/).forEach((l) => {
+const env = { WP_HOST: process.env.WP_HOST, WP_USER: process.env.WP_USER, WP_APP_PASSWORD: process.env.WP_APP_PASSWORD };
+if (fs.existsSync(path.join(SITE, '.env'))) fs.readFileSync(path.join(SITE, '.env'), 'utf8').split(/\r?\n/).forEach((l) => {
   if (!l || l.trim().startsWith('#')) return;
   const i = l.indexOf('=');
   if (i > 0) env[l.slice(0, i).trim()] = l.slice(i + 1).trim().replace(/^"|"$/g, '');
@@ -83,7 +94,48 @@ function buildHub(map) {
   html = html.replace('"mainEntity":"__FAQ__"', () => '"mainEntity":' + JSON.stringify(faqSchema(faq)));
   html = html.replace(/(src|href|content|data-done)="(img\/[^"]+)"/g, (m, attr, p) => (map[p] ? attr + '="' + map[p] + '"' : m));
   if (/="img\//.test(html)) throw new Error('unmapped image path left in the document');
+  html = html.replace('<meta name="theme-color" content="#040208">', '<meta name="theme-color" content="#040208">\n<meta name="foco-timer-build" content="' + buildCommit() + '">');
+  if (!html.includes('foco-timer-build')) throw new Error('could not stamp the build');
   return html;
+}
+
+function buildCommit() {
+  if (BUILD_ONLY) return 'build-only';
+  try { return git('rev-parse HEAD'); } catch (e) { return 'unknown'; }
+}
+function headMeta() {
+  const html = fs.readFileSync(path.join(TOOL, 'index.html'), 'utf8');
+  const t = (html.match(/<title>([^<]+)<\/title>/) || [])[1];
+  const d = (html.match(/<meta name="description" content="([^"]+)"/) || [])[1];
+  if (!t || !d) throw new Error('index.html needs a <title> and a meta description');
+  return { title: t.replace(/&amp;/g, '&'), description: d.replace(/&amp;/g, '&') };
+}
+// ---------- safety checks ----------
+function checkCheckout() {
+  const branch = git('rev-parse --abbrev-ref HEAD');
+  if (branch !== 'main' && branch !== 'HEAD') throw new Error('deploy from main, not "' + branch + '" (merge first)');
+  const dirty = git('status --porcelain -- tools/visual-timer');
+  if (dirty) throw new Error('uncommitted changes in tools/visual-timer. Commit and push them first:\n' + dirty);
+  git('fetch -q origin main');
+  const behind = git('rev-list --count HEAD..origin/main');
+  if (behind !== '0') throw new Error('your checkout is ' + behind + ' commit(s) behind origin/main. Run git pull first');
+  const ahead = git('rev-list --count origin/main..HEAD');
+  if (ahead !== '0') throw new Error('you have ' + ahead + ' commit(s) not pushed to origin/main. Push them first');
+}
+async function checkLive() {
+  let html = '';
+  for (let i = 0; i < 3; i++) {
+    const res = await fetch(HUB + '?nocache=' + Date.now(), { headers: { 'Cache-Control': 'no-cache' } });
+    html = await res.text();
+    if (html.includes('vt-h1')) break;
+    await new Promise((r) => setTimeout(r, 15000)); // bot check page: wait and retry
+  }
+  if (!html.includes('vt-h1')) throw new Error('could not load the live hub (bot protection?). Try again in a minute');
+  const stamp = (html.match(/<meta name="foco-timer-build" content="([0-9a-f]{7,40})"/) || [])[1];
+  if (!stamp) throw new Error('the live timer has no build stamp, so it may hold changes that are not in git. Compare it by hand, then run again with --force');
+  try { git('cat-file -e ' + stamp + '^{commit}'); execSync('git merge-base --is-ancestor ' + stamp + ' HEAD', { cwd: SITE, stdio: 'ignore' }); }
+  catch (e) { throw new Error('live was built from commit ' + stamp + ', which is not in your history. Deploying would overwrite it. Find and merge that code first'); }
+  console.log('live build ' + stamp.slice(0, 7) + ' is in history: safe to replace');
 }
 
 // ---------- 3. per-preset regions ----------
@@ -177,6 +229,10 @@ async function pushSnippet(code) {
 }
 
 (async () => {
+  if (!BUILD_ONLY) {
+    if (FORCE) console.warn('--force: skipping safety checks');
+    else { checkCheckout(); await checkLive(); }
+  }
   const map = BUILD_ONLY ? Object.assign({}, KNOWN, { 'img/foco-focus.png': '../img/foco-focus.png', 'img/foco-done.png': '../img/foco-done.png' }, fs.existsSync(MAP_FILE) ? JSON.parse(fs.readFileSync(MAP_FILE, 'utf8')) : {}) : await uploadMedia();
   const { tpl, vars: hubVars } = split(buildHub(map));
   const og = map['img/og-visual-timer.png'];
@@ -189,10 +245,11 @@ async function pushSnippet(code) {
     console.log('built ' + (Object.keys(docs).length) + ' documents; previews in deploy/preview-hub.html and preview-5-minute.html');
     return;
   }
-  const hub = await ensurePage(SLUG, 'Visual Timer: Free Online Countdown You Can See', 0, {
-    rank_math_focus_keyword: 'visual timer,online visual timer,visual timer adhd,adhd visual timer',
-    rank_math_title: 'Visual Timer: Free Online Countdown You Can See | FOCO',
-    rank_math_description: 'A free visual timer: the colour shrinks as time passes. Presets, full screen, halfway cues and brown noise, made for focus and ADHD. No sign-up.',
+  const meta = headMeta();
+  const hub = await ensurePage(SLUG, meta.title.replace(/ \| FOCO$/, ''), 0, {
+    rank_math_focus_keyword: 'visual timer,visual timer for adhd,classroom visual timer,online visual timer,visual timer online free',
+    rank_math_title: meta.title,
+    rank_math_description: meta.description,
   });
   const pages = { [hub.id]: hubVars };
   for (const p of PRESETS) {
