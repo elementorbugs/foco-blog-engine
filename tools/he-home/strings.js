@@ -119,7 +119,7 @@ module.exports = {
     'say the first thing they feel is simply not knowing where to start': 'אומרים שהדבר הראשון שהם מרגישים הוא פשוט לא לדעת מאיפה להתחיל',
     'rate working alongside someone as helpful or life-changing': 'מדרגים עבודה לצד מישהו כמועילה או כמשנה חיים',
     'say the help they want most is breaking down the first step': 'אומרים שהעזרה שהם הכי רוצים היא פירוק הצעד הראשון',
-    'FOCO Research, n=194': 'מחקר FOCO, 194 משיבים',
+    'FOCO Research, n=194': 'מחקר של FOCO על 194 משיבים',
 
     // pricing (Israeli App Store prices, 2026-12-18)
     'Pricing': 'מחירים',
