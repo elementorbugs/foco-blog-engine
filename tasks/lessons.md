@@ -174,4 +174,4 @@ Pruned quarterly. Keep under 60 lines.
 - Write review JSON-LD compact (separators=(',',':')): create-post.js only spots an existing FAQPage as `"@type":"FAQPage"` with no spaces, so json.dumps defaults add a duplicate FAQPage (Cold Turkey #6055, 2026-11-09). Also: lint's live-posts.txt goes stale; refresh it from the sitemap before linting.
 
 - **upload-post-media.js finds existing media by file name without extension (2026-11-25).** A video and its poster named `x.mp4` + `x.jpg` collide: the jpg "reused" the mp4, so the homepage hero poster pointed at the video. Give every file in one upload a distinct base name (`x.mp4` + `x-poster.jpg`).
-- Hebrew site (2026-12-18): never auto-translate. Adi decides which text is in Hebrew and approves the wording; build infrastructure (/he/, hreflang, RTL) without inventing Hebrew copy.
+- Hebrew site (2026-12-18): never translate on my own initiative. Adi decides which text is in Hebrew. When he asks me to translate, it is a draft (plural forms, natural Israeli Hebrew) that he reviews before anything ships.
