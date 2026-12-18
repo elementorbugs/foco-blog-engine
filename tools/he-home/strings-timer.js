@@ -3,6 +3,7 @@
 // spoken cues, the line under the timer). Each pair must be found, or the build stops.
 module.exports = {
   text: {
+    'Get the app': 'להורדה', // the bar button: the long label wrapped to two lines on phones
     'Free ADHD tool': 'כלי חינמי',
     'What are you starting?': 'מה אתם מתחילים?',
     'Start': 'התחלה',

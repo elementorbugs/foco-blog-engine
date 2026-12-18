@@ -4,3 +4,5 @@ html[dir=rtl] .fh [style*="text-align:left"], html[dir=rtl] .fh .feature, html[d
 html[dir=rtl] .fh ul, html[dir=rtl] .fh ol { padding-right: 0; }
 html[dir=rtl] .fh .phone, html[dir=rtl] .fh video, html[dir=rtl] .fh img, html[dir=rtl] .fh svg, html[dir=rtl] .fh .stars { direction: ltr; }
 html[dir=rtl] .foco-lang a { font-weight: 600; }
+html[dir=rtl] .vt-bar-get { white-space: nowrap; }
+html[dir=rtl] .vt-menu-panel { right: auto; left: 0; text-align: right; }
