@@ -52,6 +52,10 @@ on:
         description: 'Full rewrite: the file replaces the content of an existing post'
         type: boolean
         default: false
+      description:
+        description: 'seo-title only: RankMath meta description, 70-160 characters'
+        type: string
+        default: ''
       redirect_to:
         description: 'redirect only: the URL the post 301s to'
         type: string
@@ -82,6 +86,7 @@ jobs:
       SKIP_PEXELS: ${{ inputs.skip_pexels }}
       USE_LOCAL: ${{ inputs.use_local }}
       REDIRECT_TO: ${{ inputs.redirect_to }}
+      DESCRIPTION: ${{ inputs.description }}
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
@@ -182,9 +187,9 @@ jobs:
       - name: Set RankMath SEO title
         if: inputs.action == 'seo-title'
         run: |
-          if [ -z "$TITLE" ] && [ -z "$KEYWORD" ]; then echo "::error::seo-title needs a title or a keyword"; exit 1; fi
+          if [ -z "$TITLE" ] && [ -z "$KEYWORD" ] && [ -z "$DESCRIPTION" ]; then echo "::error::seo-title needs a title, keyword or description"; exit 1; fi
           slug="$(basename "$POST_FILE" .html)"
-          node scripts/set-seo-title.js "${slug#post-}" "$TITLE" "$KEYWORD"
+          node scripts/set-seo-title.js "${slug#post-}" "$TITLE" "$KEYWORD" "$DESCRIPTION"
 
       - name: Delete draft
         if: inputs.action == 'delete-draft'
