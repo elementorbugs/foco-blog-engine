@@ -175,3 +175,4 @@ Pruned quarterly. Keep under 60 lines.
 
 - **upload-post-media.js finds existing media by file name without extension (2026-11-25).** A video and its poster named `x.mp4` + `x.jpg` collide: the jpg "reused" the mp4, so the homepage hero poster pointed at the video. Give every file in one upload a distinct base name (`x.mp4` + `x-poster.jpg`).
 - Hebrew site (2026-12-18): never translate on my own initiative. Adi decides which text is in Hebrew. When he asks me to translate, it is a draft (plural forms, natural Israeli Hebrew) that he reviews before anything ships.
+- Hebrew site copy (2026-12-18): Adi wants Hebrew marketing pages written for Israeli readers, not translated line by line. The About page should carry pain and identification (procrastination, distractions, kids, a mom running a business). Hebrew menu: Hebrew pages only, no download item (the bar has a button), no English link.
