@@ -1,0 +1,61 @@
+name: Page Fetch
+
+# Saves a WordPress page into the repo (pages-live/<id>.html, plus the rendered public HTML when a
+# URL is given), so anything built from a live page starts from what is really live.
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: 'Page ID, e.g. 4760 (the homepage)'
+        type: string
+        required: true
+      url:
+        description: 'Public URL to save as rendered HTML too (optional)'
+        type: string
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: page-fetch
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Check inputs
+        env:
+          ID: ${{ inputs.id }}
+          URL: ${{ inputs.url }}
+        run: |
+          [[ "$ID" =~ ^[0-9]+$ ]] || { echo "::error::id must be a number"; exit 1; }
+          [[ -z "$URL" || "$URL" =~ ^https://(www\.)?tryfoco\.com/ ]] || { echo "::error::url must be on tryfoco.com"; exit 1; }
+
+      - name: Fetch
+        env:
+          WP_HOST: ${{ secrets.WP_HOST }}
+          WP_USER: ${{ secrets.WP_USER }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+          ID: ${{ inputs.id }}
+          URL: ${{ inputs.url }}
+        run: node scripts/page-fetch.js "$ID" $URL
+
+      - name: Commit
+        env:
+          ID: ${{ inputs.id }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pages-live
+          git diff --cached --quiet && { echo "Nothing new to save"; exit 0; }
+          git commit -m "Fetch page $ID from WordPress"
+          git push
