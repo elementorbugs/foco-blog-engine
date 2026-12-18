@@ -42,15 +42,19 @@ if (fs.existsSync(path.join(SITE, '.env'))) fs.readFileSync(path.join(SITE, '.en
 const BASE = 'https://' + (env.WP_HOST || '').replace(/^https?:\/\//, '').replace(/\/$/, '');
 const AUTH = 'Basic ' + Buffer.from(env.WP_USER + ':' + env.WP_APP_PASSWORD).toString('base64');
 
+// The site's bot protection sometimes answers with an HTML check page: wait and retry instead of acting on it.
 async function wp(method, route, body, headers = {}) {
-  const res = await fetch(BASE + route, {
-    method, headers: { Authorization: AUTH, ...(body && !(body instanceof Buffer) ? { 'Content-Type': 'application/json' } : {}), ...headers },
-    body: body instanceof Buffer ? body : body ? JSON.stringify(body) : undefined,
-  });
-  const text = await res.text();
-  let json = null;
-  try { json = JSON.parse(text); } catch (e) {}
-  return { status: res.status, json, text };
+  for (let i = 0; i < 4; i++) {
+    const res = await fetch(BASE + route, {
+      method, headers: { Authorization: AUTH, ...(body && !(body instanceof Buffer) ? { 'Content-Type': 'application/json' } : {}), ...headers },
+      body: body instanceof Buffer ? body : body ? JSON.stringify(body) : undefined,
+    });
+    const text = await res.text();
+    try { return { status: res.status, json: JSON.parse(text), text }; } catch (e) {}
+    console.warn('  no JSON from ' + method + ' ' + route + ' (HTTP ' + res.status + '), retrying');
+    await new Promise((r) => setTimeout(r, 20000));
+  }
+  throw new Error('no JSON from ' + method + ' ' + route + ' after 4 tries (bot protection?)');
 }
 
 // ---------- 1. images -> media library (the logo is shared with the body doubling room) ----------
@@ -208,11 +212,13 @@ FOCOVT;
 // ---------- 4. pages and their SEO fields (RankMath feeds the sitemap; the document carries its own head) ----------
 async function ensurePage(slug, title, parent, meta) {
   const found = await wp('GET', '/wp-json/wp/v2/pages?slug=' + slug + (parent ? '&parent=' + parent : '') + '&status=any&_fields=id,status,link');
+  if (!Array.isArray(found.json)) throw new Error('page lookup failed for ' + slug + ': ' + found.text.slice(0, 200));
+  if (found.json.length > 1) console.warn('  more than one page with slug ' + slug + ': ' + found.json.map((x) => x.id + ' ' + x.status).join(', '));
   const content = '<!-- wp:paragraph --><p>Served by the "FOCO visual timer" Code Snippet. Edit tools/visual-timer in the repo, then run deploy.js.</p><!-- /wp:paragraph -->';
   const body = { title, slug, content, comment_status: 'closed', ping_status: 'closed', parent: parent || 0 };
   if (PUBLISH) body.status = 'publish';
   let res;
-  if (found.json && found.json[0]) res = await wp('POST', '/wp-json/wp/v2/pages/' + found.json[0].id, body);
+  if (found.json[0]) res = await wp('POST', '/wp-json/wp/v2/pages/' + found.json[0].id, body);
   else res = await wp('POST', '/wp-json/wp/v2/pages', { ...body, status: PUBLISH ? 'publish' : 'draft' });
   if (res.status >= 300) throw new Error('page failed (' + slug + '): ' + res.status + ' ' + res.text.slice(0, 200));
   await wp('POST', '/wp-json/rankmath/v1/updateMeta', { objectID: res.json.id, objectType: 'post', meta });
