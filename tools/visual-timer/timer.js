@@ -76,6 +76,7 @@
     full.style.display = isFull ? "" : "none"; wedge.style.display = isFull || deg <= 0.05 ? 'none' : '';
     if (!isFull && deg > 0.05) wedge.setAttribute('d', wedgePath(deg));
     digits.textContent = fmt(rem);
+    digits.classList.toggle('vt-digits-long', rem >= 3600000); // 1:00:00 needs a smaller size to fit the centre
     var dt = $('vt-dock-time'); if (dt) { dt.textContent = fmt(rem); $('vt-dock-step').textContent = S.phase === 'break' ? 'Break' : S.step; $('vt-dock-go').textContent = goBtn.textContent; }
     var mins = Math.round(rem / MIN);
     disc.setAttribute('aria-valuenow', Math.min(60, mins));

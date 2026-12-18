@@ -87,5 +87,6 @@ module.exports = {
     ["{ c: 'Watch it shrink', p: 'The colour shrinks as time passes. A soft cue at halfway and at the last minute, and the tab shows it too.'", "{ c: 'מסתכלים איך זה מתכווץ', p: 'הצבע מתכווץ ככל שהזמן עובר, עם צליל רך בחצי הזמן ובדקה האחרונה. גם הלשונית סופרת לאחור.'"],
     ["{ c: 'Keep going or stop', p: \"When time's up, add five more minutes if you're rolling, or call it done. Both count.\"", "{ c: 'ממשיכים או עוצרים', p: 'כשהזמן נגמר, מוסיפים עוד חמש דקות אם זה זורם, או מסיימים. שתי האפשרויות נחשבות.'"],
     ["location.origin + '/visual-timer/?min='", "location.origin + '/he/timer/?min='"],
+    ["(S.phase === 'break' ? ' · Break' : S.step ? ' · ' + S.step : ' · Visual Timer')", "(S.phase === 'break' ? ' · הפסקה' : S.step ? ' · ' + S.step : ' · טיימר')"],
   ],
 };

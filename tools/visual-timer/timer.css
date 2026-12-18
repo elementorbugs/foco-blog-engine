@@ -359,3 +359,5 @@ img { max-width: 100%; height: auto; display: block; }
 
 /* gradient text clips descenders (g, y, p) unless the box extends below the line */
 .vt-accent { padding-bottom: .16em; margin-bottom: -.16em; }
+/* an hour or more (1:00:00) is two characters wider: shrink it so it stays inside the centre circle */
+.vt-digits.vt-digits-long { font-size: calc(var(--disc) * .078); }
