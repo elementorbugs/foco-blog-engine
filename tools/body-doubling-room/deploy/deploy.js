@@ -117,7 +117,7 @@ FOCOROOM;
 async function ensurePage() {
   const found = await wp('GET', '/wp-json/wp/v2/pages?slug=' + SLUG + '&status=any&_fields=id,status,link');
   const content = '<!-- wp:paragraph --><p>The FOCO body doubling room is served by the "FOCO body doubling room" Code Snippet. Edit tools/body-doubling-room in the repo, then run deploy.js.</p><!-- /wp:paragraph -->';
-  const body = { title: 'Free Body Doubling App for ADHD: Live Focus Room', slug: SLUG, content, comment_status: 'closed', ping_status: 'closed' };
+  const body = { title: 'Free Body Doubling App: Live Online Focus Room', slug: SLUG, content, comment_status: 'closed', ping_status: 'closed' };
   if (PUBLISH) body.status = 'publish';
   let res;
   if (found.json && found.json[0]) res = await wp('POST', '/wp-json/wp/v2/pages/' + found.json[0].id, body);
