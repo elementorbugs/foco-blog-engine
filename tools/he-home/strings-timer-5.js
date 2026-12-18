@@ -6,7 +6,7 @@ module.exports = {
     title: 'טיימר 5 דקות: טיימר ויזואלי אונליין בחינם | FOCO',
     description: 'טיימר 5 דקות חינמי שרואים בעיניים: הצבע מתכווץ ככל שהדקות עוברות. להתחיל משימה, להפסקה קצרה או לכיתה. בלי הרשמה.',
   },
-  keepAsIs: T.keepAsIs, attrs: T.attrs, jsReplace: T.jsReplace,
+  keepAsIs: T.keepAsIs, attrs: T.attrs, svgText: T.svgText, jsReplace: T.jsReplace,
   text: Object.assign({}, T.text, require('./strings-timer-lengths.js'), {
     '5 minute': 'טיימר 5 דקות',
     'visual timer.': 'ויזואלי.',

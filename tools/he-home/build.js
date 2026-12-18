@@ -76,11 +76,17 @@ function build(page) {
     if (!hits.length) throw new Error(page.key + ': script text not found: ' + String(from).slice(0, 60));
     for (let i = 0; i < keep.length; i++) if (keep[i].startsWith('<script')) keep[i] = typeof from === 'string' ? (all ? keep[i].split(from).join(to) : keep[i].replace(from, () => to)) : keep[i].replace(from, () => to);
   }
+  // inline drawings: their labels and the few words drawn inside them
+  for (let i = 0; i < keep.length; i++) if (keep[i].startsWith('<svg')) {
+    keep[i] = keep[i].replace(/(aria-label)="([^"]+)"/g, (m, a, v) => (attrMap[norm(v)] ? a + '="' + enc(attrMap[norm(v)]) + '"' : m));
+    for (const [en, he] of Object.entries(S.svgText || {})) keep[i] = keep[i].split('>' + en + '<').join('>' + enc(he) + '<');
+  }
   mid = mid.replace(/\u0000(\d+)\u0000/g, (m, i) => keep[+i]);
   html = html.slice(0, start) + mid + html.slice(end);
 
   // links: logo to the Hebrew home, English pages that have a Hebrew version to that version
   html = html.replace(/<a href="https:\/\/www\.tryfoco\.com\/" class="(logo|custom-logo-link)"/g, '<a href="' + SITE + '/he/" class="$1"');
+  html = html.replace(/<a class="vt-brand" href="https:\/\/www\.tryfoco\.com\/"/g, '<a class="vt-brand" href="' + SITE + '/he/"');
   for (const p of PAGES) if (p.en !== '/') html = html.split('href="' + SITE + p.en + '"').join('href="' + SITE + p.path + '"');
   // inline left alignment beats any stylesheet rule: flip it
   html = html.replace(/text-align:\s*left/g, 'text-align:right');

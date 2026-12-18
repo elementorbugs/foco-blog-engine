@@ -50,6 +50,7 @@ module.exports = {
     '© 2026 FOCO': '© 2026 FOCO',
   },
   attrs: {
+    'Time left. Drag or use the arrow keys to set minutes': 'הזמן שנשאר. גוררים או משתמשים בחצים כדי לכוון דקות',
     'Open the report doc': 'לפתוח את מסמך הדוח',
     'Timer settings': 'הגדרות טיימר',
     'Full screen': 'מסך מלא',
@@ -64,6 +65,7 @@ module.exports = {
     'Lilac': 'לילך',
     'FOCO turns a task you are avoiding into small timed steps and a focus session': 'FOCO הופכת משימה שדוחים לצעדים קטנים עם זמן ולסשן פוקוס',
   },
+  svgText: { 'Open the doc': 'לפתוח מסמך' },
   keepAsIs: ['7, 90s, 1h30'],
   jsReplace: [
     ["goBtn.textContent = 'Start'", "goBtn.textContent = 'התחלה'", 'all'],

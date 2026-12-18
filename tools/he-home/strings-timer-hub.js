@@ -6,7 +6,7 @@ module.exports = {
     title: 'טיימר אונליין ויזואלי: חינם, בלי הרשמה | FOCO',
     description: 'טיימר אונליין חינמי שרואים בעיניים: הצבע מתכווץ ככל שהדקות עוברות. לעבודה, ללימודים, לכיתה ולילדים. עובד בטלפון ובמחשב, בלי הרשמה.',
   },
-  keepAsIs: T.keepAsIs, attrs: T.attrs, jsReplace: T.jsReplace,
+  keepAsIs: T.keepAsIs, attrs: T.attrs, svgText: T.svgText, jsReplace: T.jsReplace,
   text: Object.assign({}, T.text, {
     'Free online': 'טיימר אונליין',
     'visual timer.': 'שרואים בעיניים.',
