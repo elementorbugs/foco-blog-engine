@@ -19,10 +19,9 @@ const decode = (t) => t.replace(/&#(\d+);/g, (m, n) => String.fromCodePoint(+n))
 const enc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const norm = (t) => decode(t).replace(/[\u2018\u2019]/g, "'").replace(/[\u201C\u201D]/g, '"').replace(/\s+/g, ' ').trim();
 
-// The Hebrew menu lists only pages that exist in Hebrew, plus the app download and a switch to English.
+// The Hebrew menu lists only pages that exist in Hebrew, plus a switch to English. No download item: the bar has its own button.
 function menu(page) {
   const items = PAGES.filter((p) => p.menu).map((p) => '<li class="menu-item' + (p.key === page.key ? ' current-menu-item' : '') + '"><a href="' + SITE + p.path + '">' + enc(p.menu) + '</a></li>');
-  items.push('<li class="menu-item"><a href="' + SITE + '/get-foco/">להורדת האפליקציה</a></li>');
   items.push('<li class="menu-item foco-lang"><a href="' + SITE + page.en + '" hreflang="en" lang="en">English</a></li>');
   return items.join('\n');
 }
