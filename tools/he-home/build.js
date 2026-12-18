@@ -52,6 +52,9 @@ mid = mid.replace(/(alt|aria-label)="([^"]+)"/g, (m, a, v) => (S.attrs[norm(v)] 
 mid = mid.replace(/\u0000(\d+)\u0000/g, (m, i) => keep[+i]);
 html = html.slice(0, start) + mid + html.slice(end);
 
+// 3a. the logo (header and footer) leads to the Hebrew home
+html = html.replace(/<a href="https:\/\/www\.tryfoco\.com\/" class="(logo|custom-logo-link)"/g, '<a href="https://www.tryfoco.com/he/" class="$1"');
+
 // 3. language switch: an "English" item at the end of the main menu
 html = html.replace(/(<ul id="menu-primary" class="nav-links">[\s\S]*?)(<\/ul>)/, (m, a, b) => a + '<li class="menu-item foco-lang"><a href="https://www.tryfoco.com/" hreflang="en" lang="en">English</a></li>' + b);
 
