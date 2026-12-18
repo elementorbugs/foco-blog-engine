@@ -75,7 +75,7 @@ body { overflow-x: hidden; }
   -webkit-font-smoothing: antialiased;
 }
 .bdr p { margin: 0; }
-.bdr h1, .bdr h2 { margin: 0; font-weight: 600; }
+.bdr h1, .bdr h2, .bdr p.bdr-rail-h { margin: 0; font-weight: 600; }
 .bdr a { color: inherit; }
 
 /* Bar */
@@ -404,9 +404,15 @@ body { overflow-x: hidden; }
 
 /* How it works */
 .bdr-how { max-width: 1100px; margin: 80px auto 0; text-align: center; }
-.bdr-how h2, .bdr-get h2 { font-family: var(--display); font-weight: 500; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.1; letter-spacing: -0.015em; }
+.bdr-how h2, .bdr-get h2, .bdr-get-h { font-family: var(--display); font-weight: 500; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.1; letter-spacing: -0.015em; }
 .bdr-how-list { list-style: none; padding: 0; margin: 28px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; text-align: left; }
 .bdr-how-list li { background: var(--panel); box-shadow: inset 0 0 0 1px var(--line); border-radius: var(--r); padding: 22px; color: var(--muted); }
+.bdr-uses-list { grid-template-columns: repeat(2, 1fr); }
+.bdr-prose { max-width: 64ch; margin: 18px auto 0 !important; color: var(--muted); font-size: 16px; line-height: 26px; }
+.bdr-prose a, .bdr-more a { color: rgb(var(--lilac)); font-weight: 600; }
+.bdr-more { max-width: 1100px; margin: 64px auto 0; text-align: center; }
+.bdr-more-h { font-family: var(--display); font-size: 21px; line-height: 26px; font-weight: 500; color: var(--text); }
+.bdr-more ul { list-style: none; padding: 0; margin: 14px 0 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 22px; font-size: 15px; }
 .bdr-how-list b { display: block; color: var(--text); font-size: 16px; margin-bottom: 6px; }
 
 /* Get FOCO */
@@ -416,6 +422,7 @@ body { overflow-x: hidden; }
   border-radius: 28px; padding: clamp(24px, 4vw, 44px);
 }
 .bdr-get-text p { color: var(--muted); font-size: 16px; line-height: 24px; margin-top: 10px !important; max-width: 54ch; }
+.bdr-get-text .bdr-get-h { color: var(--text); font-size: clamp(28px, 3.4vw, 40px); line-height: 1.1; margin-top: 0 !important; max-width: none; }
 .bdr-get-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
 .bdr-store {
   display: grid; text-decoration: none; background: #000; color: #fff; border-radius: 14px; padding: 10px 18px;
@@ -439,8 +446,8 @@ body { overflow-x: hidden; }
 .bdr-toast { display: grid; grid-template-columns: 36px 1fr; gap: 12px; align-items: center; background: #1a1226; border-radius: 16px; padding: 12px 14px; box-shadow: 0 14px 36px rgba(0, 0, 0, .5), inset 0 0 0 1px var(--line-2); animation: bdr-slide .25s ease-out; }
 .bdr-modal { position: fixed; inset: 0; z-index: 40; background: rgba(6, 3, 12, .86); display: grid; place-items: center; padding: 16px; overflow-y: auto; }
 .bdr-modal-box { background: #120b1d; border-radius: 26px; padding: 30px; width: min(460px, 100%); text-align: center; box-shadow: inset 0 0 0 1px var(--line-2); animation: bdr-pop-in .25s ease-out; }
-.bdr-modal-box h2 { font-family: var(--display); font-weight: 500; font-size: 30px; line-height: 36px; margin-top: 10px; }
-.bdr-modal-box h2 em { font-style: italic; font-weight: 400; color: rgb(var(--lilac)); }
+.bdr-modal-box h2, .bdr-modal-box .bdr-modal-h { font-family: var(--display); font-weight: 500; font-size: 30px; line-height: 36px; margin-top: 10px; }
+.bdr-modal-box h2 em, .bdr-modal-h em { font-style: italic; font-weight: 400; color: rgb(var(--lilac)); }
 .bdr-recap-mascot { width: 104px; height: auto; }
 .bdr-recap-line { color: var(--muted); margin-top: 10px !important; font-size: 16px; line-height: 24px; }
 .bdr-recap-actions { display: grid; gap: 8px; margin-top: 22px; }
@@ -448,7 +455,7 @@ body { overflow-x: hidden; }
 .bdr-recap-app a { color: rgb(var(--lilac)); font-weight: 600; }
 .bdr-share-box { text-align: left; width: min(440px, 100%); padding: 22px; }
 .bdr-share-head { display: flex; align-items: center; justify-content: space-between; }
-.bdr-share-head h2 { margin: 0; font-size: 26px; }
+.bdr-share-head h2, .bdr-share-head .bdr-modal-h { margin: 0; font-size: 26px; }
 .bdr-close { width: 40px; height: 40px; border: 0; border-radius: 50%; background: var(--panel-2); color: var(--text); font-size: 24px; line-height: 1; cursor: pointer; }
 .bdr-share-opts { display: flex; gap: 8px; margin: 14px 0; flex-wrap: wrap; }
 .bdr-seg { display: inline-flex; background: var(--panel-2); border-radius: 999px; padding: 3px; }
@@ -532,7 +539,7 @@ body { overflow-x: hidden; }
   .bdr-emoji-row { gap: 12px; max-width: 268px; margin: 0 auto; }
   .bdr-emoji-btn { width: 58px; height: 58px; font-size: 26px; }
   .bdr-how { margin-top: 56px; }
-  .bdr-how-list { grid-template-columns: 1fr; }
+  .bdr-how-list, .bdr-uses-list { grid-template-columns: 1fr; }
   .bdr-get { grid-template-columns: 1fr; text-align: center; }
   .bdr-get-text p { margin-inline: auto !important; }
   .bdr-get-btns { justify-content: center; }
@@ -578,7 +585,7 @@ html.is-tv, html.is-tv body { width: 1920px; height: 1080px; overflow: hidden; }
 html.is-tv .bdr { width: 1920px; height: 1080px; overflow: hidden; padding: 0 56px; position: relative; }
 html.is-tv .bdr-bar { height: 96px; }
 html.is-tv .bdr-bar .bdr-btn, html.is-tv .bdr-live, html.is-tv .bdr-intro, html.is-tv .bdr-mobtabs,
-html.is-tv .bdr-how, html.is-tv .bdr-faq, html.is-tv .bdr-get, html.is-tv .bdr-credits, html.is-tv .bdr-reactbar,
+html.is-tv .bdr-how, html.is-tv .bdr-more, html.is-tv .bdr-faq, html.is-tv .bdr-get, html.is-tv .bdr-credits, html.is-tv .bdr-reactbar,
 html.is-tv .bdr-music, html.is-tv .bdr-player, html.is-tv .bdr-ticker, html.is-tv .bdr-sit-cta, html.is-tv #composer,
 html.is-tv #panel-seat, html.is-tv #panel-radio, html.is-tv .bdr-mascot-say, html.is-tv .bdr-feed:empty { display: none !important; }
 html.is-tv .bdr-brand img { height: 44px; }
@@ -662,13 +669,13 @@ html.tv-fg *, html.tv-fg *::before, html.tv-fg *::after { transition: none !impo
 
     <div class="bdr-intro">
       <h1 id="room-h"><span class="bdr-h1-kicker">Free online body doubling room</span> Focus is easier <em>together.</em></h1>
-      <p class="bdr-sub" id="finding">Connecting to the room…</p>
+      <p class="bdr-sub" id="finding">A live room where people focus side by side, open 24/7.</p>
     </div>
 
     <!-- Left: kind words -->
     <aside role="region" class="bdr-rail bdr-rail-left bdr-panel" id="panel-words" aria-labelledby="chat-h">
       <div class="bdr-rail-head">
-        <h2 class="bdr-rail-h" id="chat-h">Kind words</h2>
+        <p class="bdr-rail-h" id="chat-h" role="heading" aria-level="2">Kind words</p>
         <span class="bdr-meta" id="chat-count"></span>
       </div>
       <ol class="bdr-words" id="chat" aria-live="polite"></ol>
@@ -738,7 +745,7 @@ html.tv-fg *, html.tv-fg *::before, html.tv-fg *::after { transition: none !impo
     <!-- Right: you, the radio, the people -->
     <div class="bdr-rail bdr-rail-right">
       <section class="bdr-panel bdr-seat" id="panel-seat" aria-labelledby="seat-h">
-        <div class="bdr-rail-head"><h2 class="bdr-rail-h" id="seat-h">Take a seat</h2></div>
+        <div class="bdr-rail-head"><p class="bdr-rail-h" id="seat-h" role="heading" aria-level="2">Take a seat</p></div>
         <form id="seat-form" class="bdr-form" autocomplete="off">
           <div class="bdr-field">
             <label for="f-name">Your name</label>
@@ -782,7 +789,7 @@ html.tv-fg *, html.tv-fg *::before, html.tv-fg *::after { transition: none !impo
 
       <section class="bdr-panel bdr-radio" id="panel-radio" aria-labelledby="radio-h">
         <div class="bdr-rail-head">
-          <h2 class="bdr-rail-h" id="radio-h">Focus radio</h2>
+          <p class="bdr-rail-h" id="radio-h" role="heading" aria-level="2">Focus radio</p>
           <span class="bdr-meta" id="radio-now">Off</span>
         </div>
         <div class="bdr-stations" id="stations" role="group" aria-label="Choose a station"></div>
@@ -790,7 +797,7 @@ html.tv-fg *, html.tv-fg *::before, html.tv-fg *::after { transition: none !impo
 
       <section class="bdr-panel bdr-people" id="panel-people" aria-labelledby="people-h">
         <div class="bdr-rail-head">
-          <h2 class="bdr-rail-h" id="people-h">At the table</h2>
+          <p class="bdr-rail-h" id="people-h" role="heading" aria-level="2">At the table</p>
           <span class="bdr-meta num" id="people-count"></span>
         </div>
         <ul class="bdr-list" id="people"></ul>
@@ -800,7 +807,7 @@ html.tv-fg *, html.tv-fg *::before, html.tv-fg *::after { transition: none !impo
   </section>
 
   <section class="bdr-how" aria-labelledby="how-h">
-    <h2 id="how-h">How the room works</h2>
+    <h2 id="how-h">How does the online body doubling room work?</h2>
     <ol class="bdr-how-list">
       <li><b>Pick your own time.</b> 15, 25, 45, 60 or 90 minutes, then a short break. Everyone keeps their own clock, side by side at one table.</li>
       <li><b>Say one small thing you're working on.</b> &ldquo;Reply to two emails&rdquo; counts. Everyone at the table can see it.</li>
@@ -808,9 +815,35 @@ html.tv-fg *, html.tv-fg *::before, html.tv-fg *::after { transition: none !impo
     </ol>
   </section>
 
+  <section class="bdr-how bdr-uses" aria-labelledby="uses-h">
+    <h2 id="uses-h">Who is this online body doubling room for?</h2>
+    <ul class="bdr-how-list bdr-uses-list">
+      <li><b>Studying.</b> A live study with me session without the video. Pick 25 minutes, open your notes and study next to other people who are working too.</li>
+      <li><b>Working from home.</b> A quiet virtual coworking table for the tasks you keep pushing back: emails, reports, admin, invoices. Nobody sees your screen, you just aren&rsquo;t alone.</li>
+      <li><b>Chores and life admin.</b> Laundry, dishes, bills, the drawer you avoid. Name it at the table, set 15 minutes and do it while everyone else works.</li>
+      <li><b>Writing and creative work.</b> Drafts, edits, practice. A fixed block next to other people makes it easier to sit down and stay with it.</li>
+    </ul>
+  </section>
+
+  <section class="bdr-how bdr-tips" aria-labelledby="tips-h">
+    <h2 id="tips-h">How do you get the most out of a body doubling session?</h2>
+    <ol class="bdr-how-list">
+      <li><b>Make the task tiny.</b> Write the first step, not the project. &ldquo;Open the doc and write one paragraph&rdquo; beats &ldquo;finish the essay&rdquo;.</li>
+      <li><b>Start short.</b> 15 or 25 minutes is plenty for a first session. You can always sit down again after the break.</li>
+      <li><b>Take the break.</b> Stand up, drink some water, then come back for one more round if it&rsquo;s going well.</li>
+    </ol>
+    <p class="bdr-prose">If even the first step feels too big, use the <a href="https://www.tryfoco.com/task-breakdown/">task breakdown guide</a> before you sit down.</p>
+  </section>
+
+  <section class="bdr-how bdr-why" aria-labelledby="why-h">
+    <h2 id="why-h">Why use a body doubling room instead of a video call?</h2>
+    <p class="bdr-prose">Video coworking works for some people, but it asks a lot: a camera on, a booked slot and a stranger watching you get started.</p>
+    <p class="bdr-prose">This room keeps the part that helps, other people working at the same time, and drops the rest. No camera, no microphone, no account and no booking, and the room is open 24/7.</p>
+  </section>
+
 
   <section class="bdr-faq" aria-labelledby="faq-h">
-    <h2 id="faq-h">Questions about the body doubling room</h2>
+    <h2 id="faq-h">Questions about online body doubling</h2>
     <div class="bdr-answer"><p><b>FOCO’s body doubling room is a free, live online room for anyone who works better with company.</b> Use it to study, write, work from home or get through chores. You sit down at a shared table with real people, say one thing you’re working on, pick 15 to 90 minutes and focus side by side. No camera, no account, no booking. When you want the same help outside the room, the FOCO app breaks your next task into tiny steps.</p></div>
     <details class="bdr-qa"><summary>What is a body doubling room?</summary><p>A body doubling room is an online space where you work while other people work beside you. FOCO’s room is free and live: you sit down at a shared table, say what you’re working on, pick 15 to 90 minutes and focus with everyone else who is there.</p></details>
     <details class="bdr-qa"><summary>Is it free?</summary><p>Yes. The room is free to use, with no sign up and no account. You pick a name and a seat picture, and that’s it.</p></details>
@@ -828,7 +861,7 @@ html.tv-fg *, html.tv-fg *::before, html.tv-fg *::after { transition: none !impo
 
   <section class="bdr-get" id="get-foco" aria-labelledby="get-h">
     <div class="bdr-get-text">
-      <h2 id="get-h">Take FOCO with you</h2>
+      <p class="bdr-get-h" id="get-h" role="heading" aria-level="2">Take FOCO with you</p>
       <p>When the room is quiet, FOCO breaks your next task into tiny steps, puts them in your calendar and focuses with you. Free to download.</p>
       <div class="bdr-get-btns" id="get-btns">
         <a class="bdr-store" id="get-ios" href="https://apps.apple.com/app/id6762489184" target="_blank" rel="noopener"><span class="bdr-store-small">Download on the</span><span class="bdr-store-big">App Store</span><span class="bdr-store-small">iPhone &amp; iPad</span></a>
@@ -852,7 +885,7 @@ html.tv-fg *, html.tv-fg *::before, html.tv-fg *::after { transition: none !impo
   <div class="bdr-modal" id="recap" role="dialog" aria-modal="true" aria-labelledby="recap-h" hidden>
     <div class="bdr-modal-box">
       <img src="https://www.tryfoco.com/wp-content/uploads/2026/10/foco-room-foco_state_5_completion.png" alt="" width="120" height="137" class="bdr-recap-mascot">
-      <h2 id="recap-h">Session done. <em>You stayed.</em></h2>
+      <p class="bdr-modal-h" id="recap-h" role="heading" aria-level="2">Session done. <em>You stayed.</em></p>
       <p class="bdr-recap-line" id="recap-line"></p>
       <div class="bdr-recap-actions">
         <button class="bdr-btn bdr-btn-primary" type="button" id="recap-share">Share this moment</button>
@@ -865,7 +898,7 @@ html.tv-fg *, html.tv-fg *::before, html.tv-fg *::after { transition: none !impo
   <div class="bdr-modal" id="share" role="dialog" aria-modal="true" aria-labelledby="share-h" hidden>
     <div class="bdr-modal-box bdr-share-box">
       <div class="bdr-share-head">
-        <h2 id="share-h">Share the room</h2>
+        <p class="bdr-modal-h" id="share-h" role="heading" aria-level="2">Share the room</p>
         <button class="bdr-close" type="button" id="share-close" aria-label="Close">&times;</button>
       </div>
       <div class="bdr-share-opts">
@@ -891,6 +924,18 @@ html.tv-fg *, html.tv-fg *::before, html.tv-fg *::after { transition: none !impo
       <p class="bdr-share-tip" id="share-tip">For Instagram or TikTok: save the Story, post it, and add a link sticker to <b id="share-url-short">tryfoco.com</b>.</p>
     </div>
   </div>
+
+  <nav class="bdr-more" aria-labelledby="more-h">
+    <p class="bdr-more-h" id="more-h">More free focus tools</p>
+    <ul>
+      <li><a href="https://www.tryfoco.com/visual-timer/">Visual timer</a></li>
+      <li><a href="https://www.tryfoco.com/visual-timer/25-minute/">25 minute focus timer</a></li>
+      <li><a href="https://www.tryfoco.com/adhd-brain-dump/">Brain dump tool</a></li>
+      <li><a href="https://www.tryfoco.com/task-breakdown/">Task breakdown guide</a></li>
+      <li><a href="https://www.tryfoco.com/body-doubling-adhd/">What body doubling is</a></li>
+      <li><a href="https://www.tryfoco.com/adhd-tools/">All free tools</a></li>
+    </ul>
+  </nav>
 
   <p class="bdr-credits" role="contentinfo">Seat pictures are public domain (CC0) photos via <a href="https://www.rawpixel.com/" target="_blank" rel="noopener">rawpixel</a>, Wikimedia Commons and the WordPress Photo Directory. Radio stations are live streams embedded from YouTube and belong to their channels.</p>
 
