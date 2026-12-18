@@ -20,4 +20,16 @@ module.exports = [
     key: 'features', src: 'pages-live/1157.rendered.html', en: '/features/', path: '/he/features/', slug: 'features', parentSlug: 'he',
     title: "הפיצ'רים של FOCO", menu: "פיצ'רים", strings: 'strings-features.js',
   },
+  {
+    key: 'timer', src: 'pages-live/5565.rendered.html', en: '/visual-timer/', path: '/he/timer/', slug: 'timer', parentSlug: 'he',
+    title: 'טיימר אונליין', menu: 'טיימר', strings: 'strings-timer-hub.js',
+  },
+  {
+    key: 'timer-5', src: 'pages-live/5578.rendered.html', en: '/visual-timer/5-minute/', path: '/he/timer/5-minute/', slug: '5-minute', parentSlug: 'timer',
+    title: 'טיימר 5 דקות', strings: 'strings-timer-5.js',
+  },
+  {
+    key: 'timer-10', src: 'pages-live/5579.rendered.html', en: '/visual-timer/10-minute/', path: '/he/timer/10-minute/', slug: '10-minute', parentSlug: 'timer',
+    title: 'טיימר 10 דקות', strings: 'strings-timer-10.js',
+  },
 ];

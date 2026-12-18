@@ -26,6 +26,12 @@ function menu(page) {
   items.push('<li class="menu-item foco-lang"><a href="' + SITE + page.en + '" hreflang="en" lang="en">English</a></li>');
   return items.join('\n');
 }
+// The timer pages have their own bar: a row of links (vt-nav) and a phone menu (vt-menu-panel).
+function plainLinks(page, indent) {
+  const links = PAGES.filter((p) => p.menu).map((p) => '<a href="' + SITE + p.path + '"' + (p.key === page.key ? ' aria-current="page"' : '') + '>' + enc(p.menu) + '</a>');
+  links.push('<a href="' + SITE + page.en + '" hreflang="en" lang="en">English</a>');
+  return '\n' + links.map((l) => indent + l).join('\n') + '\n';
+}
 
 function build(page) {
   const S = require('./' + page.strings);
@@ -46,12 +52,16 @@ function build(page) {
     for (const [k, v, orig] of keys) if (k.length >= 40 && t.startsWith(k)) { used.add(orig); return v; }
     return null;
   };
-  const start = html.indexOf('<nav class="foco-nav"');
+  let start = html.indexOf('<nav class="foco-nav"');
+  if (start < 0) start = html.indexOf('<header');
+  if (start < 0) throw new Error(page.key + ': no nav or header to start from');
   const end = html.lastIndexOf('</body>');
   let mid = html.slice(start, end);
   const keep = [];
   mid = mid.replace(/<(style|script|svg)[\s\S]*?<\/\1>/g, (m) => { keep.push(m); return '\u0000' + (keep.length - 1) + '\u0000'; });
   mid = mid.replace(/(<ul id="menu-primary" class="nav-links">)[\s\S]*?(<\/ul>)/, (m, a, b) => a + menu(page) + b);
+  mid = mid.replace(/(<nav class="vt-nav"[^>]*>)[\s\S]*?(\s*<\/nav>)/, (m, a, b) => a + plainLinks(page, '      ') + b.trimStart().replace(/^/, '    '));
+  mid = mid.replace(/(<div class="vt-menu-panel">)[\s\S]*?(<\/div>)/, (m, a, b) => a + plainLinks(page, '        ') + '      ' + b);
   mid = mid.replace(/>([^<>]+)</g, (m, raw) => {
     const t = norm(raw);
     if (!t || /[\u0590-\u05FF]/.test(t) || /^[\d\s★☆.,:%·✂️\u0000-\u001f]+$/u.test(t) || keepAsIs.includes(t)) return m;
@@ -59,7 +69,13 @@ function build(page) {
     if (he === null) { missing.push(t); return m; }
     return '>' + raw.match(/^\s*/)[0] + enc(he) + raw.match(/\s*$/)[0] + '<';
   });
-  mid = mid.replace(/(alt|aria-label)="([^"]+)"/g, (m, a, v) => (attrMap[norm(v)] ? a + '="' + enc(attrMap[norm(v)]) + '"' : m));
+  mid = mid.replace(/(alt|aria-label|placeholder|title)="([^"]+)"/g, (m, a, v) => (attrMap[norm(v)] ? a + '="' + enc(attrMap[norm(v)]) + '"' : m));
+  // the timer's own script: button labels, spoken cues and the line under the timer
+  for (const [from, to, all] of S.jsReplace || []) {
+    const hits = keep.filter((k) => k.startsWith('<script') && (typeof from === 'string' ? k.includes(from) : from.test(k)));
+    if (!hits.length) throw new Error(page.key + ': script text not found: ' + String(from).slice(0, 60));
+    for (let i = 0; i < keep.length; i++) if (keep[i].startsWith('<script')) keep[i] = typeof from === 'string' ? (all ? keep[i].split(from).join(to) : keep[i].replace(from, () => to)) : keep[i].replace(from, () => to);
+  }
   mid = mid.replace(/\u0000(\d+)\u0000/g, (m, i) => keep[+i]);
   html = html.slice(0, start) + mid + html.slice(end);
 
