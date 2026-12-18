@@ -44,7 +44,7 @@ jobs:
           sleep 5
           HOST="${{ secrets.WP_HOST }}"
           HOST="${HOST#https://}"; HOST="${HOST#http://}"; HOST="${HOST%/}"
-          PAGE=$(curl -s -H 'Cache-Control: no-cache' "https://$HOST/he/?nocache=$GITHUB_SHA")
+          PAGE=$(curl -s -H "Cache-Control: no-cache" "https://$HOST/he/features/?nocache=$GITHUB_SHA")
           echo "$PAGE" | grep -oE '<html[^>]*>' | head -1 || true
           echo "$PAGE" | grep -oE '<title>[^<]+</title>' | head -1 || true
           echo "$PAGE" | grep -oE '<meta name="robots"[^>]*>' | head -1 || true
