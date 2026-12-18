@@ -1105,7 +1105,7 @@ async function generateCover(slug, h1, coverTitleArg) {
     }
   }
 
-  if (HE && !/class="foco-rtl"/.test(content)) content = `<div class="foco-rtl" dir="rtl" lang="he" style="direction:rtl;text-align:right">\n${content}\n</div>`;
+  if (HE && !/class="foco-rtl"/.test(content)) content = `<!-- wp:html --><style>body:has(.foco-rtl) h1,body:has(.foco-rtl) .entry-title,body:has(.foco-rtl) .post-title{direction:rtl;text-align:right}</style><!-- /wp:html -->\n<div class="foco-rtl" dir="rtl" lang="he" style="direction:rtl;text-align:right">\n${content}\n</div>`;
   if (!dryRun) {
     const payload = { title: wpTitle, slug, content, categories: [classifyCategory(slug)], ...(mediaId && { featured_media: mediaId }) };
     if (postId) {
