@@ -37,7 +37,7 @@ module.exports = {
     // how it works
     'How the ADHD planner app works': 'איך האפליקציה עובדת',
     'From stuck to started': 'מתקיעות להתחלה,',
-    'in three taps.': 'בשלוש נגיעות.',
+    'in three taps.': 'בשלושה קליקים.',
     'Say it': 'אומרים',
     'Hold the mic and talk. FOCO turns what you say into a task.': 'לוחצים על המיקרופון ומדברים. FOCO הופכת את מה שאמרתם למשימה.',
     'Or snap your list': 'או מצלמים רשימה',
@@ -71,7 +71,7 @@ module.exports = {
 
     // features
     'AI task breakdown for ADHD': 'פירוק משימות עם AI',
-    'One tap.': 'נגיעה אחת.',
+    'One tap.': 'קליק אחד.',
     'Five tiny steps.': 'חמישה צעדים קטנים.',
     "Tell FOCO the task you're avoiding. It plans the first steps for you": 'מספרים ל-FOCO על המשימה שמתחמקים ממנה. היא מתכננת בשבילכם את הצעדים הראשונים, לכל אחד הערכת זמן, כך שההתחלה לוקחת שלוש דקות ולא כוח רצון.',
     'Small first steps, timed': 'צעדים ראשונים קטנים, עם זמן',
