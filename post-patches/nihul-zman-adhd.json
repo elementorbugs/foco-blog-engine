@@ -1,6 +1,10 @@
 [
  {
-  "old": "<style>body:has(.foco-rtl) h1,body:has(.foco-rtl) .entry-title,body:has(.foco-rtl) .post-title{direction:rtl;text-align:right}</style>",
-  "new": "<style>body:has(.foco-rtl) .blog-single .wrap>*{margin-left:auto !important;margin-right:0 !important}body:has(.foco-rtl) .blog-single .foco-toc-side{display:none !important}body:has(.foco-rtl) .blog-single h1,body:has(.foco-rtl) .blog-single .post-meta{direction:rtl;text-align:right !important}.single-post .blog-single article .foco-rtl,.single-post .blog-single article .foco-rtl *{direction:rtl;text-align:right !important}.single-post .blog-single article .foco-rtl figure,.single-post .blog-single article .foco-rtl .foco-img,.single-post .blog-single article .foco-rtl img{margin-left:auto !important;margin-right:0 !important}.single-post .blog-single article .foco-rtl .foco-img img{max-height:520px;object-fit:cover}.single-post .blog-single article .foco-rtl .foco-tldr{border-left:0 !important;border-right:4px solid #7C3AED !important}.single-post .blog-single article .foco-rtl ul,.single-post .blog-single article .foco-rtl ol{padding-left:0 !important;padding-right:1.4em !important}</style>"
+  "old": " להרחבה: <a href=\"https://www.tryfoco.com/time-blindness-adhd/\">עיוורון זמן ו-ADHD</a> (באנגלית).",
+  "new": " להרחבה: <a href=\"https://www.tryfoco.com/dachyanut/\">דחיינות ואיך מתחילים</a>."
+ },
+ {
+  "old": "<p>עוד דרכים לשמור על פוקוס לאורך היום: <a href=\"https://www.tryfoco.com/how-to-focus-with-adhd/\">איך להתרכז עם ADHD</a> (באנגלית).</p>",
+  "new": "<p>עוד דרכים לשמור על פוקוס לאורך היום: <a href=\"https://www.tryfoco.com/kashev-vericuz/\">קשב וריכוז אצל מבוגרים: 9 דרכים מעשיות</a>.</p>"
  }
 ]

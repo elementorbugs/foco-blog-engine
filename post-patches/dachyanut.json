@@ -1,6 +1,22 @@
 [
  {
-  "old": "<style>body:has(.foco-rtl) h1,body:has(.foco-rtl) .entry-title,body:has(.foco-rtl) .post-title{direction:rtl;text-align:right}</style>",
-  "new": "<style>body:has(.foco-rtl) .blog-single .wrap>*{margin-left:auto !important;margin-right:0 !important}body:has(.foco-rtl) .blog-single .foco-toc-side{display:none !important}body:has(.foco-rtl) .blog-single h1,body:has(.foco-rtl) .blog-single .post-meta{direction:rtl;text-align:right !important}.single-post .blog-single article .foco-rtl,.single-post .blog-single article .foco-rtl *{direction:rtl;text-align:right !important}.single-post .blog-single article .foco-rtl figure,.single-post .blog-single article .foco-rtl .foco-img,.single-post .blog-single article .foco-rtl img{margin-left:auto !important;margin-right:0 !important}.single-post .blog-single article .foco-rtl .foco-img img{max-height:520px;object-fit:cover}.single-post .blog-single article .foco-rtl .foco-tldr{border-left:0 !important;border-right:4px solid #7C3AED !important}.single-post .blog-single article .foco-rtl ul,.single-post .blog-single article .foco-rtl ol{padding-left:0 !important;padding-right:1.4em !important}</style>"
+  "old": " השוואה מלאה: <a href=\"https://www.tryfoco.com/procrastination-vs-paralysis/\">דחיינות מול שיתוק משימות</a> (באנגלית).",
+  "new": ""
+ },
+ {
+  "old": " ראו גם <a href=\"https://www.tryfoco.com/2-minute-rule-adhd/\">כלל שתי הדקות</a> (באנגלית).",
+  "new": " ראו גם <a href=\"https://www.tryfoco.com/he/timer/5-minute/\">טיימר 5 דקות</a>."
+ },
+ {
+  "old": "מדריך: <a href=\"https://www.tryfoco.com/pomodoro-for-adhd/\">פומודורו ל-ADHD</a> (באנגלית).",
+  "new": "מדריך: <a href=\"https://www.tryfoco.com/shitat-pomodoro/\">שיטת פומודורו</a>."
+ },
+ {
+  "old": " ראו <a href=\"https://www.tryfoco.com/adhd-brain-dump/\">פריקת מחשבות ל-ADHD</a> (באנגלית).",
+  "new": " ראו <a href=\"https://www.tryfoco.com/nihul-zman-adhd/\">ניהול זמן עם ADHD</a>."
+ },
+ {
+  "old": " אפשר להיכנס ל<a href=\"https://www.tryfoco.com/body-doubling/\">חדר ה-Body Doubling</a> החינמי שלנו (באנגלית).",
+  "new": " גם שיחת וידאו שקטה עם חבר עובדת. עוד רעיונות: <a href=\"https://www.tryfoco.com/kashev-vericuz/\">9 דרכים לשפר ריכוז</a>."
  }
 ]
