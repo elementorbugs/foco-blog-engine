@@ -30,6 +30,40 @@ function plainLinks(page, indent) {
   return '\n' + links.map((l) => indent + l).join('\n') + '\n';
 }
 
+// Hebrew pages link only to Hebrew pages (Adi, 2026-12-19). The footer keeps Hebrew columns only
+// (legal pages stay: they exist only in English and must be reachable). Other English links go to
+// the Hebrew page that covers the same thing, or lose their link when there is none.
+const HE_POSTS = require('./blog-posts.js').filter((p) => p.live);
+const footCol = (title, links) => '<div class="foot-col">\n\t\t\t\t\t\t\t<h4 role="heading" aria-level="2">' + title + '</h4>\n\t\t\t\t\t\t\t<ul>\n' + links.map(([href, t]) => '\t\t\t\t\t\t\t\t<li><a href="' + SITE + href + '">' + enc(t) + '</a></li>\n').join('') + '\t\t\t\t\t\t\t</ul>\n\t\t\t\t\t\t</div>';
+const FOOT = {
+  'מוצר': footCol('מוצר', [['/he/features/', "פיצ'רים"], ['/he/timer/', 'טיימר'], ['/he/get-foco/', 'להורדת פוקו']]),
+  'חברה': footCol('חברה', [['/he/about/', 'על פוקו'], ['/he/blog/', 'בלוג']]),
+  'מקורות': footCol('מהבלוג', HE_POSTS.map((p) => ['/' + p.slug + '/', p.short || p.title.split(':')[0]])),
+};
+const TO_HE = { '/#pricing': '/he/get-foco/', '/pomodoro-for-adhd/': '/shitat-pomodoro/', '/time-blindness-adhd/': '/nihul-zman-adhd/', '/2-minute-rule-adhd/': '/dachyanut/', '/adhd-task-paralysis/': '/dachyanut/', '/best-apps-for-adhd-task-paralysis/': '/dachyanut/', '/adhd-tools/': '/he/timer/', '/how-to-focus-with-adhd/': '/kashev-vericuz/' };
+const HE_OK = (u) => /^\/(he\/|wp-|feed|comments\/feed|privacy-policy|term-and-use|accessibility-statement)/.test(u) || HE_POSTS.some((p) => u === '/' + p.slug + '/');
+function hebrewOnly(html) {
+  html = html.replace(/<div class="foot-col">\s*<h4[^>]*>([^<]+)<\/h4>[\s\S]*?<\/ul>\s*<\/div>/g, (m, t) => FOOT[t.trim()] || m);
+  const target = (u) => {
+    if (HE_OK(u)) return u;
+    if (TO_HE[u]) return TO_HE[u];
+    const t = u.match(/^\/(\d+)-minute-timer-adhd\/$/);
+    if (t) return '/he/timer/' + t[1] + '-minute/';
+    return null;
+  };
+  // a list item that is only an English link with no Hebrew page: drop the item
+  html = html.replace(/<li>\s*<a href="https:\/\/www\.tryfoco\.com(\/[^"]*)"[^>]*>[^<]*<\/a>\s*<\/li>/g, (m, u) => (target(u) === null ? '' : m));
+  return html.replace(/<a ([^>]*?)href="https:\/\/www\.tryfoco\.com(\/[^"]*)"([^>]*)>([\s\S]*?)<\/a>/g, (m, a, u, b, inner, off, all) => {
+    const to = target(u);
+    // a link in a row of links (footer bar, nav): drop it rather than leave stray text
+    if (to === null && /^\s*(<a |<\/span>|<\/nav>)/.test(all.slice(off + m.length)) && /(<\/a>|<span[^>]*>|<nav[^>]*>)\s*$/.test(all.slice(Math.max(0, off - 200), off))) return '';
+    const clean = inner.replace(/\s*\(באנגלית\)/g, '');
+    if (to === u) return m;
+    if (to === null) return clean;
+    return '<a ' + a + 'href="' + SITE + to + '"' + b + '>' + clean + '</a>';
+  }).replace(/\s*\(באנגלית\)/g, '');
+}
+
 function build(page) {
   const S = typeof page.strings === 'string' ? require('./' + page.strings) : page.strings;
   let html = fs.readFileSync(path.join(ROOT, page.src), 'utf8');
@@ -85,6 +119,7 @@ function build(page) {
   html = html.replace(/<a href="https:\/\/www\.tryfoco\.com\/" class="(logo|custom-logo-link)"/g, '<a href="' + SITE + '/he/" class="$1"');
   html = html.replace(/<a class="vt-brand" href="https:\/\/www\.tryfoco\.com\/"/g, '<a class="vt-brand" href="' + SITE + '/he/"');
   for (const p of PAGES) if (p.en !== '/') html = html.split('href="' + SITE + p.en + '"').join('href="' + SITE + p.path + '"');
+  html = hebrewOnly(html);
   // inline left alignment beats any stylesheet rule: flip it
   html = html.replace(/text-align:\s*left/g, 'text-align:right');
 

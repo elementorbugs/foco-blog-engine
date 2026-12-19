@@ -36,7 +36,9 @@ async function get(u, opts, wantJson) {
   if (!/^\d+$/.test(id || '')) { console.error('Usage: node scripts/page-fetch.js <page id> [public URL]'); process.exit(1); }
   const dir = path.join(root, 'pages-live');
   fs.mkdirSync(dir, { recursive: true });
-  const page = await get(`https://${host}/wp-json/wp/v2/pages/${id}?context=edit&_fields=id,slug,status,title,content,modified`, { headers }, true);
+  const f = 'context=edit&_fields=id,slug,status,title,content,modified';
+  let page = await get(`https://${host}/wp-json/wp/v2/pages/${id}?${f}`, { headers }, true);
+  if (!page.content) page = await get(`https://${host}/wp-json/wp/v2/posts/${id}?${f}`, { headers }, true); // the id may be a post
   if (!page.content) throw new Error('no content for page ' + id + ': ' + JSON.stringify(page).slice(0, 200));
   fs.writeFileSync(path.join(dir, id + '.html'), page.content.raw);
   console.log('page #' + page.id + ' (' + page.slug + ', ' + page.status + ', modified ' + page.modified + '): ' + page.content.raw.length + ' chars');
