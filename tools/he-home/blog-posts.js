@@ -3,7 +3,7 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
-    slug: 'hesachot-daat', id: 6669, live: false, date: '19 בדצמבר 2026', short: 'הסחות דעת',
+    slug: 'hesachot-daat', id: 6669, live: true, date: '19 בדצמבר 2026', short: 'הסחות דעת',
     title: 'הסחות דעת: למה הן קורות ואיך מתמודדים איתן',
     excerpt: 'הסחות מבחוץ והסחות מבפנים, מה המחקר אומר על התראות, ואיך חוזרים לריכוז גם בבית עם ילדים.',
     image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-hesachot-daat.png',
