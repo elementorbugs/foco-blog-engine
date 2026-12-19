@@ -8,3 +8,10 @@ html[dir=rtl] .fh .phone, html[dir=rtl] .fh video, html[dir=rtl] .fh img, html[d
 html[dir=rtl] .foco-lang a { font-weight: 600; }
 html[dir=rtl] .vt-bar-get { white-space: nowrap; }
 html[dir=rtl] .vt-menu-panel { right: auto; left: 0; text-align: right; }
+/* The theme styles post text with selectors like .single-post .blog-single article p {font-family: ... !important}.
+   :not(#foco-he) adds an id to the selector, so these Hebrew rules win over any class-only theme rule. */
+html[dir=rtl] body:not(#foco-he) :where(p, li, span, a, td, th, summary, label, input, textarea, select, div, blockquote, figcaption, small, strong, b, em) { font-family: var(--he-body) !important; letter-spacing: 0 !important; }
+html[dir=rtl] body:not(#foco-he) :where(h1, h2, h3, h4, h5, h6, h1 *, h2 *, h3 *, h4 *, h5 *, h6 *, button, .foco-nav a, .nav-cta, .btn, [class*="btn"], .vt-nav a, .fb-txt b, .cm-app b) { font-family: var(--he-head) !important; letter-spacing: 0 !important; }
+/* comparison tables in Hebrew posts read right to left */
+html[dir=rtl] body:not(#foco-he) .foco-cmp2 th, html[dir=rtl] body:not(#foco-he) .foco-cmp2 td { text-align: right !important; }
+html[dir=rtl] body:not(#foco-he) .foco-cmp2 .cm-label { letter-spacing: 0 !important; }
