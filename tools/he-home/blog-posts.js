@@ -27,9 +27,9 @@ module.exports = [
     image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-dachyanut.png',
   },
   {
-    slug: 'kashev-vericuz', id: 6627, live: true, date: '18 בדצמבר 2026',
-    title: 'קשב וריכוז אצל מבוגרים: 9 דרכים מעשיות לשפר ריכוז',
-    excerpt: 'למה קשב וריכוז הם עניין של מבנה ולא של כוח רצון, ו-9 טכניקות שאפשר לנסות כבר היום.',
+    slug: 'kashev-vericuz', id: 6627, live: true, short: 'הפרעת קשב וריכוז אצל מבוגרים', date: '18 בדצמבר 2026',
+    title: 'הפרעת קשב וריכוז אצל מבוגרים: סימנים, אבחון ו-9 דרכים',
+    excerpt: 'מה זו הפרעת קשב וריכוז אצל מבוגרים, איך היא נראית אצל נשים ואימהות, איך עושים אבחון בישראל, ו-9 דרכים מעשיות להתמודד.',
     image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-kashev-vericuz.png',
   },
 ];
