@@ -16,6 +16,11 @@ module.exports = {
     { query: 'phone face down desk notebook timer',      anchor: '<h2>אילו טכניקות ריכוז כדאי לנסות עכשיו?</h2>' },
     { query: 'mother working from home laptop kitchen',  anchor: '<h2>איך מתמודדים עם הסחות דעת בעבודה מהבית?</h2>' },
   ] },
+  'hesachot-daat': { postId: null, file: 'post-hesachot-daat.html', pexelsPlans: [
+    { query: 'phone notification distraction desk',      anchor: '<h2>כמה הסחות דעת עולות לנו?</h2>' },
+    { query: 'woman writing notes notebook focus',       anchor: '<h2>איך מתמודדים עם הסחות דעת מבפנים?</h2>' },
+    { query: 'mother working laptop child home',         anchor: '<h2>איך מתמודדים עם הסחות דעת בבית, עם ילדים?</h2>' },
+  ] },
   'dachyanut': { postId: null, file: 'post-dachyanut.html', pexelsPlans: [
     { query: 'woman staring at laptop overwhelmed',      anchor: '<h2>למה אנחנו דוחים משימות שאנחנו רוצים לעשות?</h2>' },
     { query: 'hand writing first step notebook',         anchor: '<h2>איך מפסיקים לדחות ומתחילים?</h2>' },
