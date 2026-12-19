@@ -3,6 +3,12 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
+    slug: 'aplikatziot-adhd', id: 6659, live: false, date: '19 בדצמבר 2026', short: '8 אפליקציות לקשב וריכוז',
+    title: '8 האפליקציות הכי טובות להפרעת קשב וריכוז',
+    excerpt: 'פוקו, Goblin Tools, Tiimo, Structured ועוד: מה כל אפליקציה עושה, כמה היא עולה ולמי היא מתאימה.',
+    image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-aplikatziot-adhd.png',
+  },
+  {
     slug: 'shitat-pomodoro', id: 6637, live: true, date: '18 בדצמבר 2026',
     title: 'שיטת פומודורו: המדריך המלא, ולמה דווקא 25 דקות',
     excerpt: 'מה זו שיטת פומודורו, איך עובדים איתה צעד אחר צעד, ולמה הפסקות קצרות שומרות על ריכוז.',
