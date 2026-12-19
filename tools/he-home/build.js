@@ -137,7 +137,7 @@ function build(page) {
   html = html.replace(/<meta property="og:(title|description)"[^>]*>/g, (m, k) => '<meta property="og:' + k + '" content="' + enc(k === 'title' ? S.seo.title : S.seo.description) + '" />');
   html = html.replace(/<meta name="twitter:(title|description)"[^>]*>/g, (m, k) => '<meta name="twitter:' + k + '" content="' + enc(k === 'title' ? S.seo.title : S.seo.description) + '" />');
   html = html.replace(/<script type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>/g, '');
-  html = html.replace('</head>', '<style id="foco-he">' + fs.readFileSync(path.join(__dirname, 'rtl.css'), 'utf8').replace(/\s*\n\s*/g, ' ') + '</style>\n</head>');
+  html = html.replace('</head>', '<style id="foco-he">' + require('./he-css.js')() + '</style>\n</head>');
 
   if (/—/.test(html.replace(/<(style|script)[\s\S]*?<\/\1>/g, ''))) throw new Error(page.key + ': em dash in the visible page');
   const out = path.join(__dirname, 'dist', page.key + '.html');

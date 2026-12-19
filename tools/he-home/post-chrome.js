@@ -16,7 +16,7 @@ function pieces() {
   const he = fs.readFileSync(path.join(__dirname, 'dist', 'blog.html'), 'utf8');
   const nav = he.match(/<nav class="foco-nav"[\s\S]*?<\/nav>/)[0].replace(/ current-menu-item/g, '');
   const footer = he.match(/<footer>[\s\S]*?<\/footer>/)[0];
-  const css = fs.readFileSync(path.join(__dirname, 'rtl.css'), 'utf8').replace(/\s*\n\s*/g, ' ');
+  const css = require('./he-css.js')();
   return { nav, footer, css: css + ' html[dir=rtl] .saboxplugin-wrap{direction:rtl;text-align:right} html[dir=rtl] #respond{direction:rtl;text-align:right}' };
 }
 

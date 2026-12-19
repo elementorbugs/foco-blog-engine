@@ -1,5 +1,7 @@
 html[dir=rtl] body, html[dir=rtl] .fh, html[dir=rtl] .foco-nav, html[dir=rtl] footer { direction: rtl; }
-html[dir=rtl] body, html[dir=rtl] .fh, html[dir=rtl] .fh h1, html[dir=rtl] .fh h2, html[dir=rtl] .fh h3, html[dir=rtl] .fh p, html[dir=rtl] .fh li, html[dir=rtl] .fh summary, html[dir=rtl] .foco-nav, html[dir=rtl] footer { font-family: "Rubik", "Heebo", "Assistant", "Segoe UI", "Arial Hebrew", Arial, sans-serif !important; letter-spacing: 0 !important; }
+html[dir=rtl] { --he-body: 'FOCO Heebo', 'Heebo', 'Inter', system-ui, sans-serif; --he-head: 'FOCO Rubik', 'Rubik', 'Lexend', system-ui, sans-serif; }
+html[dir=rtl] body, html[dir=rtl] body :where(p, li, span, a, td, th, summary, label, input, textarea, select, div, blockquote, figcaption, small, strong, b, em) { font-family: var(--he-body) !important; letter-spacing: 0 !important; }
+html[dir=rtl] body :where(h1, h2, h3, h4, h5, h6, h1 *, h2 *, h3 *, h4 *, h5 *, h6 *, button, .foco-nav a, .nav-cta, .btn, [class*="btn"], .vt-nav a, .fb-txt b) { font-family: var(--he-head) !important; letter-spacing: 0 !important; }
 html[dir=rtl] .fh [style*="text-align:left"], html[dir=rtl] .fh .feature, html[dir=rtl] .fh .vig, html[dir=rtl] .fh details, html[dir=rtl] .fh details p, html[dir=rtl] .fh .feature ul, html[dir=rtl] .fh .fhq-card, html[dir=rtl] .fh .plan, html[dir=rtl] .fh .stat { text-align: right !important; }
 html[dir=rtl] .fh ul, html[dir=rtl] .fh ol { padding-right: 0; }
 html[dir=rtl] .fh .phone, html[dir=rtl] .fh video, html[dir=rtl] .fh img, html[dir=rtl] .fh svg, html[dir=rtl] .fh .stars { direction: ltr; }
