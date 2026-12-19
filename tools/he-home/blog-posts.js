@@ -3,7 +3,7 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
-    slug: 'aplikatziot-adhd', id: 6659, live: false, date: '19 בדצמבר 2026', short: '8 אפליקציות לקשב וריכוז',
+    slug: 'aplikatziot-adhd', id: 6659, live: true, date: '19 בדצמבר 2026', short: '8 אפליקציות לקשב וריכוז',
     title: '8 האפליקציות הכי טובות להפרעת קשב וריכוז',
     excerpt: 'פוקו, Goblin Tools, Tiimo, Structured ועוד: מה כל אפליקציה עושה, כמה היא עולה ולמי היא מתאימה.',
     image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-aplikatziot-adhd.png',
