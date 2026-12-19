@@ -76,7 +76,8 @@ async function wp(method, route, body) {
   const posts = heIds ? `
 function foco_he_posts() { return array(${heIds}); }
 add_action('pre_get_posts', function ($q) {
-	if (is_admin() || $q->is_singular() || $q->get('p') || $q->get('name') || $q->get('post__in')) return;
+	// English listings only: never the admin, the REST API (the pipeline looks posts up by slug) or a single post
+	if (is_admin() || (defined('REST_REQUEST') && REST_REQUEST) || wp_doing_ajax() || $q->is_singular() || $q->get('p') || $q->get('name') || $q->get('post__in') || $q->get('post_name__in')) return;
 	$pt = $q->get('post_type');
 	if ($pt && $pt !== 'post' && $pt !== 'any' && !(is_array($pt) && in_array('post', $pt, true))) return;
 	$q->set('post__not_in', array_merge((array) $q->get('post__not_in'), foco_he_posts()));
