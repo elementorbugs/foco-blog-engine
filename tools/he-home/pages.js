@@ -4,6 +4,13 @@
 //   en       the English URL path (for hreflang and the English switch)
 //   path     the Hebrew URL path; slug + parentSlug create the WordPress page
 //   menu     label in the Hebrew menu (pages without one stay out of it)
+// The Hebrew blog index: the features page shell with its body swapped for post cards.
+const esc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+function blogBody() {
+  const posts = require('./blog-posts.js').filter((p) => p.live);
+  const cards = posts.map((p) => '<a class="hb-card" href="https://www.tryfoco.com/' + p.slug + '/"><img src="' + p.image + '" alt="' + esc(p.title) + '" loading="lazy" width="1200" height="630"><div class="hb-body"><span class="hb-date">' + p.date + '</span><h2>' + esc(p.title) + '</h2><p>' + esc(p.excerpt) + '</p><span class="hb-more">לקריאה ←</span></div></a>').join('\n');
+  return '<style>.hb{background:#faf8ff;color:#1c1530;padding:120px 0 96px;direction:rtl;text-align:right}.hb .hb-in{max-width:1100px;margin:0 auto;padding:0 24px}.hb h1{font-size:clamp(36px,5vw,56px) !important;line-height:1.1 !important;margin:0 0 14px !important;color:#1c1530}.hb .hb-lead{font-size:19px;color:#5b5370;max-width:640px;margin:0 0 48px}.hb-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:28px}.hb-card{display:flex;flex-direction:column;background:#fff;border:1px solid rgba(124,58,237,.14);border-radius:20px;overflow:hidden;text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s}.hb-card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(124,58,237,.16)}.hb-card img{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;display:block}.hb-body{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}.hb-date{font-size:13px;color:#7d738f;margin-bottom:8px}.hb .hb-card h2{font-size:21px !important;line-height:1.35 !important;margin:0 0 10px !important;padding:0 !important;color:#1c1530;letter-spacing:0 !important}.hb .hb-card p{margin:0 0 18px !important}.hb-card p{font-size:16px;line-height:1.6;color:#5b5370;margin:0 0 18px;flex:1}.hb-more{color:#7C3AED;font-weight:600;font-size:15px}</style>\n<section class="hb"><div class="hb-in"><h1>הבלוג של פוקו</h1><p class="hb-lead">מדריכים על קשב וריכוז, דחיינות וניהול זמן, למי שיודע מה לעשות ומתקשה להתחיל.</p><div class="hb-grid">\n' + cards + '\n</div></div></section>\n';
+}
 module.exports = [
   {
     key: 'home', src: 'pages-live/4760.rendered.html', en: '/', path: '/he/', slug: 'he', parentSlug: null,
@@ -39,6 +46,17 @@ module.exports = [
   {
     key: 'timer-10', src: 'pages-live/5579.rendered.html', en: '/visual-timer/10-minute/', path: '/he/timer/10-minute/', slug: '10-minute', parentSlug: 'timer',
     title: 'טיימר 10 דקות', strings: 'strings-timer-10.js',
+  },
+  {
+    key: 'blog', src: 'pages-live/1157.rendered.html', en: '/blog/', path: '/he/blog/', slug: 'blog', parentSlug: 'he',
+    title: 'הבלוג של פוקו', menu: 'בלוג', strings: 'strings-blog.js',
+    prepare(html) {
+      // drop the features FAQ schema, then swap everything between the nav and the footer for the post cards
+      html = html.replace(/<script type="application\/ld\+json"[^>]*>\s*\{"@context":"https:\/\/schema.org","@type":"FAQPage"[\s\S]*?<\/script>/, '');
+      const a = html.indexOf('<div class="blog-single">'); const b = html.indexOf('<footer>');
+      if (a < 0 || b < a) throw new Error('blog: page body or footer not found');
+      return html.slice(0, a) + blogBody() + html.slice(b);
+    },
   },
   // the other timer lengths: one Hebrew page each, text in strings-timer-presets.js
   ...[[1, 5575], [2, 5576], [3, 5577], [15, 5580], [20, 5581], [25, 5582], [30, 5583], [45, 5584], [60, 5585]].map(([n, id]) => ({
