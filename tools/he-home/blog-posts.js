@@ -3,7 +3,7 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
-    slug: 'shituk-mesimot', id: 6683, live: false, date: '20 בדצמבר 2026', short: 'שיתוק משימות',
+    slug: 'shituk-mesimot', id: 6683, live: true, date: '20 בדצמבר 2026', short: 'שיתוק משימות',
     title: 'שיתוק משימות: כשרוצים להתחיל והגוף לא זז',
     excerpt: 'מה זה שיתוק משימות, למה הוא קורה, במה הוא שונה מדחיינות, ואיך שוברים אותו עם צעד קטן אחד.',
     image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-shituk-mesimot.png',
