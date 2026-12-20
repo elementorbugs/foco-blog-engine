@@ -16,6 +16,11 @@ module.exports = {
     { query: 'phone face down desk notebook timer',      anchor: '<h2>אילו טכניקות ריכוז כדאי לנסות עכשיו?</h2>' },
     { query: 'mother working from home laptop kitchen',  anchor: '<h2>איך מתמודדים עם הסחות דעת בעבודה מהבית?</h2>' },
   ] },
+  'shituk-mesimot': { postId: null, file: 'post-shituk-mesimot.html', pexelsPlans: [
+    { query: 'woman stuck staring at laptop desk',       anchor: '<h2>מה זה שיתוק משימות?</h2>' },
+    { query: 'overwhelmed woman head in hands desk',     anchor: '<h2>איך מזהים שיתוק משימות?</h2>' },
+    { query: 'woman starting work opening laptop',       anchor: '<h2>איך שוברים שיתוק משימות עכשיו?</h2>' },
+  ] },
   'tifkudim-nihuliyim': { postId: null, file: 'post-tifkudim-nihuliyim.html', pexelsPlans: [
     { query: 'air traffic control tower',                anchor: '<h2>מה זה תפקודים ניהוליים?</h2>' },
     { query: 'messy desk overwhelmed woman papers',      anchor: '<h2>איך נראה קושי בתפקודים ניהוליים ביום יום?</h2>' },
