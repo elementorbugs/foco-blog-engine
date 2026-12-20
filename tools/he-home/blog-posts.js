@@ -3,6 +3,12 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
+    slug: 'shituk-mesimot', id: 6683, live: false, date: '20 בדצמבר 2026', short: 'שיתוק משימות',
+    title: 'שיתוק משימות: כשרוצים להתחיל והגוף לא זז',
+    excerpt: 'מה זה שיתוק משימות, למה הוא קורה, במה הוא שונה מדחיינות, ואיך שוברים אותו עם צעד קטן אחד.',
+    image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-shituk-mesimot.png',
+  },
+  {
     slug: 'tifkudim-nihuliyim', id: 6676, live: true, date: '20 בדצמבר 2026', short: 'תפקודים ניהוליים',
     title: 'תפקודים ניהוליים: מה זה, ואיך זה נראה ביום יום',
     excerpt: 'זיכרון עבודה, עכבה וגמישות מחשבתית: מה הם תפקודים ניהוליים, מה הקשר ל-ADHD, ואיך מפצים עליהם ביום יום.',
