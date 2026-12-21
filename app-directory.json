@@ -295,6 +295,16 @@
   "autoCategory": "see AUTO_RULES in rebuild-app-directory.js: slug words vs/versus/comparison -> compare, alternative(s) -> alternatives, ends in review -> reviews; then the same on the title",
   "cards": [
     {
+      "slug": "akiflow-review",
+      "title": "Akiflow Review: Price, ADHD Fit and Is It Worth It?",
+      "desc": "Akiflow pulls tasks from email, Slack and work apps into one inbox you drag onto your calendar. Price, trial and ADHD fit.",
+      "cat": "reviews",
+      "need": [
+        "plan",
+        "ai"
+      ]
+    },
+    {
       "slug": "cat-on-chair-review",
       "title": "Cat on Chair Review: A Cozy Focus Timer for ADHD?",
       "desc": "Short answer: Cat on Chair is a Pomodoro timer for Apple devices where a hand-drawn cat keeps...",

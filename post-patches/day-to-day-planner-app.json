@@ -1,14 +1,6 @@
 [
- {
-  "old": "<td data-label=\"Paid\">$19/mo yearly or $29 monthly</td>",
-  "new": "<td data-label=\"Paid\">$29/mo yearly or $49 monthly</td>"
- },
- {
-  "old": "Pro AI is $19 a month billed yearly or $29 billed monthly, with a 7-day free trial",
-  "new": "Pro AI for individuals is $29 a month billed yearly or $49 billed monthly, with a 7-day free trial"
- },
- {
-  "old": "\"price\":\"19\",\"priceCurrency\":\"USD\",\"description\":\"Pro AI $19 per month billed yearly or $29 monthly; 7-day free trial\"",
-  "new": "\"price\":\"29\",\"priceCurrency\":\"USD\",\"description\":\"Pro AI for individuals $29 per month billed yearly or $49 monthly; 7-day free trial\""
- }
+  {
+    "old": "It's built for people whose to-dos arrive from many places at once.</p>",
+    "new": "It's built for people whose to-dos arrive from many places at once.</p>\n<p>Our <a href=\"https://www.tryfoco.com/akiflow-review/\">Akiflow review</a> covers its trial, refund rules and ADHD fit.</p>"
+  }
 ]
