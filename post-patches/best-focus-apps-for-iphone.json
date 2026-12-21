@@ -1,0 +1,117 @@
+[
+ {
+  "old": "FOCO helps you start; iPhone's built-in",
+  "new": "FOCO helps you start; Floviu helps you understand how you can focus best; iPhone's built-in"
+ },
+ {
+  "old": "<li><strong>Pick iPhone Focus and Screen Time if</strong>",
+  "new": "<li><strong>Pick Floviu if</strong> you struggle with inconsistent focus or mindless scrolling and want personalized insights into when, how and under what conditions you focus best.</li>\n<li><strong>Pick iPhone Focus and Screen Time if</strong>"
+ },
+ {
+  "old": "<a href=\"#the-10-best-focus-apps-for-iphone\">The 10 best",
+  "new": "<a href=\"#the-11-best-focus-apps-for-iphone\">The 11 best"
+ },
+ {
+  "old": "<h2 id=\"the-10-best-focus-apps-for-iphone\">The 10 best",
+  "new": "<h2 id=\"the-11-best-focus-apps-for-iphone\">The 11 best"
+ },
+ {
+  "old": "These 10 tools cover",
+  "new": "These 11 tools cover"
+ },
+ {
+  "old": "<tr><th scope=\"row\"><span class=\"cm-app\"><img src=\"https://www.tryfoco.com/wp-content/uploads/2026/12/app-icon-iphone-focus.png\"",
+  "new": "<tr><th scope=\"row\"><span class=\"cm-app\"><img src=\"{{media:app-icon-floviu.png}}\" alt=\"Floviu app icon\" width=\"36\" height=\"36\" loading=\"lazy\"/><span><b>Floviu</b><small>AI-powered focus app</small></span></span></th><td data-label=\"Best for\">Understanding distractions and building healthier focus habits</td><td data-label=\"Free?\"><span class=\"cm-yes\">Free + paid Pro</span></td><td data-label=\"Rating\">New app</td></tr>\n<tr><th scope=\"row\"><span class=\"cm-app\"><img src=\"https://www.tryfoco.com/wp-content/uploads/2026/12/app-icon-iphone-focus.png\""
+ },
+ {
+  "old": "<tr><th scope=\"row\">Notifications pulling you away</th>",
+  "new": "<tr><th scope=\"row\">Inconsistent focus and mindless scrolling</th><td data-label=\"Try\"><b>Floviu</b></td><td data-label=\"Why\">Identifies your distraction patterns, most productive hours and ideal focus session lengths</td></tr>\n<tr><th scope=\"row\">Notifications pulling you away</th>"
+ },
+ {
+  "old": "<h3>10. Structured,",
+  "new": "<h3>11. Structured,"
+ },
+ {
+  "old": "<h3>9. Brain.fm,",
+  "new": "<h3>10. Brain.fm,"
+ },
+ {
+  "old": "<h3>8. Focus Friend,",
+  "new": "<h3>9. Focus Friend,"
+ },
+ {
+  "old": "<h3>7. Flora,",
+  "new": "<h3>8. Flora,"
+ },
+ {
+  "old": "<h3>6. Forest,",
+  "new": "<h3>7. Forest,"
+ },
+ {
+  "old": "<h3>5. Bloom,",
+  "new": "<h3>6. Bloom,"
+ },
+ {
+  "old": "<h3>4. Freedom,",
+  "new": "<h3>5. Freedom,"
+ },
+ {
+  "old": "<h3>3. Opal,",
+  "new": "<h3>4. Opal,"
+ },
+ {
+  "old": "<h3>2. iPhone Focus and Screen Time,",
+  "new": "<h3>2. Floviu, best focus app for building focus habits</h3>\n<!-- wp:html -->\n<figure class=\"foco-img\" style=\"margin:28px 0\"><img src=\"{{media:floviu-focus-app-iphone.webp}}\" alt=\"Floviu app screens: the home screen with focus time today, Focus Quality score and weekly chart, and a running focus timer with rain sounds\" loading=\"lazy\" width=\"1024\" height=\"683\" style=\"width:100%;height:auto;border-radius:14px;display:block;border:1px solid #E7E0F5\"/><figcaption style=\"font-size:13px;margin-top:8px\">Floviu's home screen and focus timer. Source: Floviu.</figcaption></figure>\n<!-- /wp:html -->\n<p>Floviu is a <a href=\"https://floviu.com/\" target=\"_blank\" rel=\"noopener\">focus app</a> that combines flexible timers, app blocking, calming soundscapes, and AI-powered focus insights.</p>\n<p>Unlike traditional focus timers that primarily track how long you concentrate, Floviu helps you understand what distracts you, when you focus best, and which conditions help you stay focused longer.</p>\n<p>You can start a countdown or open-ended focus session, brain dump your thoughts, choose background sounds and automatically block distracting apps. Over time, Floviu identifies your most productive hours, ideal focus session lengths and distraction patterns.</p>\n<p>Your completed sessions also help grow your virtual Focus World, so you can see your progress.</p>\n<p><strong>Good to know:</strong> Floviu offers a generous free plan and a seven-day full-access trial without a credit card. Pro costs $69.99 a year or $9.99 a month. It's available on iPhone and Android, but there is no desktop version, and soft app blocking is currently available only on Android.</p>\n<p><em>Floviu's placement in this list is part of a partnership.</em></p>\n\n<h3>3. iPhone Focus and Screen Time,"
+ },
+ {
+  "old": "FOCO for the step, and a blocker or Focus for the phone.",
+  "new": "FOCO for getting started, Floviu for understanding your distraction patterns and building better focus habits, and a dedicated blocker if you need stricter restrictions across devices."
+ },
+ {
+  "old": "<p>It depends on what breaks your focus. FOCO is best if you can't start, Opal is best for blocking apps on a schedule, Forest is best for staying off your phone, and iPhone's own Focus mode is the best free choice.",
+  "new": "<p>It depends on what breaks your focus. FOCO is best if you can't start, Floviu is best for understanding your focus patterns and building healthier habits, Opal is best for blocking apps on a schedule, Forest is best for staying off your phone, and iPhone's own Focus mode is the best free built-in choice."
+ },
+ {
+  "old": "\"text\":\"It depends on what breaks your focus. FOCO is best if you can't start, Opal is best for blocking apps on a schedule, Forest is best for staying off your phone, and iPhone's own Focus mode is the best free choice.",
+  "new": "\"text\":\"It depends on what breaks your focus. FOCO is best if you can't start, Floviu is best for understanding your focus patterns and building healthier habits, Opal is best for blocking apps on a schedule, Forest is best for staying off your phone, and iPhone's own Focus mode is the best free built-in choice."
+ },
+ {
+  "old": "<p>Yes. Focus and Screen Time are built into every iPhone, and Forest, Flora, Focus Friend, Opal, Freedom and Structured are free to download, and most offer paid upgrades.",
+  "new": "<p>Yes. Focus and Screen Time are built into every iPhone, while Floviu, Forest, Flora, Focus Friend, Opal, Freedom and Structured offer free options with optional paid upgrades."
+ },
+ {
+  "old": "\"text\":\"Yes. Focus and Screen Time are built into every iPhone, and Forest, Flora, Focus Friend, Opal, Freedom and Structured are free to download, and most offer paid upgrades.",
+  "new": "\"text\":\"Yes. Focus and Screen Time are built into every iPhone, while Floviu, Forest, Flora, Focus Friend, Opal, Freedom and Structured offer free options with optional paid upgrades."
+ },
+ {
+  "old": "<p>Opal, Freedom and Bloom block the apps you choose, and Forest's",
+  "new": "<p>Floviu, Opal, Freedom and Bloom block the apps you choose, and Forest's"
+ },
+ {
+  "old": "\"text\":\"Opal, Freedom and Bloom block the apps you choose, and Forest's",
+  "new": "\"text\":\"Floviu, Opal, Freedom and Bloom block the apps you choose, and Forest's"
+ },
+ {
+  "old": "<p>Forest, Flora and Focus Friend are popular with students.",
+  "new": "<p>Floviu is a good choice for students who want to discover their most productive study hours, block distracting apps and track focused time by subject. Forest, Flora and Focus Friend are also popular with students who enjoy gamified focus sessions."
+ },
+ {
+  "old": "\"text\":\"Forest, Flora and Focus Friend are popular with students.",
+  "new": "\"text\":\"Floviu is a good choice for students who want to discover their most productive study hours, block distracting apps and track focused time by subject. Forest, Flora and Focus Friend are also popular with students who enjoy gamified focus sessions."
+ },
+ {
+  "old": "<p>FOCO, the app we make, is built for the hardest part of focusing with ADHD: starting. Pair it with iPhone Focus or an app blocker if notifications and scrolling also get in the way.",
+  "new": "<p>FOCO, the app we make, helps with task initiation by breaking overwhelming tasks into smaller steps. Floviu is another option for people with ADHD who struggle with inconsistent focus, mindless scrolling and understanding what triggers their distractions."
+ },
+ {
+  "old": "\"text\":\"FOCO, the app we make, is built for the hardest part of focusing with ADHD: starting. Pair it with iPhone Focus or an app blocker if notifications and scrolling also get in the way.",
+  "new": "\"text\":\"FOCO, the app we make, helps with task initiation by breaking overwhelming tasks into smaller steps. Floviu is another option for people with ADHD who struggle with inconsistent focus, mindless scrolling and understanding what triggers their distractions."
+ },
+ {
+  "old": "<li>iPhone's built-in Focus and Screen Time are free and worth",
+  "new": "<li>Floviu combines AI-powered focus insights, flexible focus timers and app blocking to help you understand your distraction patterns and build sustainable focus habits.</li>\n<li>iPhone's built-in Focus and Screen Time are free and worth"
+ },
+ {
+  "title": "Best Focus Apps for iPhone in 2026: 11 Picks"
+ }
+]
