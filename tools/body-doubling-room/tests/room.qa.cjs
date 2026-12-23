@@ -159,7 +159,14 @@ function watchErrors(p, bag) {
     check('FOCO track is in time with the table', /In time/.test(await p.textContent('#music-sub')));
     await p.click('#music-btn');
     check('second tap stops the music', (await p.getAttribute('#music-btn', 'aria-pressed')) === 'false' && (await p.$eval('#player', (x) => x.hidden)));
-    await p.click('.bdr-station[data-i="5"]');
+    check('music list starts closed', !(await p.isVisible('#music-picker')));
+    await p.click('#music-more');
+    check('"More music" opens every station under the button', (await p.isVisible('#music-picker')) && (await p.$$('#music-picker .bdr-station')).length === 10 && (await p.getAttribute('#music-more', 'aria-expanded')) === 'true');
+    await p.click('#music-picker .bdr-station[data-i="9"]');
+    check('picking a station from the list plays it', (await p.textContent('#music-main')) === 'Rain' && (await p.getAttribute('#panel-radio .bdr-station[data-i="9"]', 'aria-pressed')) === 'true');
+    await p.click('#music-more');
+    check('"More music" closes the list again', !(await p.isVisible('#music-picker')));
+    await p.click('#panel-radio .bdr-station[data-i="5"]');
     const skipped = await p.waitForFunction(() => document.querySelector('.bdr-station[data-i="5"]').disabled, null, { timeout: 20000 }).then(() => true).catch(() => false);
     check('a station that refuses to play is skipped automatically', skipped);
     await ctx.close();

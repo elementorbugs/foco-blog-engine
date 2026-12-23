@@ -1269,8 +1269,7 @@
     b.addEventListener('click', function () { tune(i); });
     return b;
   }
-  (function buildStations() {
-    var box = $('stations');
+  function buildStations(box) {
     [['From FOCO', function (s) { return s.foco; }], ['More stations', function (s) { return s.id && !s.foco; }]].forEach(function (g, gi) {
       var wrap = el('div', 'bdr-station-group');
       wrap.appendChild(el('p', 'bdr-station-label', g[0]));
@@ -1280,7 +1279,8 @@
       wrap.appendChild(row);
       box.appendChild(wrap);
     });
-  })();
+  }
+  buildStations($('stations'));
   function markStations() {
     Array.prototype.forEach.call(document.querySelectorAll('.bdr-station'), function (b) {
       var k = Number(b.dataset.i);
@@ -1342,8 +1342,14 @@
     else tune(3);
   });
   $('music-more').addEventListener('click', function () {
-    showPanel('panel-radio', true);
-    if (!isPhone()) $('panel-radio').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    if (isPhone()) return showPanel('panel-radio', true);
+    // Desktop: the list opens under the button. Scrolling to the side panel looked like nothing happened,
+    // because once you sit down that panel is already on screen.
+    var box = $('music-picker');
+    if (!box.firstChild) { buildStations(box); markStations(); }
+    box.hidden = !box.hidden;
+    $('music-more').setAttribute('aria-expanded', box.hidden ? 'false' : 'true');
+    if (!box.hidden) box.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'nearest' });
   });
   function skip(from) {
     if (radioOn !== from) return;

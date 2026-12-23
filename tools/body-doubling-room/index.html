@@ -95,9 +95,10 @@
           <span class="bdr-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
           <span class="bdr-music-text"><span class="bdr-music-main" id="music-main">Play focus music</span><span class="bdr-music-sub" id="music-sub">FOCO brown noise, in time with the table</span></span>
         </button>
-        <button class="bdr-music-more" id="music-more" type="button">More music</button>
+        <button class="bdr-music-more" id="music-more" type="button" aria-expanded="false" aria-controls="music-picker">More music</button>
         <button class="bdr-music-more bdr-invite-inline" id="invite-inline" type="button">Invite a friend</button>
       </div>
+      <div class="bdr-music-picker" id="music-picker" role="group" aria-label="Choose your music" hidden></div>
       <div class="bdr-player" id="player" hidden></div>
       <button class="bdr-btn bdr-btn-primary bdr-btn-wide bdr-sit-cta" id="sit-cta" type="button">Sit down at the table</button>
       <button class="bdr-ticker" id="ticker" type="button" hidden aria-label="Open kind words"></button>
