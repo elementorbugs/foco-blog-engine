@@ -290,10 +290,26 @@
       "name": "Mellow Flow",
       "icon": "https://www.tryfoco.com/wp-content/uploads/2026/12/app-icon-mellow-flow.png",
       "appStoreId": 6743442157
+    },
+    "griply": {
+      "name": "Griply",
+      "icon": "https://www.tryfoco.com/wp-content/uploads/2026/12/app-icon-griply.png",
+      "appStoreId": 1556692747
     }
   },
   "autoCategory": "see AUTO_RULES in rebuild-app-directory.js: slug words vs/versus/comparison -> compare, alternative(s) -> alternatives, ends in review -> reviews; then the same on the title",
   "cards": [
+    {
+      "slug": "griply-review",
+      "title": "Griply Review: Is It Good for ADHD?",
+      "desc": "Griply links goals, subgoals, habits and daily tasks in one app, with a calendar and widgets.",
+      "cat": "reviews",
+      "need": [
+        "plan",
+        "habits",
+        "free"
+      ]
+    },
     {
       "slug": "akiflow-review",
       "title": "Akiflow Review: Price, ADHD Fit and Is It Worth It?",
