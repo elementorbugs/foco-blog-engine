@@ -1,0 +1,24 @@
+/* The focus room in Hebrew: what the shared rtl.css does not cover. English words and digits keep the room's own
+   fonts (Figtree, and Fraunces on the clock); Hebrew is Rubik, never slanted. */
+html[dir=rtl]:has(#bdr) { --he-body: 'FOCO Rubik', 'Figtree', system-ui, sans-serif; --he-head: 'FOCO Rubik', 'Figtree', system-ui, sans-serif; }
+html[dir=rtl] body:not(#foco-he) .bdr :is(.bdr-clock, .bdr-seated-sessions .num) { font-family: 'Fraunces', Georgia, serif !important; }
+html[dir=rtl] .bdr em, html[dir=rtl] .bdr .bdr-breath { font-style: normal; }
+html[dir=rtl] .bdr h1 { line-height: 1.12; }
+html[dir=rtl] .bdr-live { margin: 0 20px 0 auto !important; }
+html[dir=rtl] .bdr-qa summary { padding: 16px 18px 16px 48px; }
+html[dir=rtl] .bdr-qa summary::after { right: auto; left: 18px; }
+html[dir=rtl] :is(.bdr-music-btn, .bdr-phrase, .bdr-person, .bdr-how-list, .bdr-share-box, .bdr-ticker) { text-align: right; }
+html[dir=rtl] :is(.bdr-seated-sessions, .bdr-person-side) { text-align: left; }
+html[dir=rtl] .bdr-music-btn { padding: 8px 16px 8px 22px; }
+html[dir=rtl] .bdr-bar-share { padding: 0 13px 0 16px; }
+html[dir=rtl] :is(.bdr-seated-name, .bdr-seated-task) { unicode-bidi: plaintext; text-align: right; }
+html[dir=rtl] .bdr-clock { direction: ltr; }
+@media (max-width: 760px) {
+  html[dir=rtl] .bdr-ticker { padding: 8px 8px 8px 10px; }
+  html[dir=rtl] .bdr-bar-get { margin-right: 0; margin-left: 0; }
+  html[dir=rtl] .bdr-brand { margin-right: 0; margin-left: auto; }
+  html[dir=rtl] .bdr-bar-share { padding: 0 10px 0 12px; }
+}
+@media (max-width: 380px) { html[dir=rtl] .bdr-bar-share { padding: 0; } }
+/* "Maya · 16 min" under a seat: an English name must not pull the minutes to its other side */
+html[dir=rtl] :is(.bdr-seat-name, .bdr-ticker-text) > :is(span, b) { unicode-bidi: isolate; }

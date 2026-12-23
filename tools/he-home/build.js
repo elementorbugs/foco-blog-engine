@@ -36,7 +36,7 @@ function plainLinks(page, indent) {
 const HE_POSTS = require('./blog-posts.js').filter((p) => p.live);
 const footCol = (title, links) => '<div class="foot-col">\n\t\t\t\t\t\t\t<h4 role="heading" aria-level="2">' + title + '</h4>\n\t\t\t\t\t\t\t<ul>\n' + links.map(([href, t]) => '\t\t\t\t\t\t\t\t<li><a href="' + SITE + href + '">' + enc(t) + '</a></li>\n').join('') + '\t\t\t\t\t\t\t</ul>\n\t\t\t\t\t\t</div>';
 const FOOT = {
-  'מוצר': footCol('מוצר', [['/he/features/', "פיצ'רים"], ['/he/timer/', 'טיימר'], ['/he/get-foco/', 'להורדת פוקו']]),
+  'מוצר': footCol('מוצר', [['/he/features/', "פיצ'רים"], ['/he/timer/', 'טיימר'], ['/he/focus-room/', 'חדר פוקוס'], ['/he/get-foco/', 'להורדת פוקו']]),
   'חברה': footCol('חברה', [['/he/about/', 'על פוקו'], ['/he/blog/', 'בלוג']]),
   'מקורות': footCol('מהבלוג', HE_POSTS.map((p) => ['/' + p.slug + '/', p.short || p.title.split(':')[0]])),
 };
@@ -137,7 +137,7 @@ function build(page) {
   html = html.replace(/<meta property="og:(title|description)"[^>]*>/g, (m, k) => '<meta property="og:' + k + '" content="' + enc(k === 'title' ? S.seo.title : S.seo.description) + '" />');
   html = html.replace(/<meta name="twitter:(title|description)"[^>]*>/g, (m, k) => '<meta name="twitter:' + k + '" content="' + enc(k === 'title' ? S.seo.title : S.seo.description) + '" />');
   html = html.replace(/<script type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>/g, '');
-  html = html.replace('</head>', '<style id="foco-he">' + require('./he-css.js')() + '</style>\n</head>');
+  html = html.replace('</head>', '<style id="foco-he">' + require('./he-css.js')() + (S.css ? ' ' + fs.readFileSync(path.join(__dirname, S.css), 'utf8').replace(/\s*\n\s*/g, ' ') : '') + '</style>\n</head>');
 
   if (/—/.test(html.replace(/<(style|script)[\s\S]*?<\/\1>/g, ''))) throw new Error(page.key + ': em dash in the visible page');
   const out = path.join(__dirname, 'dist', page.key + '.html');

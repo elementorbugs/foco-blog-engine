@@ -313,6 +313,8 @@ The room is NOT a WordPress post. It is `tools/body-doubling-room/` (index.html,
 - **Safety checks in deploy.js:** refuses unless on a clean main equal to origin/main, and refuses if the live page's `<meta name="foco-room-build">` commit is not in your history. `--force` (workflow input `force`) skips both; use it only after comparing live with the repo by hand.
 - **SEO title + meta description** live only in `index.html`; deploy.js copies them to RankMath. Since 2026-12-18 the room targets broad body doubling queries (app, online, study, coworking), not ADHD (Adi's call): keep ADHD out of its title, meta, H1 and FAQ.
 
+- **Hebrew room (/he/focus-room/)** is the same live room (roomId `main`) with Hebrew text. It is built by `tools/he-home` from the saved English page (`pages-live/5453.rendered.html`) with `strings-room.js` + `room-rtl.css`. After every room deploy: run Page Fetch (id 5453, url /body-doubling/), then Hebrew Home Deploy with `live=true`. If room.js text changed, the build stops at the first string it cannot find. The ready-made kind words are sent as indexes, so keep the same order and count in both languages.
+
 ## Visual timer (/visual-timer/ + 11 preset pages)
 
 Same setup as the room: `tools/visual-timer/` folded into one document, served by Code Snippet #16 "FOCO visual timer".

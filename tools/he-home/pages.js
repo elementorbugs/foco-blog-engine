@@ -40,6 +40,25 @@ module.exports = [
     title: 'טיימר אונליין', menu: 'טיימר', strings: 'strings-timer-hub.js',
   },
   {
+    // The live focus room. Same room and same people as /body-doubling/, only the words are Hebrew.
+    // After every room deploy: fetch page 5453 again, rebuild and deploy, or this page keeps the old room code.
+    key: 'room', src: 'pages-live/5453.rendered.html', en: '/body-doubling/', path: '/he/focus-room/', slug: 'focus-room', parentSlug: 'he',
+    title: 'חדר פוקוס', menu: 'חדר פוקוס', strings: 'strings-room.js',
+    prepare(html) {
+      const swap = (re, to) => { if (!re.test(html)) throw new Error('room: not found: ' + re); html = html.replace(re, () => to); };
+      html = html.replace(/&[lr]dquo;/g, '"').replace(/&rsquo;/g, "'").replace(/&times;/g, '×');
+      // the room page has no robots tag; build.js fills this one in
+      swap(/<link rel="canonical"/, '<meta name="robots" content="noindex"/><link rel="canonical"');
+      // lines that point to English-only pages, and the list of tools: Hebrew pages only
+      swap(/<p class="bdr-prose">If even the first step[\s\S]*?<\/p>/, '<p class="bdr-prose">גם הצעד הראשון מרגיש גדול מדי? <a href="https://www.tryfoco.com/shituk-mesimot/">כך שוברים שיתוק משימות</a>.</p>');
+      swap(/<p class="bdr-faq-more">[\s\S]*?<\/p>/, '<p class="bdr-faq-more">דוחים שוב ושוב? <a href="https://www.tryfoco.com/dachyanut/">למה דוחים משימות ואיך מתחילים בכל זאת</a>.</p>');
+      swap(/<p class="bdr-more-h" id="more-h">[\s\S]*?<\/ul>/, '<p class="bdr-more-h" id="more-h">עוד דברים שעוזרים להתרכז</p><ul>'
+        + [['/he/timer/', 'טיימר ויזואלי'], ['/he/timer/25-minute/', 'טיימר 25 דקות'], ['/shitat-pomodoro/', 'שיטת פומודורו'], ['/hesachot-daat/', 'הסחות דעת'], ['/nihul-zman-adhd/', 'ניהול זמן']]
+          .map(([u, t]) => '<li><a href="https://www.tryfoco.com' + u + '">' + t + '</a></li>').join('') + '</ul>');
+      return html;
+    },
+  },
+  {
     key: 'timer-5', src: 'pages-live/5578.rendered.html', en: '/visual-timer/5-minute/', path: '/he/timer/5-minute/', slug: '5-minute', parentSlug: 'timer',
     title: 'טיימר 5 דקות', strings: 'strings-timer-5.js',
   },
