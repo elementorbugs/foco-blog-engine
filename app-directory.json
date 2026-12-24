@@ -295,6 +295,25 @@
       "name": "Griply",
       "icon": "https://www.tryfoco.com/wp-content/uploads/2026/12/app-icon-griply.png",
       "appStoreId": 1556692747
+    },
+    "remindher": {
+      "name": "RemindHer",
+      "icon": "https://www.tryfoco.com/wp-content/uploads/2026/12/app-icon-remindher.png"
+    },
+    "cozi": {
+      "name": "Cozi",
+      "icon": "https://www.tryfoco.com/wp-content/uploads/2026/12/app-icon-cozi.png",
+      "appStoreId": 407108860
+    },
+    "anylist": {
+      "name": "AnyList",
+      "icon": "https://www.tryfoco.com/wp-content/uploads/2026/12/app-icon-anylist.png",
+      "appStoreId": 522167641
+    },
+    "huckleberry": {
+      "name": "Huckleberry",
+      "icon": "https://www.tryfoco.com/wp-content/uploads/2026/12/app-icon-huckleberry.png",
+      "appStoreId": 1169136078
     }
   },
   "autoCategory": "see AUTO_RULES in rebuild-app-directory.js: slug words vs/versus/comparison -> compare, alternative(s) -> alternatives, ends in review -> reviews; then the same on the title",
@@ -1069,6 +1088,22 @@
       ],
       "need": [
         "women"
+      ]
+    },
+    {
+      "slug": "best-apps-for-moms",
+      "title": "Best Apps for Moms, Picked by Problem",
+      "desc": "9 apps for the mental load, groceries, cleaning, baby sleep and getting started.",
+      "cat": "lists",
+      "need": [
+        "women",
+        "plan"
+      ],
+      "apps": [
+        "remindher",
+        "foco",
+        "cozi",
+        "huckleberry"
       ]
     },
     {
