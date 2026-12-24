@@ -3,6 +3,12 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
+    slug: 'imahot-adhd', id: 6806, live: false, date: '24 בדצמבר 2026', short: '6 אפליקציות לאמהות עם ADHD',
+    title: '6 אפליקציות לאמהות עם הפרעת קשב, לפי הרגע שנתקעים',
+    excerpt: 'קשה להתחיל, שכחת את החוג או שהבית נראה אחרי סופה? אפליקציה אחת לכל רגע, כולל אילו מהן בעברית ומה חינם.',
+    image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-imahot-adhd.png',
+  },
+  {
     slug: 'dofamin', id: 6794, live: true, date: '24 בדצמבר 2026', short: 'מה זה דופמין',
     title: 'מה זה דופמין? איך הוא פועל ומה הקשר ל-ADHD',
     excerpt: 'האם דופמין הוא באמת "הורמון האושר"? מה המחקר אומר על הקשר ל-ADHD, האם צום דופמין עובד, ואיך מכינים תפריט דופמין.',
