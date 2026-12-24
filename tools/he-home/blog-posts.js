@@ -3,9 +3,9 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
-    slug: 'imahot-adhd', id: 6806, live: false, date: '24 בדצמבר 2026', short: '6 אפליקציות לאמהות עם ADHD',
+    slug: 'imahot-adhd', id: 6806, live: true, date: '24 בדצמבר 2026', short: '6 אפליקציות לאמהות עם ADHD',
     title: '6 אפליקציות לאמהות עם הפרעת קשב, לפי הרגע שנתקעים',
-    excerpt: 'קשה להתחיל, שכחת את החוג או שהבית נראה אחרי סופה? אפליקציה אחת לכל רגע, כולל אילו מהן בעברית ומה חינם.',
+    excerpt: 'קשה להתחיל, שכחת את החוג או שהבית נראה כמו אחרי סופה? אפליקציה אחת לכל רגע, עם פירוט מה זמין בעברית ומה בחינם.',
     image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-imahot-adhd.png',
   },
   {
