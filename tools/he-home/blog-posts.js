@@ -3,6 +3,12 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
+    slug: 'dofamin', id: 6794, live: false, date: '24 בדצמבר 2026', short: 'מה זה דופמין',
+    title: 'מה זה דופמין? איך הוא פועל ומה הקשר ל-ADHD',
+    excerpt: 'האם דופמין הוא באמת הורמון האושר, מה המחקר אומר על ADHD ועל צום דופמין, ואיך מכינים תפריט דופמין.',
+    image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-dofamin.png',
+  },
+  {
     slug: 'mivchan-moxo', id: 6764, live: true, date: '24 בדצמבר 2026', short: 'מבחן מוקסו',
     title: 'מבחן מוקסו (MOXO): מה בודקים, כמה עולה ואיך מתכוננים',
     excerpt: 'מה קורה במבחן, מה הוא מודד, כמה הוא עולה בכל קופה ולמה הוא לא מספיק לבדו לאבחון. מדריך לא רשמי.',
