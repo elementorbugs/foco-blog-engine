@@ -3,7 +3,7 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
-    slug: 'yoman-mesimot', id: 6726, live: false, date: '24 בדצמבר 2026', short: 'יומן משימות',
+    slug: 'yoman-mesimot', id: 6726, live: true, date: '24 בדצמבר 2026', short: 'יומן משימות',
     title: 'יומן משימות: איזה סוג מתאים לכם, ודף מוכן להדפסה',
     excerpt: 'נייר, יומן Google או אפליקציה? איך בוחרים, איך ממלאים בחמש דקות, ודף יומי ושבועי להדפסה בחינם.',
     image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-yoman-mesimot.png',
