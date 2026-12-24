@@ -3,9 +3,9 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
-    slug: 'dofamin', id: 6794, live: false, date: '24 בדצמבר 2026', short: 'מה זה דופמין',
+    slug: 'dofamin', id: 6794, live: true, date: '24 בדצמבר 2026', short: 'מה זה דופמין',
     title: 'מה זה דופמין? איך הוא פועל ומה הקשר ל-ADHD',
-    excerpt: 'האם דופמין הוא באמת הורמון האושר, מה המחקר אומר על ADHD ועל צום דופמין, ואיך מכינים תפריט דופמין.',
+    excerpt: 'האם דופמין הוא באמת "הורמון האושר"? מה המחקר אומר על הקשר ל-ADHD, האם צום דופמין עובד, ואיך מכינים תפריט דופמין.',
     image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-dofamin.png',
   },
   {
