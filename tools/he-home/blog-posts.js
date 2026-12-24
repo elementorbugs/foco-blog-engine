@@ -3,6 +3,12 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
+    slug: 'yoman-mesimot', id: 6726, live: false, date: '24 בדצמבר 2026', short: 'יומן משימות',
+    title: 'יומן משימות: איזה סוג מתאים לכם, ודף מוכן להדפסה',
+    excerpt: 'נייר, יומן Google או אפליקציה? איך בוחרים, איך ממלאים בחמש דקות, ודף יומי ושבועי להדפסה בחינם.',
+    image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-yoman-mesimot.png',
+  },
+  {
     slug: 'aplikashev', id: 6692, live: true, date: '20 בדצמבר 2026', short: 'אפליקשב: מדריך להורים',
     title: 'אפליקשב: מדריך להורים למילוי שאלוני הקשב',
     excerpt: 'מה זו אפליקשב של כללית, מה צריך לפני שמתחילים, איך ממלאים את השאלונים ומה קורה אחר כך. מדריך לא רשמי.',

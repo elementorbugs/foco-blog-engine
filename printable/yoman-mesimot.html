@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><title>יומן משימות להדפסה - פוקו</title>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;800&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Hebrew daily + weekly planner, A4. Same look as the focus room: night ground, purple, timer ring. body.paper = ink saver. */
+@page{size:A4;margin:0}*{box-sizing:border-box;margin:0;padding:0}
+:root{--ground:#06030c;--ink:#f6f3ff;--soft:#b9b1cf;--accent:#7C3AED;--accent2:#6a2fd6;--lilac:#c4b5fd;--step:#17102a;--line:#3a2d5c}
+.paper{--ground:#fff;--ink:#170d2c;--soft:#5a5175;--lilac:#6d28d9;--step:#f5f1fe;--line:#cdbff0}
+body{background:var(--ground);color:var(--ink);font-family:Rubik,sans-serif}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;background:var(--ground);padding:14mm 14mm 10mm;display:flex;flex-direction:column;page-break-after:always}
+.page:last-child{page-break-after:auto}
+.disc{position:absolute;width:430px;height:430px;left:-190px;top:-215px;border-radius:50%;background:var(--accent)}
+.disc:after{content:"";position:absolute;inset:52px;border-radius:50%;background:var(--accent2)}
+.paper .disc{background:none;border:26px solid #e6ddfb}.paper .disc:after{display:none}
+h1{font-family:"Frank Ruhl Libre",serif;font-weight:800;font-size:58px;line-height:1;position:relative}
+.sub{font-size:16px;color:var(--soft);margin-top:9px;position:relative}
+.date{margin-top:20px;display:flex;gap:26px;font-size:15px;color:var(--soft);position:relative}
+.date span{display:inline-block;border-bottom:1.5px solid var(--line);width:150px;height:18px;margin-inline-start:8px}
+h2{font-family:"Frank Ruhl Libre",serif;font-weight:700;font-size:25px;margin:22px 0 10px}
+h2 small{font-family:Rubik;font-weight:400;font-size:14px;color:var(--soft);margin-inline-start:9px}
+.big{display:grid;grid-template-columns:30px 1fr 250px 86px;gap:14px;align-items:center;background:var(--step);border-radius:16px;padding:11px 15px;margin-bottom:9px}
+.ck{width:24px;height:24px;border-radius:50%;border:2.5px solid var(--lilac)}
+.f{font-size:12.5px;color:var(--soft);height:47px;border-bottom:1.5px solid var(--line)}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.box{background:var(--step);border-radius:16px;padding:12px 15px}
+.box b{font-size:16px;color:var(--lilac)}
+.l{display:flex;align-items:flex-end;gap:9px;height:34px}.l i{width:14px;height:14px;border-radius:50%;border:2px solid var(--lilac);margin-bottom:1px;flex:none}.l u{flex:1;border-bottom:1.5px solid var(--line)}
+.two{display:grid;grid-template-columns:1.5fr 1fr;gap:12px;flex:1;margin-top:22px}
+.two .box{display:flex;flex-direction:column}.two h2{margin:0 0 3px}.two p{font-size:13.5px;color:var(--soft);line-height:1.4}
+.fill{flex:1;background:repeating-linear-gradient(transparent 0 32px,var(--line) 32px 33.5px);margin-top:4px}
+.foot{display:flex;justify-content:space-between;font-size:13px;color:var(--soft);margin-top:14px}.foot b{color:var(--ink)}
+.week{display:grid;grid-template-columns:1fr 1fr;gap:11px;flex:1}
+.week .box{display:flex;flex-direction:column}.week .l{flex:1;height:auto;min-height:28px}
+.week .box.no u{border-bottom-style:dashed}
+</style></head><body>
+<section class="page" data-slug="daily"><div class="disc"></div>
+<h1>היום שלי</h1><div class="sub">שלוש משימות. לכל אחת צעד ראשון. זה מספיק ליום אחד.</div>
+<div class="date"><div>יום<span></span></div><div>תאריך<span></span></div></div>
+<h2>שלוש המשימות של היום</h2>
+<div class="big"><i class="ck"></i><div class="f">המשימה</div><div class="f">הצעד הראשון</div><div class="f">כמה דקות</div></div>
+<div class="big"><i class="ck"></i><div class="f">המשימה</div><div class="f">הצעד הראשון</div><div class="f">כמה דקות</div></div>
+<div class="big"><i class="ck"></i><div class="f">המשימה</div><div class="f">הצעד הראשון</div><div class="f">כמה דקות</div></div>
+<h2>מתי זה קורה</h2>
+<div class="cols"><div class="box"><b>בוקר</b>LLL</div><div class="box"><b>צהריים</b>LLL</div><div class="box"><b>ערב</b>LLL</div></div>
+<div class="two"><div class="box"><h2>להוציא מהראש</h2><p>כל מה שמסתובב בראש. לא עושים עכשיו, רק רושמים.</p><div class="fill"></div></div>
+<div class="box"><h2>עובר למחר</h2><p>לא הספקתם? זה פשוט עובר לכאן.</p><div class="fill"></div></div></div>
+<div class="foot"><span>יומן משימות יומי</span><b>tryfoco.com/he</b></div></section>
+<section class="page" data-slug="weekly"><div class="disc"></div>
+<h1>השבוע שלי</h1><div class="sub">עד שלוש משימות ביום. ימים ריקים הם חלק מהתוכנית.</div>
+<div class="date"><div>מתאריך<span></span></div><div>עד<span></span></div></div>
+<h2>מה הכי חשוב השבוע</h2>
+<div class="box" style="margin-bottom:16px">LL</div>
+<div class="week">DAYS<div class="box no"><b>לא השבוע</b>LLL</div></div>
+<div class="foot"><span>יומן משימות שבועי</span><b>tryfoco.com/he</b></div></section>
+<script>
+const L='<div class="l"><i></i><u></u></div>';
+document.body.innerHTML=document.body.innerHTML.replace('DAYS',['ראשון','שני','שלישי','רביעי','חמישי','שישי','שבת'].map(d=>'<div class="box"><b>'+d+'</b>LLL</div>').join('')).replace(/(<\/b>|px">)(L+)<\/div>/g,(m,a,b)=>a+L.repeat(b.length)+'</div>');
+if(location.hash==='#paper')document.body.className='paper';
+</script></body></html>
