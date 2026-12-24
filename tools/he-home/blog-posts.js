@@ -3,7 +3,7 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
-    slug: 'muzika-lericuz', id: 6741, live: false, date: '24 בדצמבר 2026', short: 'מוזיקה לריכוז ורעש חום',
+    slug: 'muzika-lericuz', id: 6741, live: true, date: '24 בדצמבר 2026', short: 'מוזיקה לריכוז ורעש חום',
     title: 'מוזיקה לריכוז ורעש חום: מה מתאים לכל משימה, עם נגן',
     excerpt: 'נגן של 25 דקות רעש חום, מוזיקה רגועה להאזנה, ומה המחקר אומר על מוזיקה, רעש לבן ו-ADHD.',
     image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-muzika-lericuz.png',
