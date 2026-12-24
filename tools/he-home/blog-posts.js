@@ -3,6 +3,12 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
+    slug: 'matritzat-eisenhower', id: 6754, live: false, date: '24 בדצמבר 2026', short: 'מטריצת אייזנהאואר',
+    title: 'מטריצת אייזנהאואר: מה דחוף, מה חשוב, ודף להדפסה',
+    excerpt: 'איך ממיינים משימות לארבעה ריבועים בעשר דקות, מה עושים כשהכול מרגיש דחוף, ודף להדפסה בחינם.',
+    image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-matritzat-eisenhower.png',
+  },
+  {
     slug: 'muzika-lericuz', id: 6741, live: true, date: '24 בדצמבר 2026', short: 'מוזיקה לריכוז ורעש חום',
     title: 'מוזיקה לריכוז ורעש חום: מה מתאים לכל משימה, עם נגן',
     excerpt: 'נגן של 25 דקות רעש חום, מוזיקה רגועה להאזנה, ומה המחקר אומר על מוזיקה, רעש לבן ו-ADHD.',

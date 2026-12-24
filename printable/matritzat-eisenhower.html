@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><title>מטריצת אייזנהאואר להדפסה - פוקו</title>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;800&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Hebrew Eisenhower matrix, A4 landscape. Same look as printable/yoman-mesimot.html. #paper = ink saver, #dugma = filled example. */
+@page{size:A4 landscape;margin:0}*{box-sizing:border-box;margin:0;padding:0}
+:root{--ground:#06030c;--ink:#f6f3ff;--soft:#b9b1cf;--accent:#7C3AED;--accent2:#6a2fd6;--lilac:#c4b5fd;--step:#17102a;--line:#3a2d5c;--one:#2a1657}
+.paper{--ground:#fff;--ink:#170d2c;--soft:#5a5175;--lilac:#6d28d9;--step:#f7f4fe;--line:#cdbff0;--one:#e9e0fd}
+body{background:var(--ground);color:var(--ink);font-family:Rubik,sans-serif}
+.page{width:297mm;height:209.5mm;position:relative;overflow:hidden;background:var(--ground);padding:10mm 13mm 8mm;display:flex;flex-direction:column}
+.disc{position:absolute;width:300px;height:300px;left:-150px;top:-200px;border-radius:50%;background:var(--accent)}
+.disc:after{content:"";position:absolute;inset:44px;border-radius:50%;background:var(--accent2)}
+.paper .disc{background:none;border:22px solid #e6ddfb}.paper .disc:after{display:none}
+.top{display:flex;align-items:baseline;gap:20px;position:relative}
+h1{font-family:"Frank Ruhl Libre",serif;font-weight:800;font-size:44px;line-height:1}
+.sub{font-size:16px;color:var(--soft)}
+.grid{flex:1;display:grid;grid-template-columns:34px 1fr 1fr;grid-template-rows:30px 1fr 1fr;gap:10px;margin-top:12px}
+.ax{font-size:17px;font-weight:600;color:var(--lilac);display:flex;align-items:center;justify-content:center}
+.ax.v{writing-mode:vertical-rl;transform:rotate(180deg)}
+.q{background:var(--step);border-radius:18px;padding:13px 18px 14px;display:flex;flex-direction:column}
+.q.one{background:var(--one)}
+.q b{font-family:"Frank Ruhl Libre",serif;font-weight:700;font-size:25px;line-height:1.1}
+.q small{font-size:14.5px;color:var(--soft);margin-top:3px}
+.l{flex:1;display:flex;align-items:flex-end;gap:10px}.l i{width:15px;height:15px;border-radius:50%;border:2px solid var(--lilac);flex:none;margin-bottom:3px}
+.l u{flex:1;text-decoration:none;border-bottom:1.5px solid var(--line);font-size:17px;line-height:1.25;padding-bottom:3px;min-height:26px}
+.first{margin-top:11px;border:2px solid var(--lilac);border-radius:18px;padding:11px 18px;display:flex;align-items:flex-end;gap:14px;font-size:17px}
+.first b{font-weight:600;white-space:nowrap}.first u{flex:1;text-decoration:none;border-bottom:1.5px solid var(--line);min-height:25px;padding-bottom:2px}
+.foot{display:flex;justify-content:space-between;font-size:12.5px;color:var(--soft);margin-top:9px}.foot b{color:var(--ink)}
+</style></head><body><section class="page"><div class="disc"></div>
+<div class="top"><h1>מה קודם?</h1><div class="sub">על כל משימה שואלים: זה דחוף? זה חשוב?</div></div>
+<div class="grid"><div></div><div class="ax">דחוף</div><div class="ax">לא דחוף</div>
+<div class="ax v">חשוב</div><div class="q one" data-q="0"><b>לעשות היום</b><small>עד שלוש משימות</small></div><div class="q" data-q="1"><b>לקבוע זמן</b><small>ליד כל משימה כותבים יום ושעה</small></div>
+<div class="ax v">לא חשוב</div><div class="q" data-q="2"><b>לקצר או להעביר</b><small>גרסה קצרה, או מישהו אחר</small></div><div class="q" data-q="3"><b>לוותר</b><small>מותר לא לעשות את זה</small></div></div>
+<div class="first"><b>המשימה שמתחילים בה:</b><u id="a"></u><b>הצעד הראשון:</b><u id="b"></u></div>
+<div class="foot"><span>מטריצת אייזנהאואר</span><b>tryfoco.com/he</b></div></section>
+<script>
+const ex=location.hash==='#dugma',T=ex?[['לשלוח הצעת מחיר ללקוחה (עד 14:00)','לדווח ולשלם מע"מ (היום)','להחזיר טלפון לרופא השיניים (עד 12:00)'],['לחפש שני לקוחות חדשים: שלישי 10:00','לקבוע תור לבדיקת דם: רביעי 9:00','לעדכן את תיק העבודות: חמישי 11:00'],['לענות בקבוצת ההורים: שורה אחת','לתאם משלוח: לבקש מבן הזוג'],['לעצב מחדש את החתימה במייל','להשוות בין 12 סוגי מחברות']]:[[],[],[],[]];
+document.querySelectorAll('.q').forEach((q,i)=>{for(let k=0;k<(i?4:3);k++){const d=document.createElement('div');d.className='l';d.innerHTML='<i></i><u></u>';d.lastChild.textContent=T[i][k]||'';q.append(d)}});
+if(ex){a.textContent='הצעת מחיר ללקוחה';b.textContent='לפתוח את ההצעה הקודמת ולשכפל'}
+if(location.hash)document.body.className='paper';
+</script></body></html>
