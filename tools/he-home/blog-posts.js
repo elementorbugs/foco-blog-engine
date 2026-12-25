@@ -3,7 +3,7 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
-    slug: 'nihul-mesimot', id: 6823, live: false, date: '25 בדצמבר 2026', short: 'ניהול משימות: 8 אפליקציות',
+    slug: 'nihul-mesimot', id: 6823, live: true, date: '25 בדצמבר 2026', short: 'ניהול משימות: 8 אפליקציות',
     title: 'ניהול משימות: 8 אפליקציות ותוכנות, ואיך לבחור',
     excerpt: 'רשימה שרק גדלה? 8 אפליקציות ותוכנות לניהול משימות, לפי המקום שבו אתם נתקעים, כולל מה בחינם ומה בעברית.',
     image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-nihul-mesimot.png',
