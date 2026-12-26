@@ -3,7 +3,7 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
-    slug: 'tizkoret', id: 6834, live: false, date: '26 בדצמבר 2026', short: 'תזכורת בטלפון',
+    slug: 'tizkoret', id: 6834, live: true, date: '26 בדצמבר 2026', short: 'תזכורת בטלפון',
     title: 'תזכורת בטלפון: איך עושים, כולל תזכורת קולית ובוואטסאפ',
     excerpt: 'התזכורות מצלצלות ואתם לוחצים "אחר כך"? איך עושים תזכורת באייפון, באנדרואיד ובוואטסאפ, ואיך מנסחים אותה כך שבאמת תתחילו.',
     image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-tizkoret.png',
