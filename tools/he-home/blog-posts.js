@@ -3,6 +3,12 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
+    slug: 'tizkoret', id: 6834, live: false, date: '26 בדצמבר 2026', short: 'תזכורת בטלפון',
+    title: 'תזכורת בטלפון: איך עושים, כולל תזכורת קולית ובוואטסאפ',
+    excerpt: 'התזכורות מצלצלות ואתם לוחצים "אחר כך"? איך עושים תזכורת באייפון, באנדרואיד ובוואטסאפ, ואיך מנסחים אותה כך שבאמת תתחילו.',
+    image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-tizkoret.png',
+  },
+  {
     slug: 'nihul-mesimot', id: 6823, live: true, date: '25 בדצמבר 2026', short: 'ניהול משימות: 8 אפליקציות',
     title: 'ניהול משימות: 8 אפליקציות ותוכנות, ואיך לבחור',
     excerpt: 'רשימה שרק גדלה? 8 אפליקציות ותוכנות לניהול משימות, לפי המקום שבו אתם נתקעים, כולל מה בחינם ומה בעברית.',
