@@ -3,7 +3,7 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
-    slug: 'raash-lavan', id: 6845, live: false, date: '27 בדצמבר 2026', short: 'רעש לבן',
+    slug: 'raash-lavan', id: 6845, live: true, date: '27 בדצמבר 2026', short: 'רעש לבן',
     title: 'רעש לבן להאזנה בחינם, ומתי הוא באמת עוזר להתרכז',
     excerpt: 'שעה של רעש לבן להאזנה בחינם, ותשובה קצרה: מה זה, מתי הוא עוזר להתרכז ומתי הוא דווקא מפריע.',
     image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-raash-lavan.png',

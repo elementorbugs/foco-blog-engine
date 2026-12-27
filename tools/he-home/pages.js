@@ -38,6 +38,12 @@ module.exports = [
   {
     key: 'timer', src: 'pages-live/5565.rendered.html', en: '/visual-timer/', path: '/he/timer/', slug: 'timer', parentSlug: 'he',
     title: 'טיימר אונליין', menu: 'טיימר', strings: 'strings-timer-hub.js',
+    // a line to the white noise post, at the end of "how long should I set the timer"
+    prepare(html) {
+      const next = '<h2 id="vt-vs-h">';
+      if (html.split(next).length !== 2) throw new Error('timer: place for the white noise line not found');
+      return html.replace(next, () => '<p>הרעשים מסביב מפריעים לכם? הפעילו <a href="https://www.tryfoco.com/raash-lavan/">רעש לבן ברקע</a> לפני שמתחילים את הטיימר.</p>' + next);
+    },
   },
   {
     // The live focus room. Same room and same people as /body-doubling/, only the words are Hebrew.
