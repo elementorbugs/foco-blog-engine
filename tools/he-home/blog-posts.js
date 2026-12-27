@@ -3,7 +3,7 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
-    slug: 'ivaron-zman', id: 6853, live: false, date: '27 בדצמבר 2026', short: 'עיוורון זמן',
+    slug: 'ivaron-zman', id: 6853, live: true, date: '27 בדצמבר 2026', short: 'עיוורון זמן',
     title: 'עיוורון זמן: מה זה, איך זה נראה ומה עוזר',
     excerpt: 'שעה עוברת כמו עשר דקות, ושוב מאחרים? מה זה עיוורון זמן, מה הקשר ל-ADHD, ואיך הופכים את הזמן למשהו שרואים.',
     image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-ivaron-zman.png',

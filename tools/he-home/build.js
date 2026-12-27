@@ -40,7 +40,7 @@ const FOOT = {
   'חברה': footCol('חברה', [['/he/about/', 'על פוקו'], ['/he/blog/', 'בלוג']]),
   'מקורות': footCol('מהבלוג', HE_POSTS.map((p) => ['/' + p.slug + '/', p.short || p.title.split(':')[0]])),
 };
-const TO_HE = { '/#pricing': '/he/get-foco/', '/pomodoro-for-adhd/': '/shitat-pomodoro/', '/time-blindness-adhd/': '/nihul-zman-adhd/', '/2-minute-rule-adhd/': '/dachyanut/', '/adhd-task-paralysis/': '/dachyanut/', '/best-apps-for-adhd-task-paralysis/': '/dachyanut/', '/adhd-tools/': '/he/timer/', '/how-to-focus-with-adhd/': '/kashev-vericuz/', '/adhd-resources/': '/he/blog/', '/founders/': '/he/about/', '/blog/': '/he/blog/', '/blog': '/he/blog/', '/get-foco/': '/he/get-foco/', '/': '/he/' };
+const TO_HE = { '/#pricing': '/he/get-foco/', '/pomodoro-for-adhd/': '/shitat-pomodoro/', '/time-blindness-adhd/': '/ivaron-zman/', '/2-minute-rule-adhd/': '/dachyanut/', '/adhd-task-paralysis/': '/dachyanut/', '/best-apps-for-adhd-task-paralysis/': '/dachyanut/', '/adhd-tools/': '/he/timer/', '/how-to-focus-with-adhd/': '/kashev-vericuz/', '/adhd-resources/': '/he/blog/', '/founders/': '/he/about/', '/blog/': '/he/blog/', '/blog': '/he/blog/', '/get-foco/': '/he/get-foco/', '/': '/he/' };
 const HE_OK = (u) => /^\/(he\/|wp-|feed|comments\/feed|privacy-policy|term-and-use|accessibility-statement)/.test(u) || HE_POSTS.some((p) => u === '/' + p.slug + '/');
 function hebrewOnly(html) {
   html = html.replace(/<div class="foot-col">\s*<h4[^>]*>([^<]+)<\/h4>[\s\S]*?<\/ul>\s*<\/div>/g, (m, t) => FOOT[t.trim()] || m);
