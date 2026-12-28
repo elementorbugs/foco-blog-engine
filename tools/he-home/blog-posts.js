@@ -3,6 +3,12 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
+    slug: 'zman-masach', id: 6863, live: false, date: '28 בדצמבר 2026', short: 'זמן מסך',
+    title: 'זמן מסך: איך מגבילים באייפון ובאנדרואיד, ולמה גוללים',
+    excerpt: 'רק רגע בטלפון, ועברה שעה? למה אנחנו גוללים, במיוחד עם ADHD, איך מגבילים באייפון ובאנדרואיד, ו-4 אפליקציות שחוסמות מסך.',
+    image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-zman-masach.png',
+  },
+  {
     slug: 'ivaron-zman', id: 6853, live: true, date: '27 בדצמבר 2026', short: 'עיוורון זמן',
     title: 'עיוורון זמן: מה זה, איך זה נראה ומה עוזר',
     excerpt: 'שעה עוברת כמו עשר דקות, ושוב מאחרים? מה זה עיוורון זמן, מה הקשר ל-ADHD, ואיך הופכים את הזמן למשהו שרואים.',
