@@ -44,7 +44,7 @@ module.exports = {
     'A timer, calm music and a companion on screen. Just this step.': 'טיימר, מוזיקה רגועה וחבר על המסך. רק הצעד הזה.',
 
     // what task paralysis feels like
-    'What ADHD task paralysis feels like': 'ככה מרגישה תקיעות של קשב וריכוז',
+    'What ADHD task paralysis feels like': 'ככה מרגישה תקיעות',
     'You have something to do.': 'יש משימה.',
     "But you don't start.": 'וההתחלה פשוט לא קורית.',
     '9:00 AM': '9:00',
