@@ -3,6 +3,12 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
+    slug: 'chok-pareto', id: 7002, live: false, date: '29 בדצמבר 2026', short: 'חוק פארטו',
+    title: 'חוק פארטו (80/20): איך בוחרים ממה להתחיל',
+    excerpt: 'חוק פארטו אומר שמעט גורמים מביאים את רוב התוצאה. מה זה כלל 80/20, האם הוא נכון, דוגמאות וכלי קטן שעוזר לבחור ממה להתחיל היום.',
+    image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-chok-pareto.png',
+  },
+  {
     slug: 'perfektzionizm', id: 6994, live: true, date: '29 בדצמבר 2026', short: 'פרפקציוניזם',
     title: 'פרפקציוניזם: מה זה, ואיך מתחילים גם כשזה לא מושלם',
     excerpt: 'פרפקציוניזם הוא לא רק עבודה מושקעת. לפעמים הוא מסמך שנשאר ריק כבר שבוע. הסימנים, הקשר לדחיינות, בדיקה קצרה וחמש דרכים להתחיל.',
