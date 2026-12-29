@@ -3,7 +3,7 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
-    slug: 'multitasking', id: 6978, live: false, date: '29 בדצמבר 2026', short: 'מולטיטסקינג',
+    slug: 'multitasking', id: 6978, live: true, date: '29 בדצמבר 2026', short: 'מולטיטסקינג',
     title: 'מולטיטסקינג: מה זה, ולמה זה בדרך כלל מאט אתכם',
     excerpt: 'קופצים בין מייל, וואטסאפ וישיבה? מה זה מולטיטסקינג, מה המחקרים מצאו, האם נשים טובות בזה יותר, ותרגיל קצר שמראה כמה זמן עולות לכם הקפיצות.',
     image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-multitasking.png',
