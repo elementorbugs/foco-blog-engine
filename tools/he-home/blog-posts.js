@@ -3,7 +3,7 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
-    slug: 'atzlanut', id: 7011, live: false, date: '29 בדצמבר 2026', short: 'עצלנות',
+    slug: 'atzlanut', id: 7011, live: true, date: '29 בדצמבר 2026', short: 'עצלנות',
     title: 'עצלנות, או שפשוט נתקעתם? כך מבינים מה עוצר אתכם',
     excerpt: 'לא בטוחים אם זו עצלנות או שפשוט נתקעתם? כך מבדילים, בודקים בכמה שניות מה עוצר אתכם, ומוצאים צעד ראשון קטן.',
     image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-atzlanut.png',
