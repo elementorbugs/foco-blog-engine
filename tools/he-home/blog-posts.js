@@ -3,6 +3,12 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
+    slug: 'chok-parkinson', id: 6932, live: false, date: '29 בדצמבר 2026', short: 'חוק פרקינסון',
+    title: 'חוק פרקינסון: למה משימה של שעה לוקחת יום שלם',
+    excerpt: 'למה מייל אחד לוקח בוקר שלם? מה זה חוק פרקינסון, מה גילו כשבדקו אותו, ומחשבון קטן שעוזר להחליט כמה זמן לתת למשימה.',
+    image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-chok-parkinson.png',
+  },
+  {
     slug: 'peruk-mesimot', id: 6923, live: true, date: '29 בדצמבר 2026', short: 'פירוק משימות',
     title: 'פירוק משימות לצעדים: 7 שיטות, דוגמאות ודף להדפסה',
     excerpt: 'משימה גדולה תקועה אצלכם ברשימה? כך מפרקים אותה לצעדים קטנים: 7 שיטות מוכרות, 8 דוגמאות מוכנות מהחיים ודף להדפסה בחינם.',
