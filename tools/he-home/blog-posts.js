@@ -3,6 +3,12 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
+    slug: 'perfektzionizm', id: 6994, live: false, date: '29 בדצמבר 2026', short: 'פרפקציוניזם',
+    title: 'פרפקציוניזם: מה זה, ואיך מתחילים גם כשזה לא מושלם',
+    excerpt: 'פרפקציוניזם הוא לא רק עבודה מושקעת. לפעמים הוא מסמך שנשאר ריק כבר שבוע. הסימנים, הקשר לדחיינות, בדיקה קצרה וחמש דרכים להתחיל.',
+    image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-perfektzionizm.png',
+  },
+  {
     slug: 'mishmaat-atzmit', id: 6986, live: true, date: '29 בדצמבר 2026', short: 'משמעת עצמית',
     title: 'משמעת עצמית: איך מפתחים אותה בלי להילחם בעצמכם',
     excerpt: 'משמעת עצמית היא פחות כוח רצון ויותר הכנה. שישה צעדים קטנים, מה עושים ביום שאין כוח, ותבנית קצרה שבונה איתכם תוכנית.',
