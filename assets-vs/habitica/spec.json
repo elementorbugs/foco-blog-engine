@@ -1,0 +1,6 @@
+[{ "name": "habitica-review-showcase", "app": "Habitica", "icon": "app-icon-habitica.jpg", "line": "A retro RPG where finishing real tasks levels up your character", "accent": "#6133B4",
+   "chips": ["Habits, Dailies and To-Dos", "Gold, XP and pets", "Free, optional subscription"],
+   "shots": [{ "img": "habitica-3.jpg", "top": 0.2 }, { "img": "habitica-5.jpg", "top": 0.205 }, { "img": "habitica-2.jpg", "box": {"l":0.07,"t":0.1,"r":0.97,"b":0.6}, "card": true }] },
+ { "name": "habitica-rewards", "app": "Habitica", "icon": "app-icon-habitica.jpg", "line": "Spend the gold you earn on custom real-life rewards", "accent": "#E8434F",
+   "chips": ["Custom rewards", "Party quests with friends", "Checklists and difficulty"],
+   "shots": [{ "img": "habitica-4.jpg", "box": {"l":0.0,"t":0.0,"r":1.0,"b":1.0}, "card": true }, { "img": "habitica-1.jpg", "box": {"l":0.0,"t":0.0,"r":1.0,"b":1.0}, "card": true }] }]

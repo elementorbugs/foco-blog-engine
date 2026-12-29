@@ -1,0 +1,17 @@
+{
+  "edgeVoice": "en-US-AndrewNeural",
+  "edgeRate": "+6%",
+  "text": "Llama Life puts a countdown on every single task on your list. If you have ADHD and one task quietly eats your whole afternoon, that sounds like exactly what you need. So, does it actually work? Here's my honest review. Llama Life is a simple task timer. You write your list, give each task a few minutes, and work through it one task at a time. It runs on iPhone, Android and the web. The core idea is the countdown. Every task gets its own timer, so time stops being invisible. When it runs out, you know, instead of looking up two hours later. It also adds up your whole list and tells you when you'll be done. And afterwards, it shows the time you planned next to the time you actually spent, which is a great reality check for time blindness. Finishing a task sets off confetti, and you can color code everything with your own colors and emojis. It sounds small, but for an ADHD brain, that little reward really matters. There are soundscapes like wind, beach and storm, and gentle chimes that pull your attention back. You can also save preset lists, like a morning routine, so you don't rebuild it every day. Now, where it falls short. Llama Life works best when your steps are already clear. Its break it down feature, which splits a task into steps, lives on the desktop app, and its help center says it's coming soon to iPhone. There's no free plan either, just a seven day trial. And if your problem is freezing before the first minute, a timer won't fix that. So who is it for? Try Llama Life if you already have a list, and one task eating the afternoon is your real problem. If you can't start the task at all, that's what we built FOCO for. Full disclosure, it's our app. You tell FOCO the task you're stuck on, it breaks it into tiny first steps, puts them in your day, and FOCO sits with you while you focus, with calming music. FOCO is on iPhone and Android, and the link is in the description. And if you've tried Llama Life, tell me in the comments how it went.",
+  "scenes": [
+    ["Llama Life puts", "hook"],
+    ["Llama Life is", "what"],
+    ["The core idea", "countdown"],
+    ["It also adds", "finish"],
+    ["Finishing a task", "fun"],
+    ["There are soundscapes", "focus"],
+    ["Now, where it", "short"],
+    ["So who is", "who"],
+    ["If you can't", "foco"],
+    ["FOCO is on", "cta"]
+  ]
+}

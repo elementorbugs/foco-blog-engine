@@ -1,0 +1,6 @@
+{
+  "edgeVoice": "en-US-AndrewNeural",
+  "edgeRate": "+8%",
+  "text": "I just figured this out. When someone with ADHD stops listening halfway through your story, it's not because they don't care. Their brain caught one word you said and followed it somewhere else, like a dog chasing a ball. By the time it comes back, you're three sentences ahead, and now they're nodding, hoping nobody noticed. And the worst part? The more they care about you, the harder they try to focus, and the louder their own head gets. So if they ask you to repeat something, they're not being rude. They're trying to stay with you. Send this to someone who needs to hear it.",
+  "scenes": [["I just figured", "s01"], ["When someone with", "s02"], ["it's not because", "s03"], ["Their brain caught", "s04"], ["and followed it", "s05"], ["By the time", "s06"], ["and now they're", "s07"], ["And the worst", "s08"], ["So if they", "s09"], ["They're trying to", "s10"]]
+}

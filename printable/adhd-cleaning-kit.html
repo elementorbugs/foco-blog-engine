@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ADHD Cleaning Kit - FOCO</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..800&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  /* The FOCO ADHD Cleaning Kit. One motif: the timer ring from the FOCO focus room (/body-doubling/).
+     It is the giant cropped disc, the energy gauges, the minute rings, the checkboxes, the cut-out cards,
+     the baskets, the day rings and the QR stage. Night ground, Fraunces voice, Figtree text, as in the room.
+     Every .page is one Letter sheet with a data-slug; render-cleaning-printables.js renders the kit, each page
+     on its own, the #paper ink-saving version, and #web mascot-free previews for the blog post. */
+  @font-face { font-family: "NotoEmoji"; src: url("NotoColorEmoji.woff2"); }
+  @page { size: Letter; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --ground: #06030c;
+    --ink: #f6f3ff;
+    --soft: #b9b1cf;
+    --accent: #7C3AED;
+    --accent-2: #6a2fd6;
+    --accent-ink: #c4b5fd;
+    --step: #17102a;
+    --track: #2a2140;
+    --band: #7C3AED;
+    --band-ink: #ffffff;
+    --blank: #9061f0;
+    --display: "Fraunces", Georgia, serif;
+    --body: "Figtree", "Segoe UI", sans-serif;
+  }
+  .paper {
+    --ground: #ffffff;
+    --ink: #170d2c;
+    --soft: #5a5175;
+    --accent-ink: #6d28d9;
+    --step: #f3eefe;
+    --track: #e6ddfb;
+  }
+
+  body { background: var(--ground); color: var(--ink); font-family: var(--body); -webkit-font-smoothing: antialiased; }
+  .page { width: 8.5in; height: 11in; position: relative; overflow: hidden; background: var(--ground); display: flex; flex-direction: column; padding: 0 48px 30px; page-break-after: always; }
+  .page:last-child { page-break-after: auto; }
+
+  /* shared */
+  .word { height: 28px; display: block; }
+  .top { display: flex; justify-content: space-between; align-items: center; padding-top: 40px; flex-shrink: 0; position: relative; z-index: 2; }
+  .top .kit { font-size: 13px; color: var(--soft); font-weight: 600; }
+  .display { font-family: var(--display); font-weight: 750; letter-spacing: -2.4px; line-height: 0.92; font-variation-settings: "opsz" 144; }
+  .lede { font-size: 16px; line-height: 1.45; color: var(--soft); }
+  .lede b { color: var(--ink); font-weight: 700; }
+  h2.sub { font-family: var(--display); font-weight: 650; font-size: 24px; letter-spacing: -0.5px; line-height: 1.1; font-variation-settings: "opsz" 72; }
+  svg.ring { display: block; flex-shrink: 0; }
+  svg.ring .t { fill: none; stroke: var(--track); }
+  svg.ring .a { fill: none; stroke: var(--accent-ink); stroke-linecap: round; }
+  .ck { width: 15px; height: 15px; border-radius: 50%; border: 2.5px solid var(--accent-ink); flex-shrink: 0; }
+  .foot { display: flex; justify-content: space-between; margin-top: 10px; font-size: 13px; color: var(--soft); flex-shrink: 0; }
+  .foot b { color: var(--ink); font-weight: 700; }
+  .disc { position: absolute; border-radius: 50%; background: var(--accent); }
+  .disc::after { content: ''; position: absolute; inset: 64px; border-radius: 50%; background: var(--accent-2); }
+  .qrdisc { width: 136px; height: 136px; border-radius: 50%; background: #fff; display: grid; place-items: center; flex-shrink: 0; }
+  .qrdisc img { width: 96px; height: 96px; display: block; }
+  .band { margin: auto -48px 0; background: var(--band); color: var(--band-ink); padding: 18px 48px; display: grid; grid-template-columns: 1fr 136px; gap: 26px; align-items: center; flex-shrink: 0; }
+  .band .say { font-family: var(--display); font-weight: 600; font-size: 25px; line-height: 1.5; letter-spacing: -0.4px; font-variation-settings: "opsz" 72; }
+  .band .after { font-size: 13px; line-height: 1.45; margin-top: 8px; color: #ece4ff; }
+  .band .after b { color: #fff; }
+  .gap { display: inline-block; vertical-align: -6px; height: 32px; border-radius: 16px; background: var(--blank); }
+  .fill { display: block; height: 30px; border-radius: 15px; background: var(--step); }
+
+  .web .mascot, .web .donut img { display: none; }
+
+  /* cleaning emoji: stickers in the empty corners, one small emoji per task */
+  .em { font-family: "NotoEmoji"; font-style: normal; line-height: 1; display: inline-block; }
+  .sticker { position: absolute; font-family: "NotoEmoji"; font-style: normal; line-height: 1; z-index: 3; pointer-events: none; }
+  .row .t, .rooms li span, .minimum .items b { display: flex; align-items: center; gap: 8px; }
+  .row .em { font-size: 17px; width: 20px; text-align: center; }
+
+  /* cover */
+  .cover .disc { width: 900px; height: 900px; right: -420px; bottom: -470px; }
+  .cover .disc::after { inset: 92px; }
+  .cover .mascot { position: absolute; right: 30px; bottom: 150px; width: 330px; z-index: 1; }
+  .cover h1 { font-size: 96px; margin-top: 64px; position: relative; z-index: 2; }
+  .cover .lede { width: 470px; margin-top: 22px; position: relative; z-index: 2; }
+  .cover .toc { margin-top: 30px; width: 400px; position: relative; z-index: 2; font-size: 16.5px; line-height: 1.3; }
+  .cover .toc div { display: grid; grid-template-columns: 32px 1fr; align-items: center; padding: 8px 0; }
+  .cover .toc b { font-weight: 700; }
+  .cover .toc span { color: var(--soft); }
+  .cover .scan { margin-top: 30px; display: flex; gap: 18px; align-items: center; position: relative; z-index: 2; width: 400px; }
+  .cover .scan p { font-size: 14px; line-height: 1.4; color: var(--soft); max-width: 200px; }
+  .cover .scan b { color: var(--ink); }
+  .cover .foot { position: absolute; left: 48px; right: 48px; bottom: 26px; z-index: 2; }
+  .cover .foot span:last-child { color: #fff; }
+
+  /* energy menu */
+  .energy .hero { position: relative; height: 322px; flex-shrink: 0; }
+  .energy .disc { width: 560px; height: 560px; right: -238px; top: -236px; }
+  .energy .mascot { position: absolute; right: 26px; top: 40px; width: 206px; z-index: 1; }
+  .energy .word { position: absolute; left: 0; top: 40px; }
+  .energy h1 { position: absolute; left: 0; top: 92px; font-size: 80px; letter-spacing: -3px; line-height: 0.9; }
+  .energy .lede { position: absolute; left: 0; top: 268px; width: 440px; }
+  .lineup { margin-top: 14px; font-size: 15px; line-height: 21px; font-weight: 500; }
+  .part { display: flex; align-items: center; gap: 10px; color: var(--accent-ink); font-weight: 700; margin: 13px 0 4px; }
+  .part:first-child { margin-top: 0; }
+  .part .time { color: var(--soft); font-weight: 500; }
+  .row { display: grid; grid-template-columns: 26px 330px 1fr 84px; align-items: center; }
+  .row .where { color: var(--soft); }
+  .row .min { display: flex; align-items: center; justify-content: flex-end; gap: 7px; font-variant-numeric: tabular-nums; color: var(--soft); }
+  .energy .pick { font-family: var(--body); font-size: 14px; font-weight: 700; letter-spacing: 0; display: inline-flex; gap: 6px; vertical-align: 3px; }
+  .energy .pick span { background: var(--blank); border-radius: 999px; padding: 5px 11px; }
+
+  /* bare minimum */
+  .minimum h1 { font-size: 84px; margin-top: 46px; }
+  .minimum .lede { width: 520px; margin-top: 16px; }
+  .minimum .main { display: grid; grid-template-columns: 290px 1fr; gap: 40px; align-items: center; margin-top: 26px; }
+  .minimum .donut { position: relative; width: 290px; height: 290px; }
+  .minimum .donut svg { position: absolute; inset: 0; }
+  .minimum .donut img { position: absolute; left: 50%; top: 50%; width: 150px; transform: translate(-50%, -50%); }
+  .minimum .items div { display: grid; grid-template-columns: 34px 1fr; gap: 12px; align-items: center; padding: 8px 0; }
+  .minimum .items b { display: block; font-size: 17px; font-weight: 700; }
+  .minimum .items span { display: block; font-size: 13.5px; color: var(--soft); margin-top: 2px; line-height: 1.35; }
+  .minimum .week { margin-top: 24px; }
+  .minimum .days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 10px; margin-top: 14px; }
+  .minimum .days div { display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: 13px; font-weight: 700; color: var(--soft); }
+
+  /* room by room */
+  .rooms h1 { font-size: 84px; margin-top: 46px; }
+  .rooms .lede { width: 560px; margin-top: 16px; }
+  .rooms .grid { display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; row-gap: 26px; margin-top: 30px; }
+  .rooms .room h2 { display: flex; align-items: center; justify-content: space-between; }
+  .rooms .room h2 small { font: 600 13px/1 var(--body); color: var(--soft); letter-spacing: 0; display: flex; align-items: center; gap: 7px; }
+  .rooms .room ul { list-style: none; margin-top: 8px; font-size: 14.5px; line-height: 21px; font-weight: 500; }
+  .rooms .room li { display: grid; grid-template-columns: 24px 1fr auto; align-items: center; }
+  .rooms .room li em { font-style: normal; color: var(--soft); font-variant-numeric: tabular-nums; font-size: 13.5px; }
+  .rooms .room li.first { color: var(--accent-ink); font-weight: 700; }
+
+  /* cleaning cards */
+  .cards h1 { font-size: 84px; margin-top: 46px; }
+  .cards .lede { width: 560px; margin-top: 16px; }
+  .cards .tokens { display: grid; grid-template-columns: repeat(4, 152px); justify-content: space-between; row-gap: 14px; margin-top: 26px; }
+  .cards .token { width: 152px; height: 152px; border-radius: 50%; background: var(--step); border: 2px dashed var(--track); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; text-align: center; padding: 0 18px; }
+  .cards .token b { font-size: 15px; line-height: 1.2; font-weight: 700; }
+  .cards .token span { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--soft); font-weight: 600; }
+  .cards .token.joker { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .cards .token.joker span { color: #ece4ff; }
+
+  /* doom pile */
+  .doom h1 { font-size: 84px; margin-top: 46px; }
+  .doom .lede { width: 560px; margin-top: 16px; }
+  .doom .how { margin-top: 18px; font-size: 15px; line-height: 1.5; font-weight: 600; }
+  .doom .how span { display: inline-block; background: var(--step); border-radius: 999px; padding: 5px 13px; margin: 0 4px 6px 0; }
+  .doom .baskets { display: grid; grid-template-columns: 1fr 1fr; row-gap: 16px; margin-top: 18px; justify-items: center; }
+  .doom .basket { width: 300px; height: 300px; border-radius: 50%; background: var(--step); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 0 44px; }
+  .doom .basket h2 { font-size: 28px; margin-top: 6px; }
+  .doom .basket p { font-size: 14px; line-height: 1.4; color: var(--soft); margin-top: 8px; }
+  .doom .basket .tally { margin-top: 14px; width: 150px; height: 34px; border-radius: 17px; background: var(--ground); display: flex; align-items: center; padding: 0 14px; font-size: 13px; font-weight: 700; color: var(--soft); }
+  .doom .basket.later { background: var(--accent); color: #fff; }
+  .doom .basket.later p { color: #ece4ff; }
+  .doom .basket.later .tally { background: var(--blank); color: #fff; }
+
+  /* flexible week */
+  .week3 h1 { font-size: 84px; margin-top: 46px; }
+  .week3 .lede { width: 560px; margin-top: 16px; }
+  .week3 .three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 24px; justify-items: center; }
+  .week3 .zone { position: relative; width: 196px; height: 196px; }
+  .week3 .zone svg { position: absolute; inset: 0; }
+  .week3 .zone .in { position: absolute; inset: 34px; display: flex; flex-direction: column; justify-content: center; gap: 8px; text-align: center; }
+  .week3 .zone .in small { font-size: 13px; color: var(--soft); font-weight: 600; }
+  .week3 .zone .in .fill { height: 26px; background: var(--step); }
+  .week3 .days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; margin-top: 16px; }
+  .week3 .days div { display: flex; flex-direction: column; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; color: var(--soft); }
+  .week3 .days .fill { width: 84px; height: 54px; border-radius: 14px; }
+  .week3 .roll { margin-top: 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .week3 .roll p { font-size: 15px; font-weight: 700; margin-bottom: 8px; }
+  .week3 .roll .fill { height: 52px; border-radius: 18px; }
+
+  /* 30 day declutter */
+  .declutter h1 { font-size: 84px; margin-top: 46px; }
+  .declutter .lede { width: 560px; margin-top: 16px; }
+  .declutter .grid { display: grid; grid-template-columns: repeat(6, 108px); justify-content: space-between; row-gap: 14px; margin-top: 28px; }
+  .declutter .day { width: 108px; height: 108px; border-radius: 50%; border: 5px solid var(--track); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 0 12px; }
+  .declutter .day small { font: 700 13px/1 var(--body); color: var(--accent-ink); }
+  .declutter .day b { font-size: 13px; line-height: 1.15; font-weight: 600; margin-top: 3px; }
+  .declutter .day.rest { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .declutter .day.rest small { color: #ece4ff; }
+
+  /* wins log */
+  .wins .disc { width: 520px; height: 520px; right: -210px; top: -200px; }
+  .wins .mascot { position: absolute; right: 40px; top: 70px; width: 220px; z-index: 1; }
+  .wins h1 { font-size: 96px; margin-top: 46px; }
+  .wins .lede { width: 440px; margin-top: 16px; }
+  .wins .log { margin-top: 30px; width: 100%; position: relative; z-index: 2; }
+  .wins .log .head { display: grid; grid-template-columns: 110px 1fr; gap: 10px; font-size: 13px; color: var(--soft); font-weight: 700; margin-bottom: 6px; }
+  .wins .log .entry { display: grid; grid-template-columns: 110px 1fr; gap: 10px; margin-bottom: 10px; }
+  .wins .log .fill { height: 34px; border-radius: 17px; }
+  .wins .foot { position: relative; z-index: 2; margin-top: auto; }
+  
+</style>
+<script>
+  // #paper = ink-saving light version; #web = mascot-free previews for post bodies (the mascot is for covers only)
+  if (location.hash === '#paper') document.documentElement.classList.add('paper');
+  if (location.hash === '#web') document.documentElement.classList.add('web');
+</script>
+</head>
+<body>
+
+<!-- COVER -->
+<div class="page cover" data-slug="cover">
+  <div class="disc"></div>
+  <img class="mascot" src="mascot-cheer.png" alt="">
+  <div class="top"><img class="word" src="foco-logo.png" alt="FOCO"></div>
+  <h1 class="display">The ADHD<br>cleaning kit.</h1>
+  <p class="lede">Eight printable pages for brains that can't start. <b>Pick by energy, start tiny, stop whenever you want.</b> Every small thing counts.</p>
+  <div class="toc" id="toc"></div>
+  <div class="scan">
+    <div class="qrdisc"><img src="qr-focus-room.svg" alt="QR code to the FOCO focus room"></div>
+    <p><b>Clean together, free.</b> Scan to sit in the live FOCO focus room while you clean.</p>
+  </div>
+  <div class="foot"><span><b>FOCO</b> breaks any chore into tiny steps.</span><span>tryfoco.com</span></div>
+</div>
+
+<!-- ENERGY MENU -->
+<div class="page energy" data-slug="energy-menu">
+  <header class="hero">
+    <div class="disc"></div>
+    <img class="mascot" src="mascot-presence.png" alt="">
+    <img class="word" src="foco-logo.png" alt="FOCO">
+    <h1 class="display">Clean by<br>energy.</h1>
+    <p class="lede">Not by the day. Check what you have, <b>pick one task from that level</b>, start a timer. Stopping after one still counts.</p>
+  </header>
+  <section class="lineup" id="lineup"></section>
+  <section class="band">
+    <div>
+      <p class="say">Today I have <span class="pick"><span>empty</span><span>a little</span><span>let's go</span></span><br>I'll start with <span class="gap" style="width:250px"></span> for <span class="gap" style="width:56px"></span> min.</p>
+      <p class="after"><b>Want company?</b> Scan to sit in the FOCO focus room, free and live, and clean while other people work beside you.</p>
+    </div>
+    <div class="qrdisc"><img src="qr-focus-room.svg" alt="QR code to the FOCO focus room"></div>
+  </section>
+  <div class="foot"><span><b>Stuck on step one?</b> The FOCO app breaks any chore into tiny steps.</span><span>tryfoco.com</span></div>
+</div>
+
+<!-- BARE MINIMUM -->
+<div class="page minimum" data-slug="bare-minimum">
+  <div class="top"><img class="word" src="foco-logo.png" alt="FOCO"><span class="kit">ADHD Cleaning Kit</span></div>
+  <h1 class="display">The bare<br>minimum.</h1>
+  <p class="lede">The floor, not the goal. <b>If these five are done, the home is okay.</b> Everything past this is a bonus, not a debt.</p>
+  <div class="main">
+    <div class="donut" id="donut"><img src="mascot-happy.png" alt=""></div>
+    <div class="items" id="minItems"></div>
+  </div>
+  <section class="week">
+    <h2 class="sub">This week</h2>
+    <p class="lede" style="margin-top:4px">Shade one slice for each one you did. Two out of five is still a day.</p>
+    <div class="days" id="minDays"></div>
+  </section>
+  <section class="band">
+    <div>
+      <p class="say">Two slices on a hard day?<br>That's the floor holding.</p>
+      <p class="after"><b>Want company?</b> Scan to sit in the FOCO focus room, free and live.</p>
+    </div>
+    <div class="qrdisc"><img src="qr-focus-room.svg" alt="QR code to the FOCO focus room"></div>
+  </section>
+  <div class="foot"><span><b>Stuck on step one?</b> The FOCO app breaks any chore into tiny steps.</span><span>tryfoco.com</span></div>
+</div>
+
+<!-- ROOM BY ROOM -->
+<div class="page rooms" data-slug="room-by-room">
+  <div class="top"><img class="word" src="foco-logo.png" alt="FOCO"><span class="kit">ADHD Cleaning Kit</span></div>
+  <h1 class="display">Room<br>by room.</h1>
+  <p class="lede">Every room in tiny steps. <b>Do the first step only</b> (it's highlighted), then decide if you keep going. Stopping there is allowed.</p>
+  <div class="grid" id="roomGrid"></div>
+  <section class="band">
+    <div>
+      <p class="say">Start the first step with someone.</p>
+      <p class="after"><b>Scan to join the FOCO focus room,</b> free and live, and clean while other people work beside you.</p>
+    </div>
+    <div class="qrdisc"><img src="qr-focus-room.svg" alt="QR code to the FOCO focus room"></div>
+  </section>
+  <div class="foot"><span><b>Stuck on step one?</b> The FOCO app breaks any chore into tiny steps.</span><span>tryfoco.com</span></div>
+</div>
+
+<!-- CLEANING CARDS -->
+<div class="page cards" data-slug="cleaning-cards">
+  <div class="top"><img class="word" src="foco-logo.png" alt="FOCO"><span class="kit">ADHD Cleaning Kit</span></div>
+  <h1 class="display">Draw<br>a card.</h1>
+  <p class="lede">Cut out the circles and drop them in a jar. <b>When you can't decide, pull one and do only that.</b> Decision made, brain spared.</p>
+  <div class="tokens" id="tokens"></div>
+  <div class="foot" style="margin-top:auto"><span><b>Stuck on step one?</b> The FOCO app breaks any chore into tiny steps.</span><span>tryfoco.com</span></div>
+</div>
+
+<!-- DOOM PILE RESET -->
+<div class="page doom" data-slug="doom-pile-reset">
+  <div class="top"><img class="word" src="foco-logo.png" alt="FOCO"><span class="kit">ADHD Cleaning Kit</span></div>
+  <h1 class="display">Sort one<br>doom pile.</h1>
+  <p class="lede">A pile is a stack of postponed decisions. <b>Four baskets turn it into one easy question per item:</b> where does this go?</p>
+  <p class="how"><span>Timer on, 15 minutes</span><span>Pick up the top thing</span><span>Drop it in a basket</span><span>Stop when the timer ends</span></p>
+  <div class="baskets">
+    <div class="basket"><i class="em" style="font-size:44px">🗑️</i><h2 class="sub">Trash</h2><p>Broken, expired, empty, or you forgot it existed.</p><div class="tally">Count:</div></div>
+    <div class="basket"><i class="em" style="font-size:44px">🏠</i><h2 class="sub">Lives elsewhere</h2><p>Has a home in another room. Carry the basket there at the end, not item by item.</p><div class="tally">Count:</div></div>
+    <div class="basket"><i class="em" style="font-size:44px">📍</i><h2 class="sub">Stays here</h2><p>Belongs in this room. Give it one spot, even a rough one.</p><div class="tally">Count:</div></div>
+    <div class="basket later"><i class="em" style="font-size:44px">📦</i><h2 class="sub">Decide later</h2><p>Allowed. Put it in a box and write a date on it. Still unopened by then? Donate it.</p><div class="tally">Date:</div></div>
+  </div>
+  <div class="foot" style="margin-top:auto"><span><b>Stuck on step one?</b> The FOCO app breaks any chore into tiny steps.</span><span>tryfoco.com</span></div>
+</div>
+
+<!-- FLEXIBLE WEEK -->
+<div class="page week3" data-slug="flexible-week">
+  <div class="top"><img class="word" src="foco-logo.png" alt="FOCO"><span class="kit">ADHD Cleaning Kit</span></div>
+  <h1 class="display">Pick three<br>this week.</h1>
+  <p class="lede">No fixed days. <b>Choose three zones and do them whenever the energy shows up.</b> Whatever's left rolls to next week, no guilt attached.</p>
+  <div class="three" id="three"></div>
+  <section style="margin-top:22px">
+    <h2 class="sub">How much did I have?</h2>
+    <p class="lede" style="margin-top:4px">Shade each day: a third for empty, two thirds for a little, full for let's go.</p>
+    <div class="days" id="weekDays"></div>
+  </section>
+  <div class="roll">
+    <div><p>What got done</p><span class="fill"></span></div>
+    <div><p>Rolls to next week</p><span class="fill"></span></div>
+  </div>
+  <section class="band">
+    <div>
+      <p class="say">Zones are easier with company.</p>
+      <p class="after"><b>Scan to join the FOCO focus room,</b> free and live, and clean while other people work beside you.</p>
+    </div>
+    <div class="qrdisc"><img src="qr-focus-room.svg" alt="QR code to the FOCO focus room"></div>
+  </section>
+  <div class="foot"><span><b>Stuck on step one?</b> The FOCO app breaks any chore into tiny steps.</span><span>tryfoco.com</span></div>
+</div>
+
+<!-- 30 DAY DECLUTTER -->
+<div class="page declutter" data-slug="30-day-declutter">
+  <div class="top"><img class="word" src="foco-logo.png" alt="FOCO"><span class="kit">ADHD Cleaning Kit</span></div>
+  <h1 class="display">30 tiny days<br>of declutter.</h1>
+  <p class="lede">One small thing a day, about 5 minutes. <b>Missed one? Skip it and do today's.</b> Color the ring when it's done.</p>
+  <div class="grid" id="dGrid"></div>
+  <div class="foot" style="margin-top:auto"><span><b>Stuck on step one?</b> The FOCO app breaks any chore into tiny steps.</span><span>tryfoco.com</span></div>
+</div>
+
+<!-- WINS LOG -->
+<div class="page wins" data-slug="wins-log">
+  <div class="disc"></div>
+  <img class="mascot" src="mascot-cheer.png" alt="">
+  <div class="top"><img class="word" src="foco-logo.png" alt="FOCO"><span class="kit">ADHD Cleaning Kit</span></div>
+  <h1 class="display">Done<br>counts.</h1>
+  <p class="lede">Write down anything you did. <b>Small counts. Half counts. Starting counts.</b> Read it back on the days your brain says you did nothing.</p>
+  <div class="log" id="log"></div>
+  <div class="foot"><span><b>FOCO</b> breaks any chore into tiny steps.</span><span>tryfoco.com</span></div>
+</div>
+
+<script>
+  const ring = (size, stroke, fill) => {
+    const r = (size - stroke) / 2, c = 2 * Math.PI * r;
+    return `<svg class="ring" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}" style="transform:rotate(-90deg)">
+      <circle class="t" cx="${size / 2}" cy="${size / 2}" r="${r}" stroke-width="${stroke}"/>
+      ${fill > 0 ? `<circle class="a" cx="${size / 2}" cy="${size / 2}" r="${r}" stroke-width="${stroke}" stroke-dasharray="${c * fill} ${c}"/>` : ''}</svg>`;
+  };
+  // A ring split into n slices with small gaps; `on` lists the slices drawn in the accent.
+  const sliced = (size, stroke, n, on = []) => {
+    const r = (size - stroke) / 2, c = 2 * Math.PI * r, gap = Math.min(10, c / n * 0.12), seg = c / n - gap;
+    let out = `<svg class="ring" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}" style="transform:rotate(-90deg)">`;
+    for (let i = 0; i < n; i++) {
+      out += `<circle class="${on.includes(i) ? 'a' : 't'}" cx="${size / 2}" cy="${size / 2}" r="${r}" stroke-width="${stroke}" stroke-dasharray="${seg} ${c - seg}" stroke-dashoffset="${-i * (c / n)}" style="stroke-linecap:butt"/>`;
+    }
+    return out + '</svg>';
+  };
+  const $ = id => document.getElementById(id);
+  const STICKERS = {
+    'cover': [['🧹', 150, 175, 440, -24], ['🪣', 110, 40, 520, 8], ['🧽', 84, 80, 900, 14], ['✨', 70, 300, 640, 0], ['🫧', 74, 330, 860, 0]],
+    'energy-menu': [['🧽', 70, 230, 230, 12], ['✨', 50, 30, 250, 0], ['🫧', 54, 250, 40, 0]],
+    'bare-minimum': [['🧺', 120, 60, 120, -8], ['🧦', 70, 210, 230, 18], ['✨', 56, 40, 260, 0]],
+    'room-by-room': [['🧹', 140, 60, 95, -22], ['🪣', 96, 230, 130, 10], ['✨', 56, 30, 240, 0]],
+    'cleaning-cards': [['🫙', 130, 60, 90, 6], ['🧽', 70, 230, 160, -14], ['✨', 56, 250, 80, 0]],
+    'doom-pile-reset': [['📦', 120, 60, 110, -6], ['🧦', 66, 220, 120, 20], ['👕', 74, 210, 190, -12]],
+    'flexible-week': [['🧹', 120, 50, 80, 18], ['🧺', 86, 220, 150, -8], ['✨', 56, 250, 80, 0]],
+    '30-day-declutter': [['📦', 110, 40, 130, 8], ['🧸', 66, 190, 120, -14], ['✨', 52, 170, 240, 0]],
+    'wins-log': [['✨', 64, 330, 70, 0], ['💜', 56, 40, 330, -10], ['🫧', 60, 120, 300, 0]],
+  };
+  document.querySelectorAll('.page').forEach(pg => (STICKERS[pg.dataset.slug] || []).forEach(([e, size, right, top, rot]) => {
+    pg.insertAdjacentHTML('beforeend', `<i class="sticker" style="font-size:${size}px;right:${right}px;top:${top}px;transform:rotate(${rot}deg)">${e}</i>`);
+  }));
+
+  // Cover contents
+  const pages = [
+    ['Energy menu', 'pick by how much you have'], ['The bare minimum', 'five things that keep it okay'],
+    ['Room by room', 'tiny first steps for six rooms'], ['Cleaning cards', 'cut out, draw one, do it'],
+    ['Doom pile reset', 'the four-basket sort'], ['Pick three this week', 'zones without fixed days'],
+    ['30 tiny days', 'a five-minute declutter'], ['Done counts', 'a wins log, no streaks'],
+  ];
+  $('toc').innerHTML = pages.map(([t, s], i) => `<div>${ring(18, 4, (i + 1) / pages.length)}<p><b>${t}</b> <span>${s}</span></p></div>`).join('');
+
+  // Energy menu: [task, where, minutes]. The ring around the minutes is a timer face: 30 min = full circle.
+  const levels = [
+    { name: 'Running on empty', time: '2 to 5 minutes', fill: 1 / 3, tasks: [
+      ['Dishes into the sink', 'Kitchen', 2, '🍽️'], ['One bag of trash out', 'Anywhere', 3, '🗑️'], ['Floor clothes into the basket', 'Bedroom', 3, '🧺'],
+      ['Wipe the bathroom sink', 'Bathroom', 2, '🧼'], ['Throw away 10 things', 'Anywhere', 5, '🛍️'], ['Clear the bed so you can sleep', 'Bedroom', 5, '🛏️'] ] },
+    { name: "I've got a little", time: '5 to 15 minutes', fill: 2 / 3, tasks: [
+      ['Load or empty the dishwasher', 'Kitchen', 10, '🫧'], ['Clean the toilet', 'Bathroom', 5, '🚽'], ['Start a load of laundry', 'Laundry', 5, '🌀'],
+      ['Clear one surface fully', 'Anywhere', 10, '🧽'], ['Vacuum one room', 'Anywhere', 10, '🧹'], ['Change the bedsheets', 'Bedroom', 15, '🛏️'] ] },
+    { name: "Let's go", time: '15 to 30 minutes', fill: 1, tasks: [
+      ['Clean the whole bathroom', 'Bathroom', 30, '🛁'], ['Clean out the fridge', 'Kitchen', 25, '🧊'], ['Sort one doom pile', 'Anywhere', 30, '📦'],
+      ['Mop the kitchen floor', 'Kitchen', 20, '🪣'], ['Put all the laundry away', 'Bedroom', 20, '👕'], ['Declutter one drawer', 'Anywhere', 20, '🗄️'] ] },
+  ];
+  $('lineup').innerHTML = levels.map(l =>
+    `<div class="part">${ring(22, 4.5, l.fill)}${l.name}<span class="time">${l.time}</span></div>` +
+    l.tasks.map(([t, w, m, e]) => `<div class="row"><i class="ck"></i><span class="t"><i class="em">${e}</i>${t}</span><span class="where">${w}</span><span class="min">${m} min ${ring(16, 3, m / 30)}</span></div>`).join('')
+  ).join('');
+
+  // Bare minimum: one slice of the ring per item
+  const minimum = [
+    ['Dishes in the sink or dishwasher', 'Not washed. Just gathered.'],
+    ['Trash not overflowing', 'One bag out when it\'s full.'],
+    ['Clothes in a basket', 'Clean or dirty, off the floor.'],
+    ['A clear path through each room', 'Nothing to step over at night.'],
+    ['One clear surface', 'Somewhere to eat or work.'],
+  ];
+  $('donut').insertAdjacentHTML('afterbegin', sliced(290, 30, 5, [0, 1]));
+  const minEm = ['🍽️', '🗑️', '🧺', '🚶', '✨'];
+  $('minItems').innerHTML = minimum.map(([t, s], i) => `<div>${sliced(34, 7, 5, [i])}<p><b><i class="em" style="font-size:18px">${minEm[i]}</i>${t}</b><span>${s}</span></p></div>`).join('');
+  $('minDays').innerHTML = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].map(d => `<div>${sliced(62, 11, 5)}${d}</div>`).join('');
+
+  // Room by room: [step, minutes]; the first step is the one to do
+  const rooms = [
+    ['Kitchen', [['Clear the sink', 5], ['Load the dishwasher', 5], ['Wipe the counters', 3], ['Wipe the stove', 3], ['Take out the trash', 2]]],
+    ['Bathroom', [['Spray toilet and sink, walk away', 1], ['Wipe the sink and taps', 3], ['Clean the toilet', 4], ['Wipe the mirror', 2], ['Fresh towel, empty the bin', 2]]],
+    ['Bedroom', [['Clothes into the basket', 3], ['Cups and plates out', 2], ['Clear the nightstand', 3], ['Make the bed, roughly', 2], ['Open a window', 1]]],
+    ['Living room', [['Stray things into one basket', 5], ['Cups to the kitchen', 2], ['Fold the blankets', 2], ['Clear the coffee table', 3], ['Vacuum the middle', 5]]],
+    ['Laundry', [['Basket next to the machine', 1], ['Start one load', 3], ['Move it to dry', 3], ['Fold into piles, not drawers', 8], ['Put away one pile', 3]]],
+    ['Entry and desk', [['Shoes into one row', 2], ['Mail into one pile', 2], ['Bin the obvious trash', 2], ['Desk down to one stack', 5], ['Wipe the desk', 2]]],
+  ];
+  const roomEmoji = { 'Kitchen': '🍳', 'Bathroom': '🛁', 'Bedroom': '🛏️', 'Living room': '🛋️', 'Laundry': '🧺', 'Entry and desk': '🚪' };
+  $('roomGrid').innerHTML = rooms.map(([name, steps]) => {
+    const total = steps.reduce((s, [, m]) => s + m, 0);
+    return `<section class="room"><h2 class="sub"><span><i class="em" style="font-size:22px;margin-right:8px">${roomEmoji[name]}</i>${name}</span><small>${total} min ${ring(18, 3.5, total / 30)}</small></h2><ul>` +
+      steps.map(([s, m], i) => `<li class="${i === 0 ? 'first' : ''}"><i class="ck"></i><span>${s}</span><em>${m} min</em></li>`).join('') + '</ul></section>';
+  }).join('');
+
+  // Cleaning cards
+  const tokens = [
+    ['Dishes into the sink', 2], ['Wipe one counter', 3], ['One bag of trash out', 3], ['10 things in the bin', 5],
+    ['Clear one chair', 5], ['Wipe the mirror', 2], ['Start a laundry load', 5], ['Make the bed', 2],
+    ['Clear the coffee table', 3], ['Wipe the toilet', 4], ['Fold one basket', 15], ['Empty the dish rack', 5],
+    ['Sweep one floor', 10], ['Clear one shelf', 10], ['Your pick, any task', 5], ['Dance break, one song', 3, 'joker'],
+  ];
+  const tokEm = ["🍽️","🧽","🗑️","🛍️","🪑","🪞","🌀","🛏️","🛋️","🚽","👕","🫧","🧹","📚","✨","🕺"];
+  $('tokens').innerHTML = tokens.map(([t, m, k], i) => `<div class="token ${k || ''}"><i class="em" style="font-size:30px">${tokEm[i]}</i><span>${ring(16, 3, m / 30)}${m} min</span><b>${t}</b></div>`).join('');
+
+  // Flexible week
+  $('three').innerHTML = [0, 1, 2].map(() => `<div class="zone">${ring(196, 13, 0)}<div class="in"><small>Zone</small><span class="fill"></span><small>Done on</small><span class="fill"></span></div></div>`).join('');
+  $('weekDays').innerHTML = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].map(d => `<div>${sliced(58, 11, 3)}${d}</div>`).join('');
+
+  // 30 tiny days
+  const days = ['5 old pens', 'Expired food', 'Junk mail', 'Mugs you never use', 'Lonely socks', 'Old receipts',
+    'Empty bottles in the bath', '20 phone photos', 'Cables you can\'t name', 'One drawer', 'Shoes you don\'t wear', 'Old towels',
+    'Expired spices', 'Rest day', 'Tote bags, keep 3', '3 books to give', 'Old makeup', 'The fridge door',
+    '5 toys or pet toys', 'Lids with no box', 'Under the sink', 'Your nightstand', 'The bag you carry', 'The entry',
+    '5 clothes to give', 'One paper pile', 'Expired meds', '50 emails', 'One shelf', 'Rest. Look around.'];
+  const dEm = ["✏️","🥫","✉️","☕","🧦","🧾","🧴","📱","🔌","🗄️","👟","🧻","🧂","💜","👜","📚","💄","🧊","🧸","🥡","🧽","🛏️","🎒","🚪","👕","📄","💊","📧","🪴","💜"];
+  $('dGrid').innerHTML = days.map((t, i) => `<div class="day ${t.startsWith('Rest') ? 'rest' : ''}"><i class="em" style="font-size:20px;margin-bottom:3px">${dEm[i]}</i><small>Day ${i + 1}</small><b>${t}</b></div>`).join('');
+
+  // Wins log
+  $('log').innerHTML = '<div class="head"><span>Date</span><span>What I did (any size)</span></div>' +
+    Array.from({ length: 12 }, () => '<div class="entry"><span class="fill"></span><span class="fill"></span></div>').join('');
+</script>
+</body>
+</html>

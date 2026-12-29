@@ -1,0 +1,6 @@
+{
+  "edgeVoice": "en-US-AvaNeural",
+  "edgeRate": "+4%",
+  "text": "If you have ADHD, these are the three apps I'd download first. Number one is FOCO. When I'm stuck on a task, I tell it what I'm avoiding, it breaks it into tiny first steps, and then it literally sits with me while I focus. Number two, Forest. You plant a tree when you start focusing, and if you leave to scroll, it dies. Weirdly effective. And number three, Finch. It's a little self-care pet that grows when you do tiny goals, like getting out of bed or brushing your teeth. No guilt, just small wins. All the links are in the description.",
+  "scenes": [["If you have", "hook"], ["Number one is", "a1"], ["Number two, Forest", "a2"], ["And number three", "a3"], ["All the links", "end"]]
+}

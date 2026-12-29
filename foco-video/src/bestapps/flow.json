@@ -1,0 +1,28 @@
+{
+  "edgeVoice": "en-US-AndrewNeural",
+  "edgeRate": "+6%",
+  "text": "Most ADHD apps help you plan your day. And then you still don't start. So here are five apps that actually help with ADHD, ranked, and each one fixes a different part of your day. Full disclosure, we make number one, so judge it harder. Number one, FOCO. FOCO is built for the moment you're stuck before you even start. First, get it out of your head. Type it, say it out loud, or snap a photo of your paper list, and every task lands in your day, on FOCO's own calendar, with a reminder. Now the scary one. Reply to important emails. Tap suggest AI splitting, and FOCO breaks it into small steps you can actually start. Then hit start focus. Pick a sound, take one breath, and FOCO sits right there with you while the timer runs. One step, done. Then the next one, while your streak and focus time keep growing. FOCO is on iPhone and Android, and the link is in the description. Number two, Inflow. If you want to understand why your brain does what it does, Inflow teaches you in short lessons based on CBT, about five minutes a day. There are modules on focus, time and emotions, plus a big library of coping strategies you can actually use. Number three, Forest. Your phone is the biggest distraction in the room. In Forest, you plant a tree when you start focusing, and if you leave early, it dies. You can block distracting apps, schedule phone-free time, and even plant together with friends. Number four, Finch. For the days when brushing your teeth feels like a project. Finch gives you a little pet that grows every time you finish a tiny self-care goal, like getting out of bed. It's built around progress, not perfection. Number five, Habitica. If chores bore you to death, Habitica turns them into a role-playing game. Finish a daily task, and your avatar earns gold and experience to spend on rewards you set yourself. You can even team up with friends. So, FOCO to start, Inflow to understand your brain, Forest to put the phone down, Finch for self-care, and Habitica to make chores a game. If starting is the hard part for you, try FOCO. The link is in the description.",
+  "scenes": [
+    ["Most ADHD apps", "hook"],
+    ["So here are", "list"],
+    ["Full disclosure", "disc"],
+    ["Number one, FOCO", "r1"],
+    ["FOCO is built", "f-stuck"],
+    ["First, get it", "f-capture"],
+    ["and every task", "f-lands"],
+    ["Now the scary", "f-split"],
+    ["Then hit start", "f-focus"],
+    ["One step, done", "f-done"],
+    ["FOCO is on", "f-cta"],
+    ["Number two, Inflow", "r2"],
+    ["If you want", "inflow"],
+    ["Number three, Forest", "r3"],
+    ["Your phone is", "forest"],
+    ["Number four, Finch", "r4"],
+    ["For the days", "finch"],
+    ["Number five, Habitica", "r5"],
+    ["If chores bore", "habitica"],
+    ["So, FOCO to", "recap"],
+    ["If starting is", "end"]
+  ]
+}

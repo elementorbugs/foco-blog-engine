@@ -28,7 +28,7 @@ if (internal.length < 4) errs.push('fewer than 4 internal links (' + internal.le
 if (external.length < 3) errs.push('fewer than 3 external links (' + external.length + ')');
 const authority = /nimh\.nih\.gov|chadd\.org|russellbarkley\.org|\.gov\/|\.edu\/|pubmed|ncbi\.nlm/;
 // "Watch on YouTube" captions under embeds link to our own channel's videos (embed-ranking-videos.js), so no nofollow
-const ownVideo = /youtube\.com\/watch\?v=/;
+const ownVideo = /youtube\.com\/(watch\?v=|@FOCO-ADHDCOMPANION)/;
 external.forEach(m => { const tag = m[0]; const isAuth = authority.test(m[1]); if (!isAuth && !ownVideo.test(m[1]) && !/nofollow/.test(tag)) errs.push('competitor link without nofollow: ' + m[1]); if (!/target="_blank"/.test(tag) || !/noopener/.test(tag)) warns.push('external link missing target/noopener: ' + m[1]); });
 if (!external.some(m => authority.test(m[1]))) errs.push('no authority citation (NIMH / CHADD / Barkley / .gov / .edu)');
 const ld = s.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);

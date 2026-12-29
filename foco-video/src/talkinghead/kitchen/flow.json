@@ -1,0 +1,18 @@
+{
+  "edgeVoice": "en-US-AndrewNeural",
+  "edgeRate": "+8%",
+  "text": "Nobody tells you this, but people with ADHD don't need more motivation. They need a smaller first step. You open your to-do list. Clean the kitchen. And your brain just freezes. So FOCO breaks it down for you. Clear the counter. Load the dishwasher. Wipe one surface. And every step lands right in your calendar. No guilt list. No streak shame. No hustle. Just one tiny step, and a timer that starts with you. Twenty five minutes later? Kitchen done. Comment START and I'll send you the link.",
+  "scenes": [
+    ["Nobody tells you", "hook"],
+    ["don't need more", "strike"],
+    ["You open your", "prompt"],
+    ["And your brain", "freeze"],
+    ["So FOCO breaks", "phone"],
+    ["Clear the counter", "steps"],
+    ["And every step", "calendar"],
+    ["No guilt list", "stamps"],
+    ["Just one tiny", "timer"],
+    ["Twenty five minutes", "done"],
+    ["Comment START", "cta"]
+  ]
+}

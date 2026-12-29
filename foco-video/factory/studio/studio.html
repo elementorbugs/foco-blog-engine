@@ -1,0 +1,204 @@
+<title>FOCO Shorts Studio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap">
+<style>
+/* Layout: a day's Shorts as a grid of phone-shaped cards; one sticky bar with the day's tally and the send button. */
+:root {
+  --bg: #f6f5f8; --surface: #ffffff; --line: #e3e0ea; --fg: #1a1622; --muted: #6c6578;
+  --accent: #e8590c; --accent-fg: #ffffff; --ok: #1f8a4c; --ok-soft: #e3f4ea; --skip: #9b2c2c; --skip-soft: #f8e5e5; --warn-soft: #fff1e6;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif; --body: "Inter", system-ui, -apple-system, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121016; --surface: #1c1922; --line: #2e2a36; --fg: #f1eef6; --muted: #a39cb0;
+  --accent: #f07a35; --accent-fg: #160b04; --ok: #5cc98a; --ok-soft: #173023; --skip: #f08a8a; --skip-soft: #341b1d; --warn-soft: #33220f; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121016; --surface: #1c1922; --line: #2e2a36; --fg: #f1eef6; --muted: #a39cb0;
+  --accent: #f07a35; --accent-fg: #160b04; --ok: #5cc98a; --ok-soft: #173023; --skip: #f08a8a; --skip-soft: #341b1d; --warn-soft: #33220f; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 14px; }
+.wrap { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 20px 120px; max-width: 1320px; margin: 0 auto; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; letter-spacing: -0.5px; }
+.top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px; }
+.sub { color: var(--muted); margin: 4px 0 0; }
+.days { display: flex; gap: 8px; flex-wrap: wrap; margin: 18px 0; }
+.day { border: 1px solid var(--line); background: var(--surface); color: var(--fg); border-radius: 999px; padding: 7px 14px; font: 600 13px var(--body); cursor: pointer; font-variant-numeric: tabular-nums; }
+.day[aria-pressed="true"] { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 10px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.card.approved { border-color: var(--ok); box-shadow: 0 0 0 1px var(--ok) inset; }
+.card.skipped { opacity: 0.55; }
+video { width: 100%; aspect-ratio: 9/16; max-width: 100%; border-radius: 12px; background: #000; display: block; }
+.meta { display: flex; justify-content: space-between; gap: 8px; color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.6px; }
+.hook { font-weight: 600; font-size: 14px; }
+.apps { color: var(--muted); font-size: 12px; }
+textarea { width: 100%; box-sizing: border-box; resize: vertical; min-height: 44px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); border-radius: 10px; padding: 8px; font: 13px var(--body); }
+.seg { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.seg button { border: 1px solid var(--line); background: var(--bg); color: var(--fg); border-radius: 10px; padding: 9px; font: 600 13px var(--body); cursor: pointer; }
+.seg .pub[aria-pressed="true"] { background: var(--ok-soft); color: var(--ok); border-color: var(--ok); }
+.seg .skp[aria-pressed="true"] { background: var(--skip-soft); color: var(--skip); border-color: var(--skip); }
+.music { display: flex; gap: 6px; align-items: center; }
+select { flex: 1; min-width: 0; border: 1px solid var(--line); background: var(--bg); color: var(--fg); border-radius: 10px; padding: 8px; font: 13px var(--body); }
+.play { border: 1px solid var(--line); background: var(--bg); color: var(--fg); border-radius: 10px; width: 38px; height: 36px; cursor: pointer; font-size: 14px; }
+.flag { font-size: 12px; background: var(--warn-soft); color: var(--accent); border-radius: 8px; padding: 6px 8px; }
+button:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.bar { position: fixed; left: 0; right: 0; bottom: 0; background: var(--surface); border-top: 1px solid var(--line); padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-top: 12px; padding-bottom: calc(12px + env(safe-area-inset-bottom, 0px)); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+.tally { display: flex; gap: 14px; flex-wrap: wrap; font-variant-numeric: tabular-nums; color: var(--muted); }
+.tally b { color: var(--fg); }
+.send { border: 0; background: var(--accent); color: var(--accent-fg); border-radius: 12px; padding: 12px 20px; font: 700 15px var(--body); cursor: pointer; }
+.send:disabled { opacity: 0.45; cursor: not-allowed; }
+.empty { border: 1px dashed var(--line); border-radius: 18px; padding: 40px 20px; text-align: center; color: var(--muted); }
+.note { color: var(--muted); font-size: 13px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="wrap">
+  <div class="top">
+    <div>
+      <h1>FOCO Shorts Studio</h1>
+      <p class="sub">Watch each Short, keep or skip it, pick the music. Changes save as you tap.</p>
+    </div>
+    <p class="note" id="status">Loading…</p>
+  </div>
+  <div class="days" id="days" role="group" aria-label="Day"></div>
+  <div class="grid" id="grid">
+    <div class="empty">Each day's Shorts appear here as soon as they are made.</div>
+  </div>
+</div>
+<div class="bar">
+  <div class="tally" id="tally"><span>No day selected</span></div>
+  <button class="send" id="send" disabled>Send kept Shorts to YouTube</button>
+</div>
+<audio id="preview" preload="none"></audio>
+
+<script>
+(async () => {
+  const $ = (id) => document.getElementById(id);
+  const blob = (id) => (id ? "/_blob/" + id : "");
+  let videos = [], days = [], music = [], current = null, canWrite = false;
+  const statusEl = $("status");
+
+  const db = await claude.use("db");
+  if (!db) { statusEl.textContent = "Open this page signed in to claude.ai to see the Shorts."; return; }
+  const user = await claude.use("user");
+  canWrite = user ? (await user.canEdit()) !== false : true;
+
+  const timer = setTimeout(() => { statusEl.textContent = "Can't reach the saved Shorts yet. They'll appear when the connection is back."; }, 10000);
+
+  // music tracks (with preview clips) for the dropdowns
+  db.collection("music").onSnapshot((s) => { music = s.docs.map((d) => ({ key: d.id, ...d.data() })); render(); }, () => {});
+  db.collection("days").orderBy("date", "desc").limit(30).onSnapshot((s) => {
+    days = s.docs.map((d) => d.data());
+    if (!current && days.length) current = days[0].date;
+    renderDays(); render();
+  }, () => {});
+  db.collection("videos").onSnapshot((s) => {
+    clearTimeout(timer);
+    videos = s.docs.map((d) => ({ id: d.id, ...d.data() }));
+    statusEl.textContent = canWrite ? "Saved automatically" : "View only";
+    render();
+  }, (e) => { clearTimeout(timer); statusEl.textContent = "The Shorts couldn't load (" + e.code + ")."; });
+
+  function renderDays() {
+    const el = $("days"); el.innerHTML = "";
+    for (const d of days) {
+      const b = document.createElement("button");
+      b.className = "day"; b.textContent = d.date + (d.sent ? " · sent" : "");
+      b.setAttribute("aria-pressed", String(d.date === current));
+      b.onclick = () => { current = d.date; renderDays(); render(); };
+      el.appendChild(b);
+    }
+  }
+
+  async function save(id, patch) {
+    if (!canWrite) return;
+    try { await db.doc("videos/" + id).update(patch); } catch (e) { statusEl.textContent = "Couldn't save (" + e.code + "). Try again."; }
+  }
+
+  function musicOptions(sel) {
+    const opts = ['<option value="none"' + (sel === "none" ? " selected" : "") + '>🔇 Silent</option>'];
+    const moods = [...new Set(music.map((m) => m.mood))];
+    for (const mood of moods) {
+      opts.push('<optgroup label="' + mood + '">');
+      for (const m of music.filter((x) => x.mood === mood)) opts.push('<option value="' + m.key + '"' + (m.key === sel ? " selected" : "") + ">" + m.title + "</option>");
+      opts.push("</optgroup>");
+    }
+    return opts.join("");
+  }
+
+  const preview = $("preview");
+  let playing = null;
+  function togglePreview(key, btn) {
+    const m = music.find((x) => x.key === key);
+    if (!m || !m.preview) return;
+    if (playing === key) { preview.pause(); playing = null; btn.textContent = "▶"; return; }
+    document.querySelectorAll(".play").forEach((b) => (b.textContent = "▶"));
+    preview.src = blob(m.preview); preview.play().catch(() => {}); playing = key; btn.textContent = "⏸";
+    preview.onended = () => { playing = null; btn.textContent = "▶"; };
+  }
+
+  function render() {
+    const grid = $("grid");
+    const list = videos.filter((v) => v.date === current).sort((a, b) => a.nn.localeCompare(b.nn));
+    if (!list.length) { grid.innerHTML = '<div class="empty">' + (days.length ? "No Shorts for this day yet." : "Each day's Shorts appear here as soon as they are made.") + "</div>"; renderTally([]); return; }
+    // keep playing videos and focused inputs: replace only cards whose data changed, never move the others
+    const cards = [...grid.querySelectorAll(".card")];
+    const sameSet = cards.length === list.length && cards.every((c, i) => c.dataset.id === list[i].id);
+    if (!sameSet) grid.innerHTML = "";
+    list.forEach((v, i) => {
+      const sig = JSON.stringify([v.status, v.music, v.title, v.video, music.length]);
+      const old = sameSet ? cards[i] : null;
+      if (old && old.dataset.sig === sig) return;
+      if (old && document.activeElement && old.contains(document.activeElement) && document.activeElement.tagName === "TEXTAREA") { old.dataset.sig = sig; return; }
+      const card = buildCard(v); card.dataset.sig = sig;
+      if (old) old.replaceWith(card); else grid.appendChild(card);
+    });
+    renderTally(list);
+  }
+
+  function buildCard(v) {
+    const card = document.createElement("article");
+    card.className = "card" + (v.status === "approved" ? " approved" : v.status === "skipped" ? " skipped" : "");
+    card.dataset.id = v.id;
+    const changed = v.music !== v.origMusic;
+    const trackName = v.music === "none" ? "silent" : (music.find((m) => m.key === v.music) || {}).title || v.music;
+    card.innerHTML =
+      '<video controls playsinline preload="metadata" src="' + blob(v.video) + '" poster="' + blob(v.thumb) + '"></video>' +
+      '<div class="meta"><span>#' + v.nn + " · " + v.format + "</span><span>" + v.angle + "</span></div>" +
+      '<div class="hook"></div><div class="apps"></div>' +
+      '<label class="note" for="t-' + v.id + '">YouTube title</label><textarea id="t-' + v.id + '" rows="2"></textarea>' +
+      '<div class="seg"><button class="pub" aria-pressed="' + (v.status === "approved") + '">✓ Keep</button><button class="skp" aria-pressed="' + (v.status === "skipped") + '">✕ Skip</button></div>' +
+      '<div class="music"><select id="m-' + v.id + '" aria-label="Music">' + musicOptions(v.music) + '</select><button class="play" title="Preview the music">▶</button></div>' +
+      (changed ? '<div class="flag">Music changed to ' + trackName + ". The video is rebuilt with it before upload.</div>" : "");
+    card.querySelector(".hook").textContent = v.hook;
+    card.querySelector(".apps").textContent = (v.apps || []).join(" · ");
+    const ta = card.querySelector("textarea"); ta.value = v.title || "";
+    let tt; ta.oninput = () => { clearTimeout(tt); tt = setTimeout(() => save(v.id, { title: ta.value.trim() }), 700); };
+    card.querySelector(".pub").onclick = () => save(v.id, { status: v.status === "approved" ? "pending" : "approved" });
+    card.querySelector(".skp").onclick = () => save(v.id, { status: v.status === "skipped" ? "pending" : "skipped" });
+    const sel = card.querySelector("select");
+    sel.onchange = () => save(v.id, { music: sel.value });
+    card.querySelector(".play").onclick = (e) => togglePreview(sel.value, e.currentTarget);
+    if (!canWrite) card.querySelectorAll("button:not(.play),select,textarea").forEach((x) => (x.disabled = true));
+    return card;
+  }
+
+  function renderTally(list) {
+    const kept = list.filter((v) => v.status === "approved").length;
+    const skipped = list.filter((v) => v.status === "skipped").length;
+    const open = list.length - kept - skipped;
+    const day = days.find((d) => d.date === current);
+    $("tally").innerHTML = list.length
+      ? "<span><b>" + kept + "</b> kept</span><span><b>" + skipped + "</b> skipped</span><span><b>" + open + "</b> to decide</span>"
+      : "<span>No Shorts for this day</span>";
+    const send = $("send");
+    if (day && day.sent) { send.disabled = true; send.textContent = "Sent to YouTube"; return; }
+    send.textContent = open ? "Decide on every Short to send" : "Send " + kept + " to YouTube";
+    send.disabled = !canWrite || !list.length || open > 0 || kept === 0;
+  }
+
+  $("send").onclick = async () => {
+    const send = $("send"); send.disabled = true;
+    try { await db.doc("days/" + current).update({ sent: true, sentAt: new Date().toISOString() }); statusEl.textContent = "Sent. They go up over the day."; }
+    catch (e) { send.disabled = false; statusEl.textContent = "Couldn't send (" + e.code + "). Try again."; }
+  };
+})();
+</script>

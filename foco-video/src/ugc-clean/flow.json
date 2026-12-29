@@ -1,0 +1,6 @@
+{
+  "edgeVoice": "en-US-AvaNeural",
+  "edgeRate": "+4%",
+  "text": "If cleaning feels impossible with ADHD, these four apps actually help. Number one, FOCO. You tell it the chore you can't start, like clean the kitchen, and it breaks it into tiny steps, like clear the dishes into the sink first. Then it sits with you while you do it. Number two, Sweepy. It builds a cleaning schedule for every room and splits the chores with everyone at home, like a little game. Number three, Tody. Instead of fixed dates, it shows you what actually needs cleaning, so you're not stuck on a schedule you'll quit. And number four, FlyLady. One zone of your home a day, with ready-made routines, so you never have to decide where to start. The full list is on our blog, and every link is in the description.",
+  "scenes": [["If cleaning feels", "hook"], ["Number one, FOCO", "a1"], ["Number two, Sweepy", "a2"], ["Number three, Tody", "a3"], ["And number four", "a4"], ["The full list", "end"]]
+}

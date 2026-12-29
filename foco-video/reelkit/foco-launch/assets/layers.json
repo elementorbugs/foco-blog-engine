@@ -1,0 +1,44 @@
+{
+  "assets/user/a-a7c915ac-chat.png": {
+    "textZone": {
+      "region": "bottom",
+      "luminance": 0.064,
+      "busy": 0.044
+    }
+  },
+  "assets/user/a-ad236115-tasks.png": {
+    "textZone": {
+      "region": "bottom",
+      "luminance": 0.099,
+      "busy": 0.188
+    }
+  },
+  "assets/user/a-346cf38f-steps.png": {
+    "textZone": {
+      "region": "right",
+      "luminance": 0.102,
+      "busy": 0.136
+    }
+  },
+  "assets/user/a-3637df44-timer.png": {
+    "textZone": {
+      "region": "top",
+      "luminance": 0.066,
+      "busy": 0.093
+    }
+  },
+  "assets/user/a-b27ee421-done.png": {
+    "textZone": {
+      "region": "top",
+      "luminance": 0.098,
+      "busy": 0.198
+    }
+  },
+  "assets/user/a-45c54aa2-foco-icon.png": {
+    "textZone": {
+      "region": "top",
+      "luminance": 0.24,
+      "busy": 0.163
+    }
+  }
+}

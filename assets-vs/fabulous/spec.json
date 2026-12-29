@@ -1,0 +1,6 @@
+[{ "name": "fabulous-app-review-showcase", "app": "Fabulous", "icon": "fab-icon.png", "line": "A routine and habit coach that builds your day step by step", "accent": "#E8456B", "accent2": "#F59E0B",
+   "chips": ["Morning to evening routines", "Coaching journeys", "Free version + Premium"],
+   "shots": [{ "img": "fab-2.png", "box": {"l":0.03,"t":0.04,"r":0.97,"b":1} }, { "img": "fab-1.png", "box": {"l":0.03,"t":0.04,"r":0.97,"b":1} }, { "img": "fab-3.png", "box": {"l":0.03,"t":0.04,"r":0.97,"b":1} }] },
+ { "name": "fabulous-routines-and-one-hour", "app": "Fabulous", "icon": "fab-icon.png", "line": "Routines by life area, and a one-hour routine you go around in a circle", "accent": "#4F46E5", "accent2": "#E8456B",
+   "chips": ["Health, career, finances", "Evening wind-down", "Timed habit blocks"],
+   "shots": [{ "img": "fab-5.png", "box": {"l":0.03,"t":0.04,"r":0.97,"b":1} }, { "img": "fab-6.png", "box": {"l":0.03,"t":0.04,"r":0.97,"b":1} }, { "img": "fab-4.png", "box": {"l":0.03,"t":0.04,"r":0.97,"b":1} }] }]

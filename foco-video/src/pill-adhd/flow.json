@@ -1,0 +1,6 @@
+{
+  "edgeVoice": "en-US-AndrewNeural",
+  "edgeRate": "+6%",
+  "text": "If you have an ADHD brain, these three apps are going to help you. This first one is great when your phone keeps stealing your focus. You plant a tree, and if you leave the app, it dies. This one turns self-care into a little pet that grows when you do tiny goals, so it never feels like a chore. And this one plays music made for focus, with a mode built for ADHD. We also made an app called FOCO. It's great when you can't start: it breaks the task into tiny steps and sits with you while you do it. Follow for more apps like this.",
+  "scenes": [["If you have", "hook"], ["This first one", "forest"], ["This one turns", "finch"], ["And this one", "brainfm"], ["We also made", "foco"], ["Follow for more", "end"]]
+}

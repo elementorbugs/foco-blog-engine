@@ -1,0 +1,58 @@
+{
+  "voice": "am_puck",
+  "speed": 1.05,
+  "text": "People with ADHD are weirdly productive! Just never at the thing they're supposed to be doing. I have a deadline tomorrow? Perfect time to deep clean the fridge! Reorganize my whole bookshelf by color! Learn how bees talk to each other! Also, I'll reply to your meme in four seconds! But the email from my boss? That's been open for three days! And my favorite one? Making a to-do list so pretty, I don't want to ruin it by actually doing anything on it! It's not laziness. My brain just needs the first step to be stupidly small! Send this to someone who cleaned the whole house to avoid one email.",
+  "scenes": [
+    [
+      "People with ADHD",
+      "01"
+    ],
+    [
+      "Just never at",
+      "02"
+    ],
+    [
+      "I have a deadline",
+      "03"
+    ],
+    [
+      "Reorganize my whole",
+      "04"
+    ],
+    [
+      "Learn how bees",
+      "05"
+    ],
+    [
+      "Also, I'll reply",
+      "06"
+    ],
+    [
+      "But the email",
+      "07"
+    ],
+    [
+      "And my favorite",
+      "08"
+    ],
+    [
+      "Making a to-do",
+      "09"
+    ],
+    [
+      "I don't want",
+      "10"
+    ],
+    [
+      "It's not laziness",
+      "11"
+    ],
+    [
+      "Send this to",
+      "12"
+    ]
+  ],
+  "chunkWords": 0,
+  "geminiVoice": "Puck",
+  "geminiDirection": "Read this like an excited, cheeky TikTok creator who can't wait to tell a friend something hilarious: big energy, smiling while talking, fast and punchy, stress the funny words (weirdly, fridge, bees, four seconds, three days, pretty, stupidly small), almost no pause between sentences, end on a playful high."
+}

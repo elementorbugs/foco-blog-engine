@@ -1,0 +1,134 @@
+{
+  "title": "Jess: the nap window (waiting mode VSL)",
+  "aspect": "9:16",
+  "mode": "motion",
+  "voiceId": "EXAVITQu4vr4xnSDxMaL",
+  "pace": "normal",
+  "gap": "normal",
+  "captions": "phrase",
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": "My toddler napped for two hours today. And I didn't start anything.",
+      "treatment": "motion-graphic",
+      "onScreenText": [
+        "adhd mom diary",
+        "proposal due TOMORROW!!",
+        "me, about to start"
+      ],
+      "imagePrompt": null,
+      "clipPrompt": null,
+      "shareable": false,
+      "imageTags": [],
+      "userAssetIds": [],
+      "notes": "About 60 s, 9:16, first-person VSL in the approved Jess diary look (carousel diary-jess-waiting-mode): one beige scrapbook page, taped polaroids of her apartment, cut-out photos of Jess, blue marker notes with hand-drawn arrows, yellow stickies, lilac highlighter. Story about Jess; FOCO only at the turn. Visual thread: the scrapbook page itself, things get taped onto it as she tells the day. Hook: the laptop polaroid drops, Jess cut-out pops in, the sticky lands."
+    },
+    {
+      "id": "nap",
+      "narration": "It's one in the afternoon. She's asleep. The client proposal is due tomorrow. I sat down to start, and I waited.",
+      "treatment": "motion-graphic",
+      "onScreenText": [
+        "1pm. she's napping."
+      ],
+      "imagePrompt": null,
+      "clipPrompt": null,
+      "shareable": false,
+      "imageTags": [],
+      "userAssetIds": [],
+      "notes": "Baby-monitor polaroid with the note and arrow, the paperwork polaroid lands on 'proposal'."
+    },
+    {
+      "id": "waiting",
+      "narration": "Waited for what? For her to wake up. For the school to call. For the next thing. It has a name. Waiting mode.",
+      "treatment": "motion-graphic",
+      "onScreenText": [
+        "the school could call any minute",
+        "waiting mode."
+      ],
+      "imagePrompt": null,
+      "clipPrompt": null,
+      "shareable": false,
+      "imageTags": [],
+      "userAssetIds": [],
+      "notes": "The hallway-floor polaroid, a note per 'for...', then 'waiting mode.' written big in marker and highlighted."
+    },
+    {
+      "id": "client",
+      "narration": "At two forty, my client checked in. Nap almost over. Still nothing. And now I'm mad at myself too.",
+      "treatment": "motion-graphic",
+      "onScreenText": [
+        "Sarah (client): hey! just checking in on the proposal? we'd love it by tomorrow",
+        "2:40. me reading that"
+      ],
+      "imagePrompt": null,
+      "clipPrompt": null,
+      "shareable": false,
+      "imageTags": [],
+      "userAssetIds": [],
+      "notes": "The mail notification slams in with a jolt (the jump scare), Jess cut-out head-in-hand, note with arrow."
+    },
+    {
+      "id": "tried",
+      "narration": "I've tried the planners. The lists. They all help me plan. My problem is starting.",
+      "treatment": "motion-graphic",
+      "onScreenText": [
+        "planner attempt #572",
+        "to-do",
+        "my problem is starting."
+      ],
+      "imagePrompt": null,
+      "clipPrompt": null,
+      "shareable": false,
+      "imageTags": [],
+      "userAssetIds": [],
+      "notes": "A planner sticky and a to-do card get taped down and crossed out; then the line 'my problem is starting.' with the highlight."
+    },
+    {
+      "id": "turn",
+      "narration": "So I opened Foco, and just said it out loud. One tap, and it broke the proposal into tiny steps. Step one was two minutes. Open the doc. Then it stayed with me. A timer, a calm sound, just that one step.",
+      "treatment": "motion-graphic",
+      "onScreenText": [
+        "write the client proposal",
+        "YOUR FIRST STEP: Open the proposal doc, 2 min",
+        "it stayed with me"
+      ],
+      "imagePrompt": null,
+      "clipPrompt": null,
+      "shareable": false,
+      "imageTags": [],
+      "userAssetIds": [],
+      "notes": "The turn. FOCO's real listening screen on a phone taped to the page, her words on a sticky; the first-step card (the carousel's approved card) slides in on 'tiny steps'; then FOCO's real focus timer on 'stayed with me'. The longest shot, three beats inside it."
+    },
+    {
+      "id": "result",
+      "narration": "Two fifty-eight. First page done. She woke up at three oh five. For once, I'd started.",
+      "treatment": "motion-graphic",
+      "onScreenText": [
+        "2:58",
+        "me, actually working??"
+      ],
+      "imagePrompt": null,
+      "clipPrompt": null,
+      "shareable": false,
+      "imageTags": [],
+      "userAssetIds": [],
+      "notes": "The 'done' polaroid, Jess cut-out working on the laptop, note with arrow, a small burst."
+    },
+    {
+      "id": "cta",
+      "narration": "I don't need another to-do list. I need help starting. Try Foco at the next nap.",
+      "treatment": "motion-graphic",
+      "onScreenText": [
+        "you don't need another to-do list.",
+        "you need help starting",
+        "try it at the next nap"
+      ],
+      "imagePrompt": null,
+      "clipPrompt": null,
+      "shareable": false,
+      "imageTags": [],
+      "userAssetIds": [],
+      "notes": "End card on the same page: the line with the highlight, the first-step card small, the note, the icon and both store badges flying in."
+    }
+  ]
+}

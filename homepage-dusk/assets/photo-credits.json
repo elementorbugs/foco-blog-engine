@@ -1,0 +1,44 @@
+{
+ "p-desk": {
+  "photographer": "VAZHNIK",
+  "url": "https://www.pexels.com/photo/a-man-typing-on-a-laptop-7864380/"
+ },
+ "p-stars": {
+  "photographer": "Luck Galindo",
+  "url": "https://www.pexels.com/photo/view-of-countryside-under-evening-purple-sky-544268/"
+ },
+ "p-stretch": {
+  "photographer": "\u0410\u043b\u0435\u043a\u0441\u0435\u0439 \u0412\u0435\u0447\u0435\u0440\u0438\u043d",
+  "url": "https://www.pexels.com/photo/a-woman-in-black-swimwear-stretching-beside-a-window-with-curtains-9563670/"
+ },
+ "p-dusk": {
+  "photographer": "Arjun Aravind",
+  "url": "https://www.pexels.com/photo/people-in-sea-at-dusk-24973110/"
+ },
+ "s-study": {
+  "photographer": "Baku Kerimbekova",
+  "url": "https://www.pexels.com/photo/cozy-study-desk-with-books-and-tablet-32526792/"
+ },
+ "s-jazzy": {
+  "photographer": "Talha Aytan",
+  "url": "https://www.pexels.com/photo/close-up-of-a-saxophone-hanging-on-a-wall-19412263/"
+ },
+ "s-chill": {
+  "photographer": "Valeria Boltneva",
+  "url": "https://www.pexels.com/photo/body-of-water-during-dusk-13168701/"
+ },
+ "s-rainy": {
+  "photographer": "el jusuf",
+  "url": "https://www.pexels.com/photo/raindrops-on-window-20894397/"
+ },
+ "s-silence": {
+  "photographer": "Connor Scott McManus",
+  "url": "https://www.pexels.com/photo/woman-swimming-on-boat-on-lake-18275573/"
+ },
+ "launch.mp4": {
+  "file": "launch.mp4",
+  "source": "https://www.pexels.com/video/854252/",
+  "author": "Pixabay (via Pexels)",
+  "license": "Pexels License"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "format": "aesthetic",
+ "hook": "Can't focus at work with ADHD?",
+ "items": [
+  {
+   "name": "FOCO",
+   "job": "Start tasks",
+   "icon": "factory/icons/foco.png"
+  },
+  {
+   "name": "How We Feel",
+   "job": "Regulation strategies",
+   "icon": "factory/icons/howwefeel.png"
+  },
+  {
+   "name": "Brain.fm",
+   "job": "Pomodoro sprints",
+   "icon": "factory/icons/brainfm.png"
+  },
+  {
+   "name": "MindShift CBT",
+   "job": "Thought journal",
+   "icon": "factory/icons/mindshift.png"
+  }
+ ],
+ "broll": "factory/broll/work-laptop-10374887.mp4",
+ "music": "factory/musiclib/lobby_time.mp3",
+ "end": "Links in the description"
+}

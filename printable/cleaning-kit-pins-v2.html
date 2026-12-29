@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ADHD Cleaning Kit pins v2 - FOCO</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..800&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  /* Second set of cleaning kit pins (1000x1500): every pin its own composition, real Pexels photos,
+     headlines built on Pinterest's rising cleaning searches (Spring 2026 trend report). Same brand:
+     night, purple, lilac, Fraunces + Figtree, the ring. Photos: pinterest-pins/cleaning-kit/photos (credits.json). */
+  @font-face { font-family: "NotoEmoji"; src: url("NotoColorEmoji.woff2"); }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  .em { font-family: "NotoEmoji"; font-style: normal; line-height: 1; display: inline-block; }
+  .sticker { position: absolute; font-family: "NotoEmoji"; font-style: normal; line-height: 1; z-index: 6; }
+  :root { --night: #06030c; --ink: #f6f3ff; --dark: #170d2c; --soft: #b9b1cf; --accent: #7C3AED; --accent-2: #6a2fd6; --lilac: #c4b5fd; --mist: #f3eefe; }
+  body { background: #222; font-family: "Figtree", sans-serif; -webkit-font-smoothing: antialiased; }
+  .pin { width: 1000px; height: 1500px; position: relative; overflow: hidden; margin-bottom: 20px; color: var(--ink); background: var(--night); }
+  .ph { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+  .serif { font-family: "Fraunces", serif; font-weight: 750; letter-spacing: -3px; line-height: 0.95; font-variation-settings: "opsz" 144; }
+  .logo-pill { position: absolute; left: 56px; top: 56px; background: #fff; border-radius: 999px; padding: 12px 22px 10px 16px; z-index: 5; }
+  .logo-pill img { height: 40px; display: block; }
+  .url { font: 700 30px/1 "Figtree", sans-serif; }
+  .kicker { font: 700 32px/1.2 "Figtree", sans-serif; color: var(--lilac); }
+  .ring svg { display: block; }
+
+  /* 1. too tired: photo, purple dome rising from the bottom */
+  .p-tired .ph { object-position: 50% 30%; height: 1050px; }
+  .p-tired .dome { position: absolute; width: 1700px; height: 1700px; border-radius: 50%; background: var(--accent); left: -350px; top: 860px; }
+  .p-tired .copy { position: absolute; left: 72px; right: 72px; top: 960px; z-index: 2; }
+  .p-tired h1 { font-size: 112px; }
+  .p-tired p { font-size: 40px; line-height: 1.25; font-weight: 600; margin-top: 22px; color: #efe9ff; }
+  .p-tired .foot { position: absolute; left: 72px; right: 72px; bottom: 60px; display: flex; justify-content: space-between; z-index: 2; font-size: 30px; font-weight: 600; }
+  .p-tired .mascot { position: absolute; right: 50px; top: 760px; width: 240px; z-index: 3; }
+
+  /* 2. before and after: two photos, a night band between them */
+  .p-ba .top, .p-ba .bot { position: absolute; left: 0; right: 0; height: 560px; overflow: hidden; }
+  .p-ba .top { top: 0; } .p-ba .bot { bottom: 0; }
+  .p-ba .top img, .p-ba .bot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .p-ba .top img { object-position: 50% 35%; } .p-ba .bot img { object-position: 50% 40%; }
+  .p-ba .mid { position: absolute; left: 0; right: 0; top: 560px; height: 380px; padding: 50px 64px 0; }
+  .p-ba h1 { font-size: 96px; }
+  .p-ba .mid p { font-size: 36px; font-weight: 600; color: var(--soft); margin-top: 18px; }
+  .p-ba .tag { position: absolute; background: #fff; color: var(--dark); border-radius: 999px; font: 800 32px/1 "Figtree", sans-serif; padding: 18px 28px; }
+  .p-ba .top .tag { left: 56px; bottom: 40px; }
+  .p-ba .bot .tag { right: 56px; top: 40px; background: var(--accent); color: #fff; }
+  .p-ba .url { position: absolute; right: 64px; bottom: 44px; color: #fff; }
+
+  /* 3. cleaning list by room: light ground, the page zoomed in */
+  .p-room { background: var(--mist); color: var(--dark); }
+  .p-room .head { position: absolute; left: 72px; right: 72px; top: 92px; }
+  .p-room .kicker { color: var(--accent); }
+  .p-room h1 { font-size: 104px; margin-top: 18px; }
+  .p-room .crop { position: absolute; left: 60px; right: 60px; top: 600px; height: 740px; border-radius: 40px; overflow: hidden; background: #fff; }
+  .p-room .crop img { position: absolute; width: 1180px; left: -40px; top: -492px; }
+  .p-room .foot { position: absolute; left: 72px; right: 72px; bottom: 44px; display: flex; justify-content: space-between; font-size: 30px; font-weight: 600; }
+  .p-room .mascot { position: absolute; right: 26px; top: 410px; width: 230px; z-index: 2; }
+
+  /* 4. weekly reset: purple field, photo in a cropped circle, the list */
+  .p-reset { background: var(--accent); }
+  .p-reset .circ { position: absolute; width: 760px; height: 760px; border-radius: 50%; overflow: hidden; right: -170px; top: -150px; }
+  .p-reset .circ img { width: 100%; height: 100%; object-fit: cover; object-position: 40% 50%; }
+  .p-reset .copy { position: absolute; left: 72px; right: 72px; top: 640px; }
+  .p-reset .kicker { color: #e9e0ff; }
+  .p-reset h1 { font-size: 108px; margin-top: 16px; }
+  .p-reset ul { list-style: none; margin-top: 40px; }
+  .p-reset li { display: flex; align-items: center; gap: 22px; font-size: 40px; font-weight: 600; padding: 12px 0; }
+  .p-reset li span { margin-left: auto; font-size: 32px; color: #e9e0ff; display: flex; align-items: center; gap: 12px; }
+  .p-reset .foot { position: absolute; left: 72px; right: 72px; bottom: 56px; display: flex; justify-content: space-between; font-size: 30px; font-weight: 600; }
+
+  /* 5. doom pile: photo, scrim at the top, four basket discs */
+  .p-doom .ph { object-position: 50% 50%; }
+  .p-doom .scrim { position: absolute; left: 0; right: 0; top: 0; height: 560px; background: rgba(6, 3, 12, .72); }
+  .p-doom .copy { position: absolute; left: 72px; right: 72px; top: 160px; }
+  .p-doom h1 { font-size: 104px; }
+  .p-doom .copy p { font-size: 36px; font-weight: 600; margin-top: 20px; color: #efe9ff; }
+  .p-doom .baskets { position: absolute; left: 40px; right: 40px; bottom: 140px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .p-doom .b { aspect-ratio: 1; border-radius: 50%; background: #fff; color: var(--dark); display: grid; place-items: center; text-align: center; font: 800 32px/1.1 "Figtree", sans-serif; padding: 18px; }
+  .p-doom .b.later { background: var(--accent); color: #fff; }
+  .p-doom .foot { position: absolute; left: 0; right: 0; bottom: 0; height: 100px; background: var(--night); display: flex; align-items: center; justify-content: space-between; padding: 0 72px; font-size: 30px; font-weight: 600; }
+
+  /* 6. jar: photo, dark ink on its pale wall, cut-out tokens floating */
+  .p-jar .ph { object-position: 50% 70%; }
+  .p-jar .copy { position: absolute; left: 72px; right: 72px; top: 150px; color: var(--dark); }
+  .p-jar h1 { font-size: 100px; }
+  .p-jar .copy p { font-size: 36px; font-weight: 600; margin-top: 20px; color: #3b3352; }
+  .p-jar .tok { position: absolute; width: 230px; height: 230px; border-radius: 50%; background: #fff; color: var(--dark); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 26px; font: 800 30px/1.15 "Figtree", sans-serif; }
+  .p-jar .tok small { font: 700 24px/1 "Figtree", sans-serif; color: var(--accent); margin-bottom: 8px; }
+  .p-jar .tok.t1 { left: 60px; top: 620px; transform: rotate(-8deg); }
+  .p-jar .tok.t2 { right: 70px; top: 560px; transform: rotate(7deg); background: var(--accent); color: #fff; }
+  .p-jar .tok.t2 small { color: #e9e0ff; }
+  .p-jar .tok.t3 { left: 120px; top: 900px; transform: rotate(5deg); }
+  .p-jar .foot { position: absolute; left: 0; right: 0; bottom: 0; height: 110px; background: var(--night); display: flex; align-items: center; justify-content: space-between; padding: 0 72px; font-size: 30px; font-weight: 600; }
+
+  /* 7. done counts: type only, lilac ground */
+  .p-done { background: var(--mist); color: var(--dark); }
+  .p-done h1 { position: absolute; left: 64px; top: 230px; font-size: 250px; letter-spacing: -9px; line-height: 0.86; }
+  .p-done .sub { position: absolute; left: 72px; top: 720px; font-family: "Fraunces", serif; font-weight: 600; font-size: 72px; line-height: 1.1; letter-spacing: -1.5px; color: var(--accent); }
+  .p-done .disc { position: absolute; width: 900px; height: 900px; border-radius: 50%; background: var(--accent); right: -360px; bottom: -420px; }
+  .p-done .mascot { position: absolute; right: 60px; bottom: 120px; width: 330px; }
+  .p-done .foot { position: absolute; left: 72px; bottom: 64px; font-size: 32px; font-weight: 700; }
+  .p-done .foot span { display: block; font-weight: 600; color: #5a5175; margin-top: 8px; font-size: 28px; }
+
+  /* 8. desk: photo, the printed page lying on it */
+  .p-desk .ph { object-position: 50% 50%; filter: brightness(.55); }
+  .p-desk .copy { position: absolute; left: 72px; right: 72px; top: 110px; }
+  .p-desk h1 { font-size: 112px; }
+  .p-desk .copy p { font-size: 38px; font-weight: 600; margin-top: 20px; color: #efe9ff; }
+  .p-desk .sheet { position: absolute; width: 640px; left: 190px; top: 560px; transform: rotate(5deg); border-radius: 8px; overflow: hidden; box-shadow: 0 40px 80px rgba(0, 0, 0, .55); }
+  .p-desk .sheet img { width: 100%; display: block; }
+  .p-desk .foot { position: absolute; left: 72px; right: 72px; bottom: 50px; display: flex; justify-content: space-between; font-size: 30px; font-weight: 600; }
+
+  /* 9. zero energy list: night, type-led */
+  .p-zero .copy { position: absolute; left: 72px; right: 72px; top: 120px; }
+  .p-zero h1 { font-size: 118px; width: 860px; }
+  .p-zero ul { list-style: none; margin-top: 56px; }
+  .p-zero li { display: flex; align-items: center; gap: 26px; font-size: 48px; font-weight: 600; padding: 20px 0; }
+  .p-zero li span { margin-left: auto; font-size: 32px; color: var(--soft); display: flex; align-items: center; gap: 12px; }
+  .p-zero .orb { position: absolute; width: 420px; height: 420px; border-radius: 50%; background: var(--accent); right: -110px; bottom: -110px; }
+  .p-zero .mascot { position: absolute; right: 30px; bottom: 60px; width: 250px; }
+  .p-zero .foot { position: absolute; left: 72px; bottom: 64px; font-size: 30px; font-weight: 600; color: var(--soft); }
+  .p-zero .foot b { color: #fff; }
+
+  /* 10. reset aesthetic: white field on top, photo below */
+  .p-calm { background: #fff; color: var(--dark); }
+  .p-calm .copy { position: absolute; left: 72px; right: 72px; top: 96px; }
+  .p-calm .kicker { color: var(--accent); }
+  .p-calm h1 { font-size: 100px; margin-top: 18px; }
+  .p-calm .photo { position: absolute; left: 0; right: 0; bottom: 0; height: 900px; overflow: hidden; border-radius: 60px 60px 0 0; }
+  .p-calm .photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; }
+  .p-calm .chip { position: absolute; left: 56px; bottom: 56px; background: var(--night); color: #fff; border-radius: 999px; padding: 20px 30px; font-size: 30px; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="pin p-tired" data-slug="too-tired">
+  <img class="ph" src="../pinterest-pins/cleaning-kit/photos/overwhelm-2.jpg" alt="">
+  <div class="logo-pill"><img src="foco-logo.png" alt="FOCO"></div>
+  <div class="dome"></div>
+  <i class="sticker" style="font-size:120px;left:560px;top:740px;transform:rotate(-16deg)">🧺</i>
+  <i class="sticker" style="font-size:70px;left:470px;top:820px">✨</i>
+  <img class="mascot" src="mascot-presence.png" alt="">
+  <div class="copy">
+    <h1 class="serif">Too tired<br>to clean?</h1>
+    <p>Start with one 2-minute task. It counts. Free ADHD cleaning kit inside.</p>
+  </div>
+  <div class="foot"><span>Free printable</span><span>tryfoco.com</span></div>
+</div>
+
+<div class="pin p-ba" data-slug="before-after">
+  <div class="top"><img src="../pinterest-pins/cleaning-kit/photos/messy-4.jpg" alt=""><span class="tag">Before: the whole room at once</span></div>
+  <div class="mid">
+    <h1 class="serif">Before and after,<br>ADHD style.</h1>
+    <p>No marathon. One tiny step, then stop.</p>
+  </div>
+  <div class="bot"><img src="../pinterest-pins/cleaning-kit/photos/tidying-3.jpg" alt=""><span class="tag">After: one tiny step a day</span><span class="url">tryfoco.com</span></div>
+</div>
+
+<div class="pin p-room" data-slug="by-room">
+  <div class="head">
+    <p class="kicker">Free ADHD printable</p>
+    <h1 class="serif">Cleaning list<br>by room, step<br>by step.</h1>
+  </div>
+  <img class="mascot" src="mascot-happy.png" alt="">
+  <div class="crop"><img src="cleaning-kit/room-by-room-ink-saver.png" alt=""></div>
+  <div class="foot"><span>6 rooms, first step highlighted</span><span>tryfoco.com</span></div>
+</div>
+
+<div class="pin p-reset" data-slug="weekly-reset">
+  <div class="circ"><img src="../pinterest-pins/cleaning-kit/photos/vacuum-4.jpg" alt=""></div>
+  <div class="logo-pill"><img src="foco-logo.png" alt="FOCO"></div>
+  <div class="copy">
+    <p class="kicker">Weekly reset for ADHD brains</p>
+    <h1 class="serif">The 20-minute<br>reset.</h1>
+    <ul id="resetList"></ul>
+  </div>
+  <div class="foot"><span>Free printable kit</span><span>tryfoco.com</span></div>
+</div>
+
+<div class="pin p-doom" data-slug="doom-pile">
+  <img class="ph" src="../pinterest-pins/cleaning-kit/photos/messy-2.jpg" alt="">
+  <div class="scrim"></div>
+  <div class="logo-pill"><img src="foco-logo.png" alt="FOCO"></div>
+  <div class="copy">
+    <h1 class="serif">Sort a doom pile<br>in 15 minutes.</h1>
+    <p>Four baskets. One question per item.</p>
+  </div>
+  <div class="baskets"><div class="b"><span><i class="em" style="font-size:52px">🗑️</i><br>Trash</span></div><div class="b"><span><i class="em" style="font-size:52px">🏠</i><br>Lives elsewhere</span></div><div class="b"><span><i class="em" style="font-size:52px">📍</i><br>Stays here</span></div><div class="b later"><span><i class="em" style="font-size:52px">📦</i><br>Decide later</span></div></div>
+  <div class="foot"><span>Free ADHD printable</span><span>tryfoco.com</span></div>
+</div>
+
+<div class="pin p-jar" data-slug="cleaning-jar">
+  <img class="ph" src="../pinterest-pins/cleaning-kit/photos/jar-4.jpg" alt="">
+  <div class="copy">
+    <h1 class="serif">Can't decide<br>what to clean?</h1>
+    <p>Put tiny tasks in a jar. Pull one. Do only that.</p>
+  </div>
+  <div class="tok t1"><i class="em" style="font-size:44px;margin-bottom:6px">🧽</i><small>3 min</small>Wipe one counter</div>
+  <div class="tok t2"><i class="em" style="font-size:44px;margin-bottom:6px">🕺</i><small>3 min</small>Dance break, one song</div>
+  <div class="tok t3"><i class="em" style="font-size:44px;margin-bottom:6px">🗑️</i><small>5 min</small>10 things in the bin</div>
+  <div class="foot"><span>16 free cleaning cards</span><span>tryfoco.com</span></div>
+</div>
+
+<div class="pin p-done" data-slug="done-counts">
+  <div class="disc"></div>
+  <img class="mascot" src="mascot-cheer.png" alt="">
+  <i class="sticker" style="font-size:150px;left:620px;top:120px;transform:rotate(-20deg)">🧹</i>
+  <i class="sticker" style="font-size:110px;left:760px;top:330px;transform:rotate(10deg)">🪣</i>
+  <i class="sticker" style="font-size:80px;left:520px;top:900px">✨</i>
+  <h1 class="serif">Done<br>counts.</h1>
+  <p class="sub">Half counts.<br>Starting counts.</p>
+  <p class="foot">The ADHD cleaning kit<span>Free printable at tryfoco.com</span></p>
+</div>
+
+<div class="pin p-desk" data-slug="print-it">
+  <img class="ph" src="../pinterest-pins/cleaning-kit/photos/desk-2.jpg" alt="">
+  <div class="copy">
+    <h1 class="serif">Clean by energy,<br>not by the day.</h1>
+    <p>Print it. Check what you have. Pick one task.</p>
+  </div>
+  <div class="sheet"><img src="cleaning-kit/energy-menu.png" alt=""></div>
+  <div class="foot"><span>Free ADHD printable</span><span>tryfoco.com</span></div>
+</div>
+
+<div class="pin p-zero" data-slug="zero-energy">
+  <div class="orb"></div>
+  <img class="mascot" src="mascot-happy.png" alt="">
+  <div class="copy">
+    <h1 class="serif">Zero energy?<br>These still<br>count.</h1>
+    <ul id="zeroList"></ul>
+  </div>
+  <p class="foot"><b>Free ADHD cleaning kit</b> at tryfoco.com</p>
+</div>
+
+<div class="pin p-calm" data-slug="cleaning-reset">
+  <i class="sticker" style="font-size:130px;left:780px;top:90px;transform:rotate(14deg)">🧽</i>
+  <i class="sticker" style="font-size:80px;left:700px;top:250px">✨</i>
+  <div class="copy">
+    <p class="kicker">Cleaning reset, ADHD edition</p>
+    <h1 class="serif">20 minutes.<br>Then rest.<br>Really.</h1>
+  </div>
+  <div class="photo"><img src="../pinterest-pins/cleaning-kit/photos/calm-1.jpg" alt=""></div>
+  <div class="chip">Free printable kit · tryfoco.com</div>
+</div>
+
+<script>
+  const ring = (size, stroke, fill, track, arc) => {
+    const r = (size - stroke) / 2, c = 2 * Math.PI * r;
+    return `<svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}" style="transform:rotate(-90deg);flex-shrink:0">
+      <circle cx="${size / 2}" cy="${size / 2}" r="${r}" fill="none" stroke="${track}" stroke-width="${stroke}"/>
+      <circle cx="${size / 2}" cy="${size / 2}" r="${r}" fill="none" stroke="${arc}" stroke-width="${stroke}" stroke-linecap="round" stroke-dasharray="${c * fill} ${c}"/></svg>`;
+  };
+  const list = (items, track, arc) => items.map(([t, m, e]) => `<li><i class="em" style="font-size:46px;width:52px;text-align:center">${e}</i>${t}<span>${m} min ${ring(34, 6, m / 10, track, arc)}</span></li>`).join('');
+  document.getElementById('resetList').innerHTML = list([['Trash out', 3, '🗑️'], ['Dishes in the sink', 5, '🍽️'], ['Clothes in the basket', 3, '🧺'], ['Clear one surface', 5, '🧽'], ['Vacuum the middle', 4, '🧹']], 'rgba(255,255,255,.25)', '#fff');
+  document.getElementById('zeroList').innerHTML = list([['Dishes into the sink', 2, '🍽️'], ['One bag of trash out', 3, '🗑️'], ['Wipe the bathroom sink', 2, '🧼'], ['Throw away 10 things', 5, '🛍️'], ['Clear the bed to sleep', 5, '🛏️'], ['Open a window', 1, '🪟']], '#2a2140', '#c4b5fd');
+</script>
+</body>
+</html>

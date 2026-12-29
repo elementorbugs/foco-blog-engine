@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FOCO hero sample: the light in the fog</title>
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:Geist;src:url(assets/geist.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Fredoka;src:url(assets/fredoka-logo.woff) format("woff");font-weight:600;font-display:swap}
+:root{--violet:#7C3AED;--lilac:#A78BFA;--muted:#B8B0CC;--orange:#FF9A3C;--ease:cubic-bezier(.22,1,.36,1)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#040208;color:#fff;font-family:Geist,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+
+.hero{position:relative;min-height:max(100svh,860px);overflow:hidden;isolation:isolate;display:flex;flex-direction:column;align-items:center}
+
+/* ---------- the scene ---------- */
+.scene{position:absolute;inset:0;z-index:-1;overflow:hidden;background:radial-gradient(120% 80% at 50% 100%,#14082a 0%,#08040f 55%,#040208 100%)}
+/* fog: big soft clouds drifting, thick at the edges, thinning toward FOCO */
+.fog{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;will-change:transform}
+.f1{width:70vw;height:46vh;left:-22vw;top:8vh;background:#2a1650;animation:drift 38s ease-in-out infinite alternate}
+.f2{width:64vw;height:50vh;right:-20vw;top:2vh;background:#24124a;animation:drift 44s ease-in-out infinite alternate-reverse}
+.f3{width:80vw;height:40vh;left:-30vw;bottom:-6vh;background:#1e0f3d;opacity:.7;animation:drift 50s ease-in-out infinite alternate}
+.f4{width:78vw;height:42vh;right:-30vw;bottom:-8vh;background:#22104a;opacity:.7;animation:drift 46s ease-in-out infinite alternate-reverse}
+.f5{width:50vw;height:30vh;left:25vw;top:-12vh;background:#1b0d36;opacity:.6;animation:drift 60s ease-in-out infinite alternate}
+.f6{width:36vw;height:24vh;left:-6vw;top:52vh;background:#3a1f6e;opacity:.32;animation:drift 34s ease-in-out infinite alternate-reverse}
+.f7{width:34vw;height:22vh;right:-4vw;top:46vh;background:#3a1f6e;opacity:.3;animation:drift 40s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate3d(-3vw,0,0) scale(1)}to{transform:translate3d(4vw,-2vh,0) scale(1.08)}}
+
+/* FOCO's light: a clearing in the fog, rays rising, a pool on the ground */
+.clearing{position:absolute;left:50%;bottom:4vh;width:min(1100px,130vw);height:min(1100px,130vw);transform:translateX(-50%);border-radius:50%;
+  background:radial-gradient(closest-side,rgba(167,139,250,.42) 0%,rgba(124,58,237,.30) 22%,rgba(91,33,182,.16) 46%,rgba(40,16,80,.06) 70%,transparent 100%);
+  animation:breathe 7s ease-in-out infinite}
+.rays{position:absolute;left:50%;bottom:22vh;width:900px;height:900px;transform:translateX(-50%);opacity:.55;
+  background:conic-gradient(from 180deg at 50% 100%,transparent 0deg,rgba(196,181,253,.10) 8deg,transparent 14deg,transparent 26deg,rgba(196,181,253,.07) 32deg,transparent 38deg,transparent 322deg,rgba(196,181,253,.07) 328deg,transparent 334deg,transparent 346deg,rgba(196,181,253,.10) 352deg,transparent 360deg);
+  -webkit-mask-image:radial-gradient(closest-side at 50% 100%,#000 10%,transparent 100%);mask-image:radial-gradient(closest-side at 50% 100%,#000 10%,transparent 100%);
+  filter:blur(6px);animation:breathe 9s ease-in-out infinite}
+@keyframes breathe{0%,100%{opacity:.85}50%{opacity:1}}
+
+/* the ground and the one lit step in front of FOCO */
+.ground{position:absolute;left:0;right:0;bottom:0;height:34vh;background:linear-gradient(180deg,transparent,rgba(4,2,8,.65) 70%,#040208)}
+.steps{position:absolute;left:50%;bottom:0;width:0;height:0}
+.stone{position:absolute;left:0;border-radius:50%;transform:translateX(-50%);background:radial-gradient(closest-side,#2b1a4d,#140b26 70%,transparent 100%)}
+.stone.s1{bottom:15vh;width:150px;height:30px;background:radial-gradient(closest-side,#f3ecff 0%,#c4b5fd 30%,#7C3AED 62%,rgba(124,58,237,0) 100%);box-shadow:0 0 60px 10px rgba(124,58,237,.55);animation:lit 3.4s ease-in-out infinite}
+.stone.s2{bottom:8.5vh;width:210px;height:40px;opacity:.75}
+.stone.s3{bottom:1.5vh;width:290px;height:52px;opacity:.55}
+@keyframes lit{0%,100%{box-shadow:0 0 50px 8px rgba(124,58,237,.45)}50%{box-shadow:0 0 80px 16px rgba(124,58,237,.7)}}
+
+/* FOCO, the light source */
+.foco{position:absolute;left:50%;bottom:16.5vh;width:min(230px,44vw);transform:translateX(-50%);filter:drop-shadow(0 0 40px rgba(167,139,250,.65)) drop-shadow(0 30px 60px rgba(124,58,237,.5));animation:float 5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,-10px)}}
+
+/* dust in the light + film grain + edge vignette */
+.dust{position:absolute;inset:0;background-image:radial-gradient(1.4px 1.4px at 46% 58%,#e9e3ff 50%,transparent 51%),radial-gradient(1px 1px at 53% 52%,#c4b5fd 50%,transparent 51%),radial-gradient(1.2px 1.2px at 49% 47%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 56% 63%,#c4b5fd 50%,transparent 51%),radial-gradient(1.3px 1.3px at 43% 66%,#e9e3ff 50%,transparent 51%),radial-gradient(1px 1px at 58% 44%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 41% 52%,#c4b5fd 50%,transparent 51%);opacity:.7;animation:rise 14s linear infinite}
+@keyframes rise{from{transform:translateY(0)}to{transform:translateY(-40px)}}
+.grain{position:absolute;inset:-50%;opacity:.09;mix-blend-mode:overlay;pointer-events:none;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.vignette{position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 45%,transparent 55%,rgba(0,0,0,.75) 100%)}
+
+/* ---------- nav ---------- */
+.nav{position:relative;z-index:5;width:min(1200px,calc(100% - 32px));margin-top:22px;display:flex;align-items:center;justify-content:space-between;padding:10px 10px 10px 22px;border-radius:99px;background:rgba(14,8,28,.55);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:inset 0 0 0 1px rgba(167,139,250,.16)}
+.brand{display:flex;align-items:center;gap:8px;font-family:Fredoka;font-weight:600;font-size:24px}
+.brand img{width:34px}
+.links{display:flex;gap:30px;font-size:15px;color:#d9d2ec}
+.links a:hover{color:#fff}
+.try{background:#fff;color:#0a0410;font-weight:500;font-size:15px;padding:12px 22px;border-radius:99px}
+
+/* ---------- copy ---------- */
+.copy{position:relative;z-index:4;text-align:center;margin-top:clamp(48px,9vh,96px);padding:0 20px}
+h1{font-weight:500;font-size:clamp(62px,9.2vw,150px);line-height:.92;letter-spacing:-.055em;text-shadow:0 10px 60px rgba(4,2,8,.8)}
+h1 span{display:block}
+h1 span:last-child{background:linear-gradient(180deg,#fff 30%,#c4b5fd);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{margin:26px auto 0;max-width:600px;font-size:clamp(17px,1.5vw,21px);line-height:1.5;color:#d9d2ec}
+.badges{display:flex;gap:12px;justify-content:center;margin-top:34px;flex-wrap:wrap}
+.badges a{display:block;transition:transform .4s var(--ease)}
+.badges a:hover{transform:translateY(-3px)}
+.badges img{height:54px;width:auto;display:block}
+.proof{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:22px;font-size:15px;color:var(--muted)}
+.proof b{color:#fff;font-size:20px;font-weight:500;letter-spacing:-.01em}
+.stars{color:var(--orange);letter-spacing:2px;font-size:17px}
+
+/* entrance */
+.copy>*{opacity:0;transform:translateY(18px);animation:in 1.2s var(--ease) forwards}
+.copy>:nth-child(2){animation-delay:.12s}.copy>:nth-child(3){animation-delay:.24s}.copy>:nth-child(4){animation-delay:.36s}
+.foco{opacity:0;animation:appear 1.8s .5s var(--ease) forwards,float 5s 2.3s ease-in-out infinite}
+@keyframes in{to{opacity:1;transform:none}}
+@keyframes appear{from{opacity:0;transform:translate(-50%,30px) scale(.9)}to{opacity:1;transform:translate(-50%,0)}}
+
+@media (max-width:860px){.links{display:none}}
+@media (max-width:600px){
+  .hero{min-height:max(100svh,780px)}
+  .badges img{height:46px}
+  .foco{bottom:15vh}
+  .stone.s1{bottom:13.5vh;width:120px}
+  .rays{width:600px;height:600px;bottom:20vh}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.copy>*,.foco{opacity:1;transform:translateX(-50%)}.copy>*{transform:none}}
+
+/* ---- v2: stage under the copy + textured mist ---- */
+.hero{justify-content:flex-start}
+.stage{position:relative;z-index:3;flex:1 0 auto;width:100%;min-height:clamp(330px,40vh,460px);margin-top:10px}
+.stage .clearing{bottom:-30%;width:min(1100px,140vw);height:min(1100px,140vw)}
+.stage .rays{bottom:110px}
+.stage .foco{bottom:120px;width:min(210px,42vw)}
+.stage .steps{bottom:0}
+.stone.s1{bottom:104px}
+.stone.s2{bottom:54px}
+.stone.s3{bottom:6px}
+/* the fog itself: fractal noise turned into soft violet cloud, drifting */
+.mist{position:absolute;inset:-20%;pointer-events:none;background-repeat:repeat;will-change:transform}
+.mist.m1{opacity:.55;background-size:900px 900px;animation:mist 90s linear infinite;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='900' height='900'><filter id='f' x='0' y='0'><feTurbulence type='fractalNoise' baseFrequency='.0035' numOctaves='5' seed='7' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .42  0 0 0 0 .3  0 0 0 0 .78  0 0 0 1.6 -.55'/></filter><rect width='100%' height='100%' filter='url(%23f)'/></svg>");
+  -webkit-mask-image:radial-gradient(60% 55% at 50% 72%,transparent 18%,#000 62%);mask-image:radial-gradient(60% 55% at 50% 72%,transparent 18%,#000 62%)}
+.mist.m2{opacity:.4;background-size:1300px 1300px;animation:mist 130s linear infinite reverse;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1300' height='1300'><filter id='f' x='0' y='0'><feTurbulence type='fractalNoise' baseFrequency='.0022' numOctaves='4' seed='19' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .32  0 0 0 0 .2  0 0 0 0 .62  0 0 0 1.8 -.7'/></filter><rect width='100%' height='100%' filter='url(%23f)'/></svg>");
+  -webkit-mask-image:linear-gradient(180deg,#000,transparent 30%,transparent 62%,#000);mask-image:linear-gradient(180deg,#000,transparent 30%,transparent 62%,#000)}
+@keyframes mist{from{transform:translate3d(0,0,0)}to{transform:translate3d(-900px,-120px,0)}}
+.fog{opacity:.42}
+.scene{background:radial-gradient(90% 60% at 50% 88%,#1a0b36 0%,#0a0514 55%,#040208 100%)}
+.stone.s2{background:radial-gradient(closest-side,#3b2668,#1a0f33 70%,transparent 100%);opacity:.9}
+.stone.s3{background:radial-gradient(closest-side,#2e1d52,#140b26 70%,transparent 100%);opacity:.75}
+@media (max-width:600px){
+  .stage{min-height:340px}
+  .stage .foco{bottom:108px;width:170px}
+  .stone.s1{bottom:94px;width:120px}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="scene" aria-hidden="true">
+    <div class="fog f5"></div><div class="fog f1"></div><div class="fog f2"></div>
+    <div class="mist m1"></div>
+    <div class="fog f6"></div><div class="fog f7"></div>
+    <div class="ground"></div>
+    <div class="fog f3"></div><div class="fog f4"></div>
+    <div class="mist m2"></div>
+    <div class="dust"></div>
+    <div class="vignette"></div>
+    <div class="grain"></div>
+  </div>
+
+  <nav class="nav">
+    <a class="brand" href="#"><img src="assets/m-presence.png" alt="">FOCO</a>
+    <div class="links"><a href="#">How it works</a><a href="#">Sounds</a><a href="#">Plans</a><a href="#">FAQ</a></div>
+    <a class="try" href="https://apps.apple.com/us/app/foco-adhd-task-planner/id6762489184">Try for free</a>
+  </nav>
+
+  <div class="copy">
+    <h1><span>From stuck.</span><span>To done.</span></h1>
+    <p class="sub">The ADHD task paralysis app that turns what you're avoiding into one tiny first step.</p>
+    <div class="badges">
+      <a href="https://apps.apple.com/us/app/foco-adhd-task-planner/id6762489184"><img src="assets/badge-app-store.svg" alt="Download on the App Store"></a>
+      <a href="https://play.google.com/store/apps/details?id=com.adiben.foco"><img src="assets/badge-google-play.png" alt="Get it on Google Play"></a>
+    </div>
+    <p class="proof"><b>4.8</b><span class="stars" aria-hidden="true">★★★★★</span><span>on the App Store</span></p>
+  </div>
+  <div class="stage" aria-hidden="false">
+    <div class="clearing"></div><div class="rays"></div>
+    <div class="steps"><div class="stone s3"></div><div class="stone s2"></div><div class="stone s1"></div></div>
+    <img class="foco" src="assets/m-presence.png" alt="FOCO, the companion, glowing in the fog">
+  </div>
+</header>
+</body>
+</html>

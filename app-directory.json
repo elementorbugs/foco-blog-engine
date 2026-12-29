@@ -157,10 +157,193 @@
     "trevor-ai": {
       "name": "Trevor AI",
       "icon": "https://www.tryfoco.com/wp-content/uploads/2026/10/app-icon-trevor-ai.png"
+    },
+    "brain-fm": {
+      "name": "Brain.fm",
+      "icon": "https://www.tryfoco.com/wp-content/uploads/2026/10/app-icon-brain-fm-1.png",
+      "appStoreId": 1110684238
+    },
+    "brainrot": {
+      "name": "Brainrot",
+      "icon": "https://www.tryfoco.com/wp-content/uploads/2026/10/app-icon-brainrot-1.png",
+      "appStoreId": 6744338972
+    },
+    "endel": {
+      "name": "Endel",
+      "icon": "https://www.tryfoco.com/wp-content/uploads/2026/10/app-icon-endel-1.png",
+      "appStoreId": 1346247457
+    },
+    "fabulous": {
+      "name": "Fabulous",
+      "icon": "https://www.tryfoco.com/wp-content/uploads/2026/10/app-icon-fabulous-1.png",
+      "appStoreId": 1203637303
+    },
+    "focusmate": {
+      "name": "Focusmate",
+      "icon": "https://www.tryfoco.com/wp-content/uploads/2026/10/app-icon-focusmate.png"
+    },
+    "screenzen": {
+      "name": "ScreenZen",
+      "icon": "https://www.tryfoco.com/wp-content/uploads/2026/10/app-icon-screenzen.png"
+    },
+    "one-sec": {
+      "name": "one sec",
+      "icon": "https://www.tryfoco.com/wp-content/uploads/2026/10/app-icon-one-sec.png"
+    },
+    "freedom": {
+      "name": "Freedom",
+      "icon": "https://www.tryfoco.com/wp-content/uploads/2026/10/app-icon-freedom.png"
+    },
+    "focus-friend": {
+      "name": "Focus Friend",
+      "icon": "https://www.tryfoco.com/wp-content/uploads/2026/10/app-icon-focus-friend.png"
+    },
+    "bloom": {
+      "name": "Bloom",
+      "icon": "https://www.tryfoco.com/wp-content/uploads/2026/10/app-icon-bloom.png"
+    },
+    "lofi-town": {
+      "name": "Lofi Town",
+      "icon": "https://www.tryfoco.com/wp-content/uploads/2026/10/app-icon-lofi-town.png"
+    },
+    "chillio": {
+      "name": "Chillio",
+      "icon": "https://www.tryfoco.com/wp-content/uploads/2026/11/app-icon-chillio-1.png",
+      "appStoreId": 6748603301
+    },
+    "wisey": {
+      "name": "Wisey",
+      "icon": "https://www.tryfoco.com/wp-content/uploads/2026/11/app-icon-wisey-1.png",
+      "appStoreId": 6747447673
+    },
+    "liven": {
+      "name": "Liven",
+      "icon": "https://www.tryfoco.com/wp-content/uploads/2026/11/app-icon-liven-1.png",
+      "appStoreId": 6450840109
+    },
+    "bepresent": {
+      "name": "BePresent",
+      "icon": "https://www.tryfoco.com/wp-content/uploads/2026/11/app-icon-bepresent-1.png",
+      "appStoreId": 1644737181
+    },
+    "clarify": {
+      "name": "Clarify",
+      "icon": "https://www.tryfoco.com/wp-content/uploads/2026/11/app-icon-clarify-1.png",
+      "appStoreId": 1670958524
+    },
+    "griply": {
+      "name": "Griply",
+      "icon": "https://www.tryfoco.com/wp-content/uploads/2026/12/app-icon-griply-1.png",
+      "appStoreId": 6776367563
     }
   },
   "autoCategory": "see AUTO_RULES in rebuild-app-directory.js: slug words vs/versus/comparison -> compare, alternative(s) -> alternatives, ends in review -> reviews; then the same on the title",
   "cards": [
+    {
+      "slug": "habitica-review",
+      "title": "Habitica Review: Is It Good for ADHD?",
+      "desc": "Free habit RPG: how it works, dying, gems, ADHD setup tips, 157 reviews.",
+      "cat": "reviews"
+    },
+    {
+      "slug": "clarify-app-review",
+      "title": "Clarify App Review: Is It Good for ADHD?",
+      "desc": "Fabulous focus app: no free tier, real prices, how to cancel, 250 reviews.",
+      "cat": "reviews"
+    },
+    {
+      "slug": "bepresent-app-review",
+      "title": "BePresent App Review: Is It Worth It?",
+      "desc": "Gamified app blocker: real prices, privacy, how to turn it off, 500 reviews.",
+      "cat": "reviews"
+    },
+    {
+      "slug": "liven-app-review",
+      "title": "Liven App Review: Is It Legit?",
+      "desc": "AI life coach: real prices, the quiz, how to cancel, 500 reviews.",
+      "cat": "reviews"
+    },
+    {
+      "slug": "tiimo-app-review",
+      "title": "Tiimo App Review: Is It Worth It for ADHD?",
+      "desc": "Visual ADHD planner: free vs Pro, trial rules, 250 reviews.",
+      "cat": "reviews"
+    },
+    {
+      "slug": "structured-app-review",
+      "title": "Structured App Review: Is It Worth It for ADHD?",
+      "desc": "Visual timeline planner: free vs Pro, prices, ADHD fit.",
+      "cat": "reviews"
+    },
+    {
+      "slug": "wisey-app-review",
+      "title": "Wisey App Review: Is It Legit or a Scam?",
+      "desc": "ADHD-quiz courses app: real prices, renewals, cancelling.",
+      "cat": "reviews"
+    },
+    {
+      "slug": "chillio-app-review",
+      "title": "Chillio App Review: Is It Legit for ADHD?",
+      "desc": "Cat habit planner: real prices, add-ons, cancelling.",
+      "cat": "reviews"
+    },
+    {
+      "slug": "lofi-town-review",
+      "title": "Lofi Town Review: Is the Cozy Study Game Worth It?",
+      "desc": "A free multiplayer study game with a timer and lofi radio: supporter prices, no app yet, and whether the game distracts.",
+      "cat": "reviews",
+      "apps": [
+        "lofi-town"
+      ]
+    },
+    {
+      "slug": "bloom-app-blocker-review",
+      "title": "Bloom App Blocker Review: Is the $39 Card Worth It?",
+      "desc": "A $39 steel NFC card that locks your apps: Card vs Pod, losing the card, and Bloom vs Brick.",
+      "cat": "reviews",
+      "apps": [
+        "bloom"
+      ]
+    },
+    {
+      "slug": "screenzen-review",
+      "title": "ScreenZen Review: Is the Free App Blocker Worth It?",
+      "desc": "The free app blocker with a pause before every open: is it safe, the $49 Halo device, and ScreenZen vs Opal.",
+      "cat": "reviews",
+      "apps": [
+        "screenzen"
+      ]
+    },
+    {
+      "slug": "focusmate-review",
+      "title": "Focusmate Review: Is It Worth It for ADHD?",
+      "desc": "Virtual body doubling by video: free sessions, Plus price, the camera rule, and a free no-camera room.",
+      "cat": "reviews"
+    },
+    {
+      "slug": "fabulous-app-review",
+      "title": "Fabulous App Review: Is It Worth It for ADHD?",
+      "desc": "A routine and habit coach: free vs Premium, is it legit, how to cancel, and simpler alternatives.",
+      "cat": "reviews"
+    },
+    {
+      "slug": "endel-app-review",
+      "title": "Endel App Review: Is Endel Worth It for ADHD?",
+      "desc": "AI soundscapes for focus and sleep: free edition, Premium vs lifetime price, and the 852 Hz ADHD claim.",
+      "cat": "reviews"
+    },
+    {
+      "slug": "brainrot-app-review",
+      "title": "Brainrot App Review: Is It Free, and Does It Work?",
+      "desc": "An iPhone blocker with a cartoon brain: price, what 500 recent reviews say, and free alternatives.",
+      "cat": "reviews"
+    },
+    {
+      "slug": "brain-fm-review",
+      "title": "Brain.fm Review: Is It Worth $99.99 for ADHD?",
+      "desc": "Focus music with an ADHD setting: price, free trial, what the study found, and free alternatives.",
+      "cat": "reviews"
+    },
     {
       "slug": "routineflow-review",
       "title": "RoutineFlow Review: Is the ADHD Routine App Worth It?",
@@ -243,6 +426,12 @@
       "slug": "opal-app-review",
       "title": "Opal App Review: Is It Worth $99.99 a Year for ADHD?",
       "desc": "Short answer: Opal is a screen time app that blocks the apps and sites you choose on a...",
+      "cat": "reviews"
+    },
+    {
+      "slug": "griply-review",
+      "title": "Griply Review: Is It Good for ADHD?",
+      "desc": "Griply is a daily planner that ties your tasks and habits to bigger goals, and it holds 4.7...",
       "cat": "reviews"
     },
     {
@@ -363,6 +552,22 @@
       "title": "AI Task Breakdown",
       "desc": "How AI shrinks a task you're dreading into first steps.",
       "cat": "paralysis"
+    },
+    {
+      "slug": "best-app-blocker-apps",
+      "title": "Best App Blocker Apps for ADHD : 8 Picks Compared",
+      "desc": "ScreenZen, Opal, Brick, one sec, Freedom and more: which app blocker fits how you get pulled in.",
+      "cat": "focus",
+      "apps": [
+        "screenzen",
+        "opal",
+        "brick",
+        "one-sec",
+        "freedom",
+        "brainrot",
+        "forest",
+        "focus-friend"
+      ]
     },
     {
       "slug": "best-adhd-planner",

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FOCO hero sample: liftoff</title>
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:Geist;src:url(assets/geist.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Fredoka;src:url(assets/fredoka-logo.woff) format("woff");font-weight:600;font-display:swap}
+:root{--violet:#7C3AED;--lilac:#A78BFA;--muted:#C9C1DC;--orange:#FF9A3C;--ease:cubic-bezier(.22,1,.36,1)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#040208;color:#fff;font-family:Geist,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.hero{position:relative;min-height:max(100svh,820px);overflow:hidden;isolation:isolate;display:flex;flex-direction:column;align-items:center}
+/* the real moment: someone at the desk, not starting. Graded into FOCO's night */
+.bg{position:absolute;inset:0;z-index:-2}
+.bg video{width:100%;height:100%;object-fit:cover;object-position:50% 60%;filter:contrast(1.1) brightness(.78) saturate(.9)}
+.grade{position:absolute;inset:0;z-index:-1;background:
+    linear-gradient(180deg,rgba(4,2,8,.82) 0%,rgba(4,2,8,.55) 30%,rgba(4,2,8,.15) 58%,rgba(4,2,8,.35) 82%,#040208 100%),
+    radial-gradient(70% 45% at 50% 34%,rgba(4,2,8,.55),transparent 75%)}
+.tint{position:absolute;inset:0;z-index:-1;background:#5b21b6;mix-blend-mode:color;opacity:.5}
+.nav{position:relative;z-index:5;width:min(1200px,calc(100% - 32px));margin-top:22px;display:flex;align-items:center;justify-content:space-between;padding:10px 10px 10px 22px;border-radius:99px;background:rgba(14,8,28,.5);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:inset 0 0 0 1px rgba(167,139,250,.16)}
+.brand{display:flex;align-items:center;gap:8px;font-family:Fredoka;font-weight:600;font-size:24px}
+.brand img{width:34px}
+.links{display:flex;gap:30px;font-size:15px;color:#e4def2}
+.try{background:#fff;color:#0a0410;font-weight:500;font-size:15px;padding:12px 22px;border-radius:99px}
+.copy{text-align:center;margin-top:clamp(70px,14vh,150px);padding:0 20px}
+h1{font-weight:600;font-size:clamp(64px,9.6vw,156px);line-height:.92;letter-spacing:-.055em;text-shadow:0 8px 50px rgba(0,0,0,.6)}
+h1 span{display:block}
+.sub{margin:26px auto 0;max-width:600px;font-size:clamp(17px,1.5vw,21px);line-height:1.5;color:var(--muted)}
+.badges{display:flex;gap:12px;justify-content:center;margin-top:34px;flex-wrap:wrap}
+.badges img{height:54px;display:block;transition:transform .4s var(--ease)}
+.badges a:hover img{transform:translateY(-3px)}
+.proof{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:22px;font-size:15px;color:var(--muted)}
+.proof b{color:#fff;font-size:20px;font-weight:500}
+.stars{color:var(--orange);letter-spacing:2px}
+/* FOCO arrives in the scene: the one bright thing in the room */
+.foco{position:absolute;right:max(6vw,calc(50% - 640px));bottom:9vh;width:min(190px,30vw);filter:drop-shadow(0 0 36px rgba(167,139,250,.7)) drop-shadow(0 24px 50px rgba(124,58,237,.55));animation:float 5s ease-in-out infinite}
+.say{position:absolute;right:calc(max(6vw,calc(50% - 640px)) + min(150px,24vw));bottom:calc(9vh + 170px);padding:12px 16px;border-radius:18px 18px 4px 18px;background:rgba(16,8,34,.72);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:inset 0 0 0 1px rgba(167,139,250,.35);font-size:15px;line-height:1.35;max-width:240px}
+.say small{display:block;color:var(--lilac);font-size:12px;margin-bottom:4px;letter-spacing:.04em}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.copy>*,.foco,.say{opacity:0;animation:in 1.2s var(--ease) forwards}
+.copy>:nth-child(2){animation-delay:.12s}.copy>:nth-child(3){animation-delay:.24s}.copy>:nth-child(4){animation-delay:.36s}
+.foco{animation:in 1.4s .7s var(--ease) forwards,float 5s 2.1s ease-in-out infinite}
+.say{animation-delay:1.4s}
+@keyframes in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media (max-width:860px){.links{display:none}}
+@media (max-width:600px){.badges img{height:46px}.foco{right:16px;bottom:5vh;width:120px}.say{right:110px;bottom:calc(5vh + 100px);font-size:14px;max-width:190px}.bg video{object-position:65% 40%}}
+
+.next{position:absolute;left:50%;bottom:7vh;transform:translateX(-50%);display:flex;align-items:center;gap:14px;padding:10px 10px 10px 12px;border-radius:99px;background:rgba(14,8,28,.62);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:inset 0 0 0 1px rgba(167,139,250,.3),0 20px 60px rgba(0,0,0,.5);opacity:0;animation:in2 1.2s 1.3s var(--ease) forwards}
+.next img{width:44px;height:44px;filter:drop-shadow(0 0 14px rgba(167,139,250,.8))}
+.next small{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--lilac)}
+.next b{font-size:17px;font-weight:500}
+.next .go{margin-left:10px;background:var(--violet);padding:11px 20px;border-radius:99px;font-size:15px;font-weight:500;box-shadow:0 8px 24px rgba(124,58,237,.5)}
+@keyframes in2{from{opacity:0;transform:translate(-50%,18px)}to{opacity:1;transform:translateX(-50%)}}
+@media (max-width:600px){.next{bottom:4vh;gap:10px}.next b{font-size:15px}.next .go{padding:9px 14px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="bg" aria-hidden="true"><video src="assets/launch.mp4" poster="assets/launch.jpg" autoplay muted loop playsinline></video></div>
+  <div class="tint" aria-hidden="true"></div>
+  <div class="grade" aria-hidden="true"></div>
+  <nav class="nav">
+    <a class="brand" href="#"><img src="assets/m-presence.png" alt="">FOCO</a>
+    <div class="links"><a href="#">How it works</a><a href="#">Sounds</a><a href="#">Plans</a><a href="#">FAQ</a></div>
+    <a class="try" href="https://apps.apple.com/us/app/foco-adhd-task-planner/id6762489184">Try for free</a>
+  </nav>
+  <div class="copy">
+    <h1><span>From stuck.</span><span>To done.</span></h1>
+    <p class="sub">The ADHD task paralysis app that turns what you're avoiding into one tiny first step.</p>
+    <div class="badges">
+      <a href="https://apps.apple.com/us/app/foco-adhd-task-planner/id6762489184"><img src="assets/badge-app-store.svg" alt="Download on the App Store"></a>
+      <a href="https://play.google.com/store/apps/details?id=com.adiben.foco"><img src="assets/badge-google-play.png" alt="Get it on Google Play"></a>
+    </div>
+    <p class="proof"><b>4.8</b><span class="stars" aria-hidden="true">★★★★★</span><span>on the App Store</span></p>
+  </div>
+  <div class="next">
+    <img src="assets/m-presence.png" alt="">
+    <div><small>T-minus 2 min · Step 1 of 5</small><b>Open your email</b></div>
+    <span class="go">Start</span>
+  </div>
+</header>
+</body>
+</html>

@@ -1,0 +1,9 @@
+[{ "name": "lofi-town-review-showcase", "app": "Lofi Town", "icon": "lt-icon.png", "line": "A cozy pixel-art browser game where you study next to other players' bunnies", "accent": "#A3B14B", "accent2": "#7C5E52",
+   "chips": ["Free to start, no download", "Pomodoro timer and lofi radio", "Text chat, no camera"],
+   "web": { "img": "lt-hero.png", "url": "lofi.town" } },
+ { "name": "lofi-town-focus-tools", "app": "Focus tools", "icon": "lt-icon.png", "line": "A 25:00 timer, a short to-do list and curated lofi radio, beside the game", "accent": "#7C5E52", "accent2": "#A3B14B",
+   "chips": ["Pomodoro or custom length", "Tick tasks off as you go", "Earn rewards by focusing"],
+   "web": { "img": "lt-tools.png", "url": "lofi.town" } },
+ { "name": "lofi-town-supporter-tiers", "app": "Supporter", "icon": "lt-icon.png", "line": "Free, Cozy at $2.99 a month or Cozier at $9.99 a month: extras are mostly cosmetic", "accent": "#D97706", "accent2": "#7C3AED",
+   "chips": ["Focus Bonus +20% or +30%", "AFK Fishing on Cozier", "More outfits and burrows"],
+   "web": { "img": "lt-supporter-wide.png", "url": "lofi.town/supporter" } }]

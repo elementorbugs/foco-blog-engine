@@ -1,0 +1,23 @@
+{
+  "platform": "youtube",
+  "url": "https://www.youtube.com/watch?v=eqdyD4j2yTs",
+  "id": "eqdyD4j2yTs",
+  "author": "@jaxonpoulton",
+  "caption": "I Built an App in 48 Hours That Makes $6,000 a Month",
+  "duration": 538.4,
+  "created": 1771610380,
+  "plays": 479427,
+  "likes": 13340,
+  "comments": 424,
+  "shares": null,
+  "saves": null,
+  "sound": null,
+  "size": "1920x1080",
+  "cuts": 48,
+  "seconds_per_shot": 10.99,
+  "like_rate_pct": 2.78,
+  "share_rate_pct": null,
+  "save_rate_pct": null,
+  "comment_rate_pct": 0.09,
+  "language": "en"
+}

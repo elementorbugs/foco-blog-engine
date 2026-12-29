@@ -1,0 +1,692 @@
+<title>FOCO Shorts Studio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;700;800&family=Literata:ital,wght@0,400;1,400&family=Space+Grotesk:wght@600;700&display=swap">
+<style>
+/* Layout: a control strip (format, topic, count, music, hook) and a grid of phone-shaped live previews below it. */
+:root {
+  --bg: #f6f5f8; --surface: #ffffff; --line: #e3e0ea; --fg: #1a1622; --muted: #6c6578;
+  --accent: #e8590c; --accent-fg: #ffffff; --chip: #efedf3;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif; --body: "Inter", system-ui, -apple-system, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121016; --surface: #1c1922; --line: #2e2a36; --fg: #f1eef6; --muted: #a39cb0; --accent: #f07a35; --accent-fg: #160b04; --chip: #26222d; color-scheme: dark } }
+:root[data-theme="dark"] { --bg: #121016; --surface: #1c1922; --line: #2e2a36; --fg: #f1eef6; --muted: #a39cb0; --accent: #f07a35; --accent-fg: #160b04; --chip: #26222d; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 14px; }
+.wrap { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 20px 60px; max-width: 1320px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px; }
+h1 { font-family: var(--display); font-size: 26px; margin: 0; letter-spacing: -0.5px; }
+.sub { color: var(--muted); margin: 4px 0 0; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 16px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px 18px; align-items: start; }
+.field { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.field > span { font-size: 12px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.6px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chips button { border: 1px solid var(--line); background: var(--chip); color: var(--fg); border-radius: 999px; padding: 7px 12px; font: 600 13px var(--body); cursor: pointer; }
+.chips button[aria-pressed="true"] { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+select, input[type="text"], textarea { border: 1px solid var(--line); background: var(--bg); color: var(--fg); border-radius: 10px; padding: 9px 10px; font: 14px var(--body); width: 100%; box-sizing: border-box; }
+.count { display: flex; align-items: center; gap: 8px; }
+.count button { width: 38px; height: 38px; border-radius: 10px; border: 1px solid var(--line); background: var(--chip); color: var(--fg); font-size: 18px; cursor: pointer; }
+.count output { font: 700 20px var(--display); min-width: 28px; text-align: center; font-variant-numeric: tabular-nums; }
+.go { border: 0; background: var(--accent); color: var(--accent-fg); border-radius: 12px; padding: 13px 22px; font: 700 16px var(--body); cursor: pointer; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 10px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.stage { position: relative; border-radius: 12px; overflow: hidden; background: #000; aspect-ratio: 9/16; max-width: 100%; cursor: pointer; }
+.stage canvas { width: 100%; height: 100%; display: block; }
+.stage .playbtn { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 44px; color: #fff; text-shadow: 0 2px 12px rgba(0,0,0,.6); pointer-events: none; }
+.meta { display: flex; justify-content: space-between; gap: 6px; color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.6px; }
+.ttl { font-weight: 600; font-size: 13px; line-height: 1.35; }
+.row { display: flex; gap: 6px; flex-wrap: wrap; }
+.row button, .row select { flex: 1 1 auto; }
+.btn { border: 1px solid var(--line); background: var(--chip); color: var(--fg); border-radius: 10px; padding: 9px 10px; font: 600 13px var(--body); cursor: pointer; }
+.btn.primary { background: var(--accent); color: var(--accent-fg); border-color: var(--accent); }
+.btn:disabled { opacity: .5; cursor: progress; }
+.empty { border: 1px dashed var(--line); border-radius: 18px; padding: 36px 20px; text-align: center; color: var(--muted); }
+.note { color: var(--muted); font-size: 13px; }
+button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+[hidden] { display: none !important; }
+.tabs button { padding: 10px 16px; font-size: 14px; }
+.rows { display: flex; flex-direction: column; gap: 8px; }
+.qrow { display: grid; grid-template-columns: auto minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 0.8fr) auto; gap: 8px; align-items: center; }
+.qrow .x { width: 38px; height: 38px; border-radius: 10px; border: 1px solid var(--line); background: var(--chip); color: var(--fg); cursor: pointer; }
+@media (max-width: 620px) { .qrow { grid-template-columns: auto minmax(0, 1fr) auto; } .qrow select.f, .qrow select.s { grid-column: 2 / 3; } }
+.h2 { font-family: var(--display); font-size: 18px; margin: 8px 0 0; }
+.formats { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-bottom: 14px; }
+.fcard { text-align: left; border: 1px solid var(--line); background: var(--surface); color: var(--fg); border-radius: 16px; padding: 14px; cursor: pointer; display: flex; flex-direction: column; gap: 6px; font: inherit; }
+.fcard[aria-pressed="true"] { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; }
+.fcard b { font-family: var(--display); font-size: 17px; }
+.fcard small { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .5px; }
+.fcard span { color: var(--muted); font-size: 13px; line-height: 1.4; }
+.jobs { display: flex; flex-direction: column; gap: 10px; }
+.job { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.job header { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: center; }
+.state { font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: var(--chip); }
+.state.ready { background: #e3f4ea; color: #1f8a4c; } .state.making { background: #fff1e6; color: var(--accent); } .state.failed { background: #f8e5e5; color: #9b2c2c; }
+.outs { display: flex; gap: 10px; flex-wrap: wrap; }
+.outs figure { margin: 0; display: flex; flex-direction: column; gap: 4px; width: 220px; max-width: 100%; }
+.outs figure.wide { width: 420px; }
+.outs video { width: 100%; border-radius: 10px; background: #000; display: block; }
+.outs figcaption { font-size: 12px; color: var(--muted); overflow-wrap: anywhere; }
+.worker { border: 1px solid var(--line); background: var(--surface); border-radius: 14px; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; line-height: 1.45; margin-bottom: 14px; }
+.worker i { flex: 0 0 auto; width: 10px; height: 10px; border-radius: 50%; margin-top: 5px; background: #9b2c2c; }
+.worker.on i { background: #1f8a4c; } .worker.busy i { background: var(--accent); }
+.worker b { display: block; }
+.toast { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); background: var(--fg); color: var(--bg); padding: 10px 16px; border-radius: 12px; font-weight: 600; }
+</style>
+
+<div class="wrap">
+  <div>
+    <h1>FOCO Shorts Studio</h1>
+    <p class="sub">Add a row per topic (how many, which topic, which format) and press Create. Every Short is different: FOCO first, then apps that help with ADHD.</p>
+  </div>
+
+  <div class="chips tabs" id="tabs" role="tablist">
+    <button data-tab="shorts" aria-pressed="true">⚡ App-list Shorts (instant)</button>
+    <button data-tab="order" aria-pressed="false">🎬 Order a video</button>
+  </div>
+
+  <section id="orderTab" hidden>
+    <div class="worker" id="worker" hidden><i></i><div><b id="workerTitle"></b><span class="note" id="workerText"></span></div></div>
+    <div class="formats" id="formats"></div>
+    <section class="panel" id="orderForm" aria-label="Order details"></section>
+    <h2 class="h2">Your orders</h2>
+    <div class="jobs" id="jobs"><div class="empty">Orders appear here with their status. Ready videos play right here.</div></div>
+  </section>
+
+  <section class="panel" id="shortsPanel" aria-label="What to make">
+    <div class="field" style="grid-column: 1 / -1"><span>What to make</span>
+      <div class="rows" id="rows"></div>
+      <div class="row" style="align-items:center"><button class="btn" id="addRow" style="flex:0 0 auto">+ Add a row</button><span class="note" id="total"></span></div>
+    </div>
+    <div class="field"><span>Music</span><select id="music"></select></div>
+    <div class="field"><span>Must include (optional)</span><div class="row"><select id="must1" aria-label="First app to include"></select><select id="must2" aria-label="Second app to include"></select></div>
+      <div class="row"><input type="text" id="reqApp" placeholder="App not on the list? Type its name" aria-label="App to add to the list"><button class="btn" id="reqBtn">Ask to add</button></div>
+      <span class="note" id="reqMsg"></span></div>
+    <div class="field" style="grid-column: 1 / -1"><span>Your own hook (optional)</span><input type="text" id="hook" placeholder="e.g. ADHD making it impossible to start?"></div>
+    <div style="grid-column: 1 / -1; display:flex; gap:12px; align-items:center; flex-wrap:wrap"><button class="go" id="create">Create</button><span class="note" id="msg"></span></div>
+  </section>
+
+  <div class="grid" id="grid"><div class="empty">Your Shorts appear here. Tap one to play it.</div></div>
+  <datalist id="appnames"></datalist>
+</div>
+<div class="toast" id="toast" hidden></div>
+<script src="data.js"></script>
+<script>
+const D = window.FDATA;
+const useCap = (n) => (window.claude && window.claude.use ? window.claude.use(n) : Promise.resolve(null));
+const W = 1080, H = 1920, FPS = 30, OR = "#e8590c";
+const $ = (id) => document.getElementById(id);
+const pick = (a) => a[Math.floor(Math.random() * a.length)];
+const shuffle = (a) => a.map((x) => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map((x) => x[1]);
+
+// ---------- what we can make (same rules as the factory planner) ----------
+const ANGLES = {
+  start: { label: "Can't start", prefer: ["forest", "brainfm", "endel", "opal"], hooks: ["ADHD making it impossible to start?", "Know exactly what to do but still can't start?", "Stuck before you even begin?"], broll: ["stuck-desk", "overwhelmed"], cats: ["phone", "focus-sound", "calm", "habits", "mood"], foco: "Beat task paralysis", title: "ADHD Apps for When You Can't Start", tags: "#TaskParalysis #ADHD" },
+  phone: { label: "Phone & scrolling", prefer: ["opal", "onesec", "forest", "brick", "freedom"], hooks: ["Your phone eats your whole day?", "ADHD + doom scrolling?", "Picked up your phone for one thing?"], broll: ["phone-scroll", "bed-phone"], cats: ["phone", "phone", "calm", "habits"], foco: "Focus with a companion", title: "ADHD Apps to Stop Doom Scrolling", tags: "#ADHD #ScreenTime" },
+  focus: { label: "Focus", prefer: ["brainfm", "endel", "forest"], hooks: ["Can't focus for more than 5 minutes?", "ADHD focus feels impossible?", "Your brain won't stay on one thing?"], broll: ["stuck-desk", "focus-write", "work-laptop"], cats: ["focus-sound", "phone", "calm", "habits"], foco: "Focus with a companion", title: "ADHD Apps That Help You Focus", tags: "#ADHDFocus #ADHD" },
+  sleep: { label: "Sleep", hooks: ["ADHD brain won't switch off at night?", "Wide awake at 2am again?"], broll: ["bed-phone"], cats: ["sleep", "calm", "focus-sound", "phone"], foco: "Plan tomorrow, then rest", title: "ADHD Apps for Better Sleep", tags: "#ADHD #Sleep" },
+  students: { label: "Students", prefer: ["forest", "brainfm", "duolingo"], hooks: ["ADHD student? Save these apps.", "Studying with ADHD feels impossible?"], broll: ["student", "focus-write"], cats: ["learning", "focus-sound", "phone", "habits"], foco: "Tiny first steps", title: "ADHD Apps Every Student Needs", tags: "#ADHDStudent #StudyTips" },
+  moms: { label: "Moms", prefer: ["medisafe", "finch", "howwefeel"], hooks: ["ADHD mom running on empty?", "Mom brain + ADHD brain?"], broll: ["mom-home"], cats: ["meds", "mood", "self-care", "calm", "habits"], foco: "Start tasks", title: "ADHD Apps for Busy Moms", tags: "#ADHDMom #MomLife" },
+  work: { label: "Work", hooks: ["ADHD at work? Try these.", "Can't focus at work with ADHD?"], broll: ["work-laptop", "stuck-desk"], cats: ["focus-sound", "phone", "mood", "calm"], foco: "Start tasks", title: "ADHD Apps for Focus at Work", tags: "#ADHDatWork #Focus" },
+  mood: { label: "Big emotions", hooks: ["ADHD emotions all over the place?", "One bad moment ruins the whole day?"], broll: ["overwhelmed"], cats: ["mood", "mood", "calm", "self-care"], foco: "Tiny first steps", title: "ADHD Apps for Big Emotions", tags: "#ADHD #EmotionalRegulation" },
+  morning: { label: "Mornings", hooks: ["Mornings with ADHD feel impossible?", "Late again this morning?"], broll: ["morning", "bed-phone"], cats: ["sleep", "habits", "self-care", "meds"], foco: "Start tasks", title: "ADHD Apps for Easier Mornings", tags: "#ADHD #MorningRoutine" },
+  mess: { label: "Cleaning & messy home", prefer: ["habitica", "finch"], hooks: ["ADHD + a messy room?", "The mess keeps growing?"], broll: ["messy-room"], cats: ["self-care", "focus-sound", "calm"], foco: "Tiny first steps", title: "ADHD Apps to Finally Clean Up", tags: "#ADHD #ADHDCleaning" },
+};
+// which apps fit each topic, and the job line each one gets IN that topic (every line is one of the app's verified jobs)
+const TOPIC_APPS = {
+  focus: { brainfm: "Focus music", endel: "Focus soundscapes", forest: "Grow a focus tree", opal: "Block distracting apps", freedom: "Block apps and sites", bloom: "Scheduled focus", onesec: "Break autopilot opens" },
+  start: { forest: "Grow a focus tree", brainfm: "Pomodoro sprints", endel: "Focus soundscapes", habitica: "Gamify chores", finch: "Tiny daily goals", opal: "Block distracting apps" },
+  phone: { opal: "Screen time limits", onesec: "Doom-scroll brake", forest: "Stay off your phone", brick: "Physical app lock", freedom: "Block apps and sites", bloom: "Card-locked apps" },
+  sleep: { calm: "Sleep Stories", headspace: "Sleep sounds", endel: "Sleep sounds", sleepcycle: "Smart alarm", rise: "Track sleep debt", pokesleep: "Gamified sleep", brick: "Phone-free bedroom", wakingup: "Meditation timer" },
+  students: { forest: "Grow a focus tree", brainfm: "Focus music", opal: "Block distracting apps", freedom: "Block apps and sites", habitica: "Build habits", endel: "Focus soundscapes", onesec: "Break autopilot opens" },
+  moms: { medisafe: "Med reminders", finch: "Tiny daily goals", howwefeel: "Name your feelings", calm: "Breathing exercises", headspace: "Quick mental resets", chorsee: "Family chore chart", sweepy: "Split chores at home" },
+  work: { brainfm: "Focus music", endel: "Focus soundscapes", freedom: "Scheduled blocking", opal: "Scheduled app blocks", onesec: "Pause before scrolling", howwefeel: "One-minute exercises", headspace: "Quick mental resets" },
+  mood: { howwefeel: "Name your feelings", daylio: "Spot your patterns", bearable: "Find your triggers", mindshift: "CBT-based tools", finch: "Mood check-ins", calm: "Breathing exercises", headspace: "Quick mental resets" },
+  morning: { rise: "Energy levels", sleepcycle: "Smart alarm", medisafe: "Med reminders", finch: "Tiny daily goals", habitica: "Build habits", flylady: "Daily home routines", plantnanny: "Drink water reminders" },
+  mess: { sweepy: "Cleaning schedule", tody: "Clean what needs it", flylady: "One zone a day", clutterfree: "Room-by-room declutter plan", chorsee: "Family chore chart", habitica: "Gamify chores", finch: "Tiny daily goals" },
+};
+const MOODS = { focus: ["lofi", "piano", "calm"], start: ["upbeat", "warm", "piano"], phone: ["lofi", "quirky", "upbeat"], sleep: ["calm", "piano"], students: ["lofi", "upbeat"], moms: ["warm", "upbeat", "calm"], work: ["lofi", "upbeat"], mood: ["calm", "piano", "warm"], morning: ["upbeat", "warm"], mess: ["quirky", "upbeat"] };
+const ONLY = { pikmin: ["morning", "mess"], plantnanny: ["morning", "moms"], wakingup: ["sleep", "mood"], duolingo: ["students"] };
+const FORMATS = { applist: "List", ranking: "Ranking", aesthetic: "Aesthetic" };
+const SIZE = { applist: 5, ranking: 5, aesthetic: 4 };
+const FOCO = D.apps.find((a) => a.key === "foco");
+const OTHERS = D.apps.filter((a) => a.key !== "foco");
+
+// ---------- controls ----------
+// rows: "5 × Focus × Mixed formats", "4 × Students × List", ... one Create makes them all
+let rows = [{ n: 3, angle: "focus", format: "mix", size: 0 }];
+const sizeOpts = '<option value="0">Apps: auto</option>' + [3, 4, 5, 6, 7].map((k) => `<option value="${k}">${k} apps</option>`).join("");
+const topicOpts = '<option value="mix">Mixed topics</option>' + Object.entries(ANGLES).map(([k, a]) => `<option value="${k}">${a.label}</option>`).join("");
+const formatOpts = '<option value="mix">Mixed formats</option>' + Object.entries(FORMATS).map(([k, l]) => `<option value="${k}">${l}</option>`).join("");
+function renderRows() {
+  const el = $("rows"); el.innerHTML = "";
+  rows.forEach((r, i) => {
+    const d = document.createElement("div"); d.className = "qrow";
+    d.innerHTML = `<div class="count"><button aria-label="Fewer">−</button><output>${r.n}</output><button aria-label="More">+</button></div>
+      <select aria-label="Topic">${topicOpts}</select><select class="f" aria-label="Format">${formatOpts}</select><select class="s" aria-label="Apps per video">${sizeOpts}</select><button class="x" aria-label="Remove this row">✕</button>`;
+    const [minus, plus] = d.querySelectorAll(".count button"), [t, f, s] = d.querySelectorAll("select");
+    t.value = r.angle; f.value = r.format; s.value = String(r.size || 0);
+    s.onchange = () => (r.size = Number(s.value));
+    minus.onclick = () => { r.n = Math.max(1, r.n - 1); renderRows(); };
+    plus.onclick = () => { r.n = Math.min(20, r.n + 1); renderRows(); };
+    t.onchange = () => (r.angle = t.value); f.onchange = () => (r.format = f.value);
+    d.querySelector(".x").onclick = () => { rows.splice(i, 1); if (!rows.length) rows.push({ n: 3, angle: "mix", format: "mix" }); renderRows(); };
+    el.appendChild(d);
+  });
+  const total = rows.reduce((a, r) => a + r.n, 0);
+  $("total").textContent = `${total} Short${total > 1 ? "s" : ""} in total`;
+  $("create").textContent = `Create ${total}`;
+}
+$("addRow").onclick = () => { rows.push({ n: 3, angle: "mix", format: "mix", size: 0 }); renderRows(); };
+$("music").innerHTML = '<option value="auto">Matched to the topic</option><option value="none">🔇 Silent</option>' + D.music.map((m) => `<option value="${m.key}">${m.title} (${m.mood})</option>`).join("");
+const mustOpts = '<option value="">Let it choose</option>' + OTHERS.slice().sort((a, b) => a.name.localeCompare(b.name)).map((a) => `<option value="${a.key}">${a.name}</option>`).join("");
+$("must1").innerHTML = mustOpts; $("must2").innerHTML = mustOpts;
+// apps that aren't in the verified list: Claude checks them in the store (right app, what it does, not a FOCO competitor) and adds them
+$("reqBtn").onclick = async () => {
+  const name = $("reqApp").value.trim(); if (!name) { $("reqMsg").textContent = "Type the app's name first."; return; }
+  if (D.apps.some((a) => a.name.toLowerCase() === name.toLowerCase())) { $("reqMsg").textContent = name + " is already on the list."; return; }
+  const db = await useCap("db");
+  if (!db) { $("reqMsg").textContent = "Requests need claude.ai: open this page there, signed in."; return; }
+  try { await db.collection("appRequests").add({ name, status: "waiting", createdAt: new Date().toISOString() }); $("reqApp").value = ""; $("reqMsg").textContent = `Asked for ${name}. Claude checks it in the store and adds it, then it shows in the lists.`; }
+  catch (e) { $("reqMsg").textContent = "Couldn't send the request (" + e.code + ")."; }
+};
+
+// ---------- planning ----------
+const used = { broll: new Set(), music: new Set(), sets: new Set() };
+const fits = (a, angle) => !ONLY[a.key] || ONLY[a.key].includes(angle);
+function plan(opts) {
+  for (let tries = 0; tries < 80; tries++) {
+    const angle = opts.angle !== "mix" ? opts.angle : pick(Object.keys(ANGLES));
+    const A = ANGLES[angle];
+    const fmtK = opts.format !== "mix" ? opts.format : pick(["applist", "applist", "ranking", "aesthetic"]);
+    const hook = opts.hook || pick(A.hooks);
+    const clips = A.broll.flatMap((t) => D.broll[t] || []);
+    const freshClips = clips.filter((c) => !used.broll.has(c));
+    const broll = pick(freshClips.length ? freshClips : clips);
+    // apps Adi asked for come first (right after FOCO); the rest only from the topic's own list
+    const fitList = TOPIC_APPS[angle];
+    const asked = opts.size || SIZE[fmtK];
+    const size = Math.min(asked, 1 + Math.max(Object.keys(fitList).length, (opts.must || []).length));
+    const must = [...new Set(opts.must || [])].map((k) => OTHERS.find((a) => a.key === k)).filter(Boolean).slice(0, size - 1);
+    const pool = shuffle(Object.keys(fitList).map((k) => OTHERS.find((a) => a.key === k)).filter((a) => a && !must.includes(a)));
+    const chosen = [...must, ...pool].slice(0, size - 1);
+    const apps = [FOCO, ...chosen];
+    const setKey = apps.map((a) => a.key).join(",");
+    if (used.sets.has(setKey) && tries < 60) continue;
+    let music;
+    if (opts.music === "none") music = null;
+    else if (opts.music !== "auto") music = D.music.find((m) => m.key === opts.music);
+    else {
+      const fit = D.music.filter((m) => MOODS[angle].includes(m.mood));
+      const fresh = fit.filter((m) => !used.music.has(m.key));
+      music = pick(fresh.length ? fresh : fit);
+    }
+    used.broll.add(broll); used.sets.add(setKey); if (music) used.music.add(music.key);
+    const items = apps.map((a) => ({ key: a.key, name: a.name, job: a.key === "foco" ? A.foco : fitList[a.key] || a.jobs[0], ios: a.ios, android: a.android }));
+    return { id: Math.random().toString(36).slice(2, 9), angle, format: fmtK, hook, broll, music, items, must: opts.must, capped: size < asked ? asked : 0, title: `${items.length} ${A.title} #shorts` };
+  }
+}
+function description(p) {
+  const A = ANGLES[p.angle];
+  const camp = "studio-" + new Date().toISOString().slice(0, 10) + "-" + p.id;
+  const play = `https://play.google.com/store/apps/details?id=com.adiben.foco&referrer=utm_source%3Dyoutube%26utm_medium%3Dshorts%26utm_campaign%3D${camp}`;
+  const ios = "https://apps.apple.com/app/id6762489184";
+  const others = p.items.slice(1).map((it, k) => `${k + 2}. ${it.name}: ${it.job}\n   🍎 https://apps.apple.com/app/id${it.ios}` + (it.android ? `\n   🤖 https://play.google.com/store/apps/details?id=${it.android}` : "")).join("\n");
+  return [
+    `${p.hook} These ${p.items.length} apps help people with ADHD, and #1 is the one that gets you started.`,
+    `📲 #1 FOCO: the ADHD planner that gets you started\nStuck on a task? FOCO breaks it into tiny first steps, puts them in your day, and sits with you while you focus, with calming music.\n🍎 Download on the App Store: ${ios}\n🤖 Get it on Google Play: ${play}`,
+    `📋 The full list\n1. FOCO: ${p.items[0].job}\n${others}`,
+    `✅ Ready to finally start? Download FOCO:\n🍎 iPhone: ${ios}\n🤖 Android: ${play}`,
+    `🧠 Every ADHD app we reviewed: https://www.tryfoco.com/best-adhd-app/\n⚡ Can't start anything? https://www.tryfoco.com/adhd-task-paralysis/`,
+    `${A.tags} #ADHDApps #shorts`,
+  ].join("\n\n") + (p.music ? `\n\n🎵 Music: "${p.music.title}" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0` : "");
+}
+
+// ---------- media ----------
+const icons = {};
+const iconFor = (key) => icons[key] || (icons[key] = Object.assign(new Image(), { src: "icons/" + key + ".png", onload: () => cards.forEach((c) => { if (live !== c && c.v.readyState >= 2) draw(c.ctx, c.p, 120, c.v); }) }));
+function videoFor(src) {
+  const v = document.createElement("video");
+  v.src = "broll/" + src; v.muted = true; v.loop = true; v.playsInline = true; v.preload = "auto";
+  return v;
+}
+
+// ---------- drawing (1080x1920 space) ----------
+const HOOK = 66;
+const timing = (p) => p.format === "applist" ? { per: 8, hold: 105 } : p.format === "ranking" ? { per: 66, hold: 60 } : { per: 78, hold: 30 };
+const END = 90; // 3 s FOCO download card
+const duration = (p) => { const t = timing(p); return HOOK + t.per * p.items.length + t.hold + END; };
+const clamp01 = (x) => Math.max(0, Math.min(1, x));
+const ease = (x) => 1 - Math.pow(1 - clamp01(x), 3);
+
+function cover(ctx, v, zoom, blur) {
+  if (!v || v.readyState < 2) { ctx.fillStyle = "#222"; ctx.fillRect(0, 0, W, H); return; }
+  const vw = v.videoWidth, vh = v.videoHeight, s = Math.max(W / vw, H / vh) * zoom;
+  const dw = vw * s, dh = vh * s;
+  if (blur) ctx.filter = `blur(${blur}px)`;
+  ctx.drawImage(v, (W - dw) / 2, (H - dh) / 2, dw, dh);
+  ctx.filter = "none";
+}
+function shadowText(ctx, text, x, y, font, align = "center", color = "#fff") {
+  ctx.font = font; ctx.textAlign = align; ctx.textBaseline = "top"; ctx.fillStyle = color;
+  ctx.shadowColor = "rgba(0,0,0,0.55)"; ctx.shadowBlur = 14; ctx.shadowOffsetY = 2;
+  ctx.fillText(text, x, y);
+  ctx.shadowColor = "transparent"; ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
+}
+function wrap(ctx, text, font, maxW) {
+  ctx.font = font; const words = text.split(" "), lines = []; let cur = "";
+  for (const w of words) { const t = cur ? cur + " " + w : w; if (ctx.measureText(t).width > maxW && cur) { lines.push(cur); cur = w; } else cur = t; }
+  if (cur) lines.push(cur); return lines;
+}
+function block(ctx, text, y, font, lh, alpha = 1, dy = 0) {
+  ctx.globalAlpha = alpha;
+  wrap(ctx, text, font, 860).forEach((l, i) => shadowText(ctx, l, W / 2 - 40, y + dy + i * lh, font));
+  ctx.globalAlpha = 1;
+}
+function roundRect(ctx, x, y, w, h, r) { ctx.beginPath(); ctx.roundRect(x, y, w, h, r); }
+function pill(ctx, it, x, y, k, s = 1, top = false, rank) {
+  if (k <= 0) return;
+  ctx.save(); ctx.globalAlpha = k; ctx.translate((1 - k) * 40, 0);
+  const pad = 12 * s, ic = 84 * s, nameF = `800 ${38 * s}px Montserrat`, jobF = `${top ? 700 : 500} ${28 * s}px Montserrat`;
+  ctx.font = nameF; const nw = ctx.measureText(it.name).width; ctx.font = jobF; const jw = ctx.measureText(it.job).width;
+  const rankW = rank !== undefined ? 70 * s : 0;
+  const w = pad + rankW + ic + 22 * s + Math.max(nw, jw) + 30 * s, h = ic + pad * 2;
+  roundRect(ctx, x, y, w, h, h / 2);
+  ctx.fillStyle = top ? "rgba(232,89,12,0.94)" : "rgba(20,20,22,0.66)"; ctx.fill();
+  if (top) { ctx.lineWidth = 3; ctx.strokeStyle = "#fff"; ctx.stroke(); }
+  let cx = x + pad;
+  if (rank !== undefined) { ctx.font = `800 ${44 * s}px Montserrat`; ctx.fillStyle = "#fff"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(rank + ".", cx + rankW / 2, y + h / 2); cx += rankW; }
+  const img = iconFor(it.key);
+  ctx.save(); roundRect(ctx, cx, y + pad, ic, ic, 20 * s); ctx.clip(); if (img.complete && img.naturalWidth) ctx.drawImage(img, cx, y + pad, ic, ic); ctx.restore();
+  const tx = cx + ic + 22 * s;
+  ctx.textAlign = "left"; ctx.textBaseline = "top";
+  ctx.font = nameF; ctx.fillStyle = "#fff"; ctx.fillText(it.name, tx, y + pad + 6 * s);
+  ctx.font = jobF; ctx.fillStyle = top ? "#fff" : "#d6d6d6"; ctx.fillText(it.job, tx, y + pad + 50 * s);
+  ctx.restore();
+  return h;
+}
+// FOCO download card: the call to action every Short ends on (Adi, 2026-11-15)
+const BADGES = { ios: Object.assign(new Image(), { src: "badges/app-store.svg" }), play: Object.assign(new Image(), { src: "badges/google-play.png" }) };
+function endCard(ctx, f, serif) {
+  const k = ease(f / 8), cx = W / 2 - 40;
+  ctx.fillStyle = `rgba(10,6,16,${0.55 * k})`; ctx.fillRect(0, 0, W, H);
+  ctx.save(); ctx.globalAlpha = k; ctx.translate(0, (1 - k) * 30);
+  const img = iconFor("foco"), s = 250 * (0.9 + 0.1 * ease(f / 14));
+  ctx.save(); ctx.shadowColor = "rgba(124,58,237,0.6)"; ctx.shadowBlur = 50; roundRect(ctx, cx - s / 2, 420, s, s, 58); ctx.fillStyle = "#1a0b2e"; ctx.fill(); ctx.restore();
+  ctx.save(); roundRect(ctx, cx - s / 2, 420, s, s, 58); ctx.clip(); if (img.complete && img.naturalWidth) ctx.drawImage(img, cx - s / 2, 420, s, s); ctx.restore();
+  shadowText(ctx, "FOCO", cx, 710, serif ? "400 104px Literata" : "800 104px Montserrat");
+  wrap(ctx, "The ADHD planner that gets you started", serif ? "italic 400 50px Literata" : "600 48px Montserrat", 760).forEach((l, i) => shadowText(ctx, l, cx, 840 + i * 60, serif ? "italic 400 50px Literata" : "600 48px Montserrat", "center", "#f2f2f2"));
+  const bh = 104, iw = BADGES.ios.naturalWidth ? bh * (BADGES.ios.naturalWidth / BADGES.ios.naturalHeight) : 312, pw = BADGES.play.naturalWidth ? bh * (BADGES.play.naturalWidth / BADGES.play.naturalHeight) : 350;
+  const gap = 24, bx = cx - (iw + gap + pw) / 2, by = 1000;
+  if (BADGES.ios.complete && BADGES.ios.naturalWidth) ctx.drawImage(BADGES.ios, bx, by, iw, bh);
+  if (BADGES.play.complete && BADGES.play.naturalWidth) ctx.drawImage(BADGES.play, bx + iw + gap, by, pw, bh);
+  roundRect(ctx, cx - 330, 1170, 660, 104, 52); ctx.fillStyle = OR; ctx.fill();
+  ctx.font = "800 44px Montserrat"; ctx.fillStyle = "#fff"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+  ctx.fillText("Link in the description", cx, 1222);
+  shadowText(ctx, "↓", cx, 1290 + Math.abs(Math.sin(f / 8)) * 16, "800 80px Montserrat");
+  ctx.restore();
+}
+function draw(ctx, p, f, v) {
+  const t = timing(p), n = p.items.length, endAt = HOOK + t.per * n + t.hold;
+  const aesthetic = p.format === "aesthetic";
+  cover(ctx, v, 1.04 + f * 0.0004, aesthetic && f >= HOOK && f < endAt ? 6 : 0);
+  const dim = aesthetic ? 0.35 : f < HOOK ? 0.18 : f < endAt ? (p.format === "ranking" ? 0.38 : 0.42) : 0.5;
+  ctx.fillStyle = `rgba(0,0,0,${dim})`; ctx.fillRect(0, 0, W, H);
+  if (f < HOOK) {
+    const k = ease(f / 8);
+    block(ctx, p.hook, 330, aesthetic ? "400 78px Literata" : "800 82px Montserrat", 92, k, (1 - k) * 20);
+    return;
+  }
+  if (f >= endAt) { endCard(ctx, f - endAt, aesthetic); return; }
+  const lf = f - HOOK;
+  if (p.format === "applist") {
+    block(ctx, `${n} apps for ADHD`, 290, "800 60px Montserrat", 70);
+    let y = 420;
+    p.items.forEach((it, i) => { const h = pill(ctx, it, 90, y, ease((lf - i * t.per) / 9), i === 0 ? 1.15 : 1, i === 0); y += (h || 108) + 22; });
+  } else if (p.format === "ranking") {
+    block(ctx, p.hook, 290, "800 58px Montserrat", 68);
+    let y = 440 + (wrap(ctx, p.hook, "800 58px Montserrat", 860).length - 1) * 68;
+    p.items.forEach((it, i) => {
+      const at = i * t.per;
+      if (lf >= at) { const h = pill(ctx, it, 80, y, ease((lf - at) / 9), 1, i === 0, i + 1); y += (h || 108) + 24; }
+      else { shadowText(ctx, (i + 1) + ".", 108, y + 30, "800 44px Montserrat"); y += 108 + 24; }
+    });
+  } else {
+    const cur = Math.min(n - 1, Math.floor(lf / t.per)), loc = lf - cur * t.per, k = ease(loc / 10), it = p.items[cur];
+    ctx.save(); ctx.globalAlpha = k; ctx.translate(0, (1 - k) * 24);
+    const img = iconFor(it.key), x = W / 2 - 40 - 115;
+    ctx.save(); roundRect(ctx, x, 520, 230, 230, 52); ctx.clip(); if (img.complete && img.naturalWidth) ctx.drawImage(img, x, 520, 230, 230); ctx.restore();
+    shadowText(ctx, it.name, W / 2 - 40, 790, "400 92px Literata");
+    shadowText(ctx, it.job, W / 2 - 40, 910, "italic 400 54px Literata", "center", "#eee");
+    shadowText(ctx, `${cur + 1} / ${n}`, W / 2 - 40, 1000, "600 30px Montserrat", "center", "#ddd");
+    ctx.restore();
+  }
+}
+
+// ---------- cards: preview, re-roll, export ----------
+const cards = new Map();
+let live = null; // the one preview that is playing
+function makeCard(p) {
+  const el = document.createElement("article"); el.className = "card";
+  el.innerHTML = `<div class="stage"><canvas width="540" height="960"></canvas><div class="playbtn">▶</div></div>
+    <div class="meta"><span>${FORMATS[p.format]}</span><span>${ANGLES[p.angle].label}</span></div>
+    <div class="ttl"></div>
+    <div class="row"><select aria-label="Music for this Short"></select></div>
+    <div class="row"><button class="btn reroll">🔄 Another</button><button class="btn copy">Copy title + text</button></div>
+    <button class="btn primary dl">⬇ Download video</button>`;
+  el.querySelector(".ttl").textContent = p.title;
+  const sel = el.querySelector("select");
+  sel.innerHTML = '<option value="none">🔇 Silent</option>' + D.music.map((m) => `<option value="${m.key}">${m.title} (${m.mood})</option>`).join("");
+  sel.value = p.music ? p.music.key : "none";
+  const c = { p, el, canvas: el.querySelector("canvas"), v: videoFor(p.broll), audio: null, raf: 0, start: 0 };
+  c.ctx = c.canvas.getContext("2d"); c.ctx.scale(0.5, 0.5);
+  const poster = () => { c.v.currentTime = 3.2; };
+  c.v.addEventListener("loadeddata", poster, { once: true });
+  c.v.addEventListener("seeked", () => { if (live !== c) draw(c.ctx, c.p, 120, c.v); });
+  sel.onchange = () => { c.p.music = sel.value === "none" ? null : D.music.find((m) => m.key === sel.value); stop(c); };
+  el.querySelector(".stage").onclick = () => (live === c ? stop(c) : play(c));
+  el.querySelector(".reroll").onclick = () => { stop(c); const np = plan({ angle: c.p.angle, format: c.p.format, music: "auto", hook: "", must: c.p.must, size: c.p.items.length }); const nc = makeCard(np); el.replaceWith(nc.el); cards.delete(c.p.id); };
+  el.querySelector(".copy").onclick = async () => {
+    const text = c.p.title + "\n\n" + description(c.p);
+    try { await navigator.clipboard.writeText(text); toast("Title and description copied"); } catch { toast("Copy didn't work here. Download the video, the text is in the card."); }
+  };
+  el.querySelector(".dl").onclick = (e) => exportCard(c, e.currentTarget);
+  cards.set(p.id, c);
+  return c;
+}
+function play(c) {
+  if (live) stop(live);
+  live = c; c.el.querySelector(".playbtn").hidden = true;
+  c.v.currentTime = 0; c.v.play().catch(() => {});
+  if (c.p.music) { c.audio = new Audio("music/" + c.p.music.key + ".mp3"); c.audio.volume = 0.85; c.audio.play().catch(() => {}); }
+  c.start = performance.now();
+  const tick = () => {
+    const f = Math.floor((performance.now() - c.start) / 1000 * FPS);
+    if (f >= duration(c.p)) { stop(c); return; }
+    draw(c.ctx, c.p, f, c.v); c.raf = requestAnimationFrame(tick);
+  };
+  tick();
+}
+function stop(c) {
+  cancelAnimationFrame(c.raf); c.v.pause(); if (c.audio) { c.audio.pause(); c.audio = null; }
+  c.el.querySelector(".playbtn").hidden = false; if (live === c) live = null;
+  draw(c.ctx, c.p, 120, c.v);
+}
+
+// never wait forever: every wait has a time limit
+const within = (ms, promise) => Promise.race([promise, new Promise((r) => setTimeout(r, ms))]);
+const ready = (el, ev) => new Promise((r) => { el.addEventListener(ev, r, { once: true }); el.addEventListener("error", r, { once: true }); });
+async function exportCard(c, btn) {
+  if (live) stop(live);
+  const types = ["video/mp4;codecs=avc1.42E01E,mp4a.40.2", "video/mp4", "video/webm;codecs=vp9,opus", "video/webm"];
+  const type = types.find((t) => window.MediaRecorder && MediaRecorder.isTypeSupported(t));
+  if (!type) { toast("This browser can't record video. Open the page in Chrome on a computer."); return; }
+  btn.disabled = true; btn.textContent = "Preparing…";
+  let v, ac, audio, rec;
+  try {
+    const cv = document.createElement("canvas"); cv.width = W; cv.height = H; const ctx = cv.getContext("2d");
+    v = videoFor(c.p.broll); v.load();
+    await within(6000, ready(v, "loadeddata"));
+    if (!cv.captureStream) throw new Error("This browser can't record the canvas. Use Chrome on a computer.");
+    const stream = cv.captureStream(FPS);
+    if (c.p.music) {
+      audio = new Audio("music/" + c.p.music.key + ".mp3"); audio.preload = "auto";
+      await within(5000, ready(audio, "canplay"));
+      try {
+        ac = new AudioContext(); await within(2000, ac.resume());
+        const src = ac.createMediaElementSource(audio), gain = ac.createGain(); gain.gain.value = 0.85;
+        const dest = ac.createMediaStreamDestination(); src.connect(gain).connect(dest);
+        dest.stream.getAudioTracks().forEach((t) => stream.addTrack(t));
+      } catch { /* record without music rather than not at all */ }
+    }
+    rec = new MediaRecorder(stream, { mimeType: type, videoBitsPerSecond: 9_000_000 });
+    const chunks = []; rec.ondataavailable = (e) => e.data.size && chunks.push(e.data);
+    const done = new Promise((r) => (rec.onstop = r));
+    v.currentTime = 0; await within(2000, v.play().catch(() => {})); if (audio) await within(2000, audio.play().catch(() => {}));
+    rec.start(500);
+    const t0 = performance.now(), total = duration(c.p);
+    // a timer, not requestAnimationFrame: rAF stops when the tab is hidden and the recording would never end
+    await new Promise((resolve) => {
+      const tick = () => {
+        const f = Math.floor((performance.now() - t0) / 1000 * FPS);
+        if (f >= total) return resolve();
+        draw(ctx, c.p, f, v); btn.textContent = `Recording… ${Math.round(f / total * 100)}%`;
+        setTimeout(tick, 1000 / FPS);
+      };
+      tick();
+    });
+    rec.stop(); await within(4000, done);
+    const ext = type.startsWith("video/mp4") ? "mp4" : "webm";
+    const blob = new Blob(chunks, { type: type.split(";")[0] });
+    if (!blob.size) throw new Error("The recording came out empty. Try again with this tab in front.");
+    const name = c.p.title.replace(/#\w+/g, "").trim().replace(/[^\w\- ]+/g, "").replace(/\s+/g, "-").toLowerCase() + "." + ext;
+    btn.textContent = "Saving…";
+    const dl = await within(5000, useCap("downloads"));
+    if (!dl) throw new Error("Downloads aren't available here. Open the page in claude.ai in a browser.");
+    try { await dl.save({ filename: name, data: blob }); toast("Saved " + name); }
+    catch (e) { toast(e.code === "declined" ? "Download cancelled" : "Couldn't save the video (" + e.code + ")"); }
+  } catch (e) {
+    toast(e.message || "Recording failed. Try again.");
+  } finally {
+    if (v) v.pause(); if (audio) audio.pause(); if (ac) ac.close().catch(() => {});
+    btn.disabled = false; btn.textContent = "⬇ Download video";
+  }
+}
+
+function toast(t) { const el = $("toast"); el.textContent = t; el.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => (el.hidden = true), 3200); }
+
+$("create").onclick = () => create(rows);
+async function create(list) {
+  $("msg").textContent = "";
+  await within(3000, Promise.all(["800 40px Montserrat", "500 40px Montserrat", "700 40px Montserrat", "400 40px Literata", "italic 400 40px Literata"].map((f) => document.fonts.load(f).catch(() => {}))));
+  const grid = $("grid");
+  if (grid.querySelector(".empty")) grid.innerHTML = "";
+  const common = { music: $("music").value, hook: $("hook").value.trim(), must: [$("must1").value, $("must2").value].filter(Boolean) };
+  const made = [];
+  // a new Create replaces the last batch: only what was just asked for is on screen
+  cards.forEach((c) => stop(c)); cards.clear(); grid.innerHTML = "";
+  for (const r of list) for (let i = 0; i < r.n; i++) { const p = plan({ ...common, angle: r.angle, format: r.format, size: r.size || 0 }); if (p) made.push(makeCard(p)); }
+  made.reverse().forEach((c) => grid.prepend(c.el));
+  const capped = made.filter((c) => c.p.capped);
+  $("msg").textContent = `${made.length} new Short${made.length > 1 ? "s" : ""} below. Tap one to play it.` + (capped.length ? ` ${ANGLES[capped[0].p.angle].label} has only ${capped[0].p.items.length - 1} apps that really fit, so those Shorts have ${capped[0].p.items.length} apps instead of ${capped[0].p.capped}. Ask to add an app if you know another good one.` : "");
+}
+
+// ---------- tabs ----------
+$("tabs").querySelectorAll("button").forEach((b) => (b.onclick = () => {
+  $("tabs").querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+  const order = b.dataset.tab === "order";
+  $("orderTab").hidden = !order; $("shortsPanel").hidden = order; $("grid").hidden = order;
+  if (order) initOrders();
+}));
+
+// ---------- ordered videos (made by Claude: script, fact check, voice, render) ----------
+const HOOKS = ["No one talks about this, but people with ADHD...", "Nobody wants to admit this, but...", "This might trigger you, but...", "If you have ADHD, you've done this:", "Things people with ADHD do that look lazy but aren't", "POV: your ADHD brain at 2am", "Pause for a second.", "Ever notice this pattern?", "I bet you didn't know this.", "You may not agree with this.", "I just figured this out.", "Never start a ___ if you don't have these ___."];
+const OFORMATS = {
+  foco: { name: "FOCO animation", size: "Vertical · 30-40 s", about: "FOCO the character in an illustrated story with a calm voice-over, like our list reels.", fields: [["style", "FOCO's look", "style"], ["brief", "Describe the video (optional: leave it empty and Claude picks the idea)", "long", "e.g. FOCO wants to start the dishes but keeps getting pulled away: the phone, a snack, a tidy-up. It ends with FOCO doing just one plate."], ["hook", "Opening line (optional)", "hook"], ["topic", "Topic (optional)", "angle"]] },
+  ugcreview: { name: "UGC app review", size: "Shorts 45-60 s · YouTube 4-8 min", about: "A presenter talks to camera about several apps while app cards, rankings and screens pop around them.", fields: [["apps", "Apps to cover (optional, FOCO is always #1)", "apps", 0, 7], ["topic", "Topic (optional)", "angle"], ["length", "Length", "choice", ["Shorts 45-60 s", "YouTube 4-8 min", "Both"]], ["hook", "Opening line (optional)", "hook"], ["brief", "Anything else (optional)", "long", "e.g. talk to moms, mention the free versions, keep it light"]] },
+  versus: { name: "Comparison", size: "Horizontal 3-5 min + vertical 40 s", about: "Two or more apps side by side: what each does best, who should pick which.", fields: [["apps", "Apps to compare (2 to 5, type any app)", "apps", 2, 5], ["brief", "Anything to focus on (optional)", "long", "e.g. focus on students, compare the free versions, keep it under 4 minutes"]] },
+  review: { name: "App review", size: "Horizontal 3-5 min + vertical 40 s", about: "One app, reviewed for people with ADHD: what it does, what works, who it's for.", fields: [["app", "App to review (type any app)", "app"], ["brief", "Anything to focus on (optional)", "long", "e.g. the new AI features, how it helps with mornings"]] },
+  ugc: { name: "UGC story", size: "Vertical · 20-40 s", about: "A real person with a phone, FOCO's real screens inside it, a relatable story.", fields: [["brief", "Describe the video, in your own words", "long", "e.g. A student at 11pm with a paper due. She snaps her notes, FOCO splits the paper into steps, she starts the first one."], ["hook", "Opening line (optional)", "hook"], ["topic", "Topic (optional)", "angle"]] },
+};
+let oformat = "foco", ordersReady = false, odb = null;
+$("appnames").innerHTML = [...new Set(["Tiimo", "Structured", "Todoist", "TickTick", "Goblin Tools", "Finch", "Habitica", "Forest", "Opal", "Inflow", "Llama Life", "Sunsama", "Motion", "Notion", "Things", "Focus Friend", "Brick", "Bloom", ...D.apps.map((a) => a.name)])].map((n) => `<option value="${n}">`).join("");
+function renderFormats() {
+  $("formats").innerHTML = "";
+  for (const [k, f] of Object.entries(OFORMATS)) {
+    const b = document.createElement("button"); b.className = "fcard"; b.setAttribute("aria-pressed", String(k === oformat));
+    b.innerHTML = `<b></b><small></small><span></span>`;
+    b.querySelector("b").textContent = f.name; b.querySelector("small").textContent = f.size; b.querySelector("span").textContent = f.about;
+    b.onclick = () => { oformat = k; renderFormats(); renderForm(); };
+    $("formats").appendChild(b);
+  }
+}
+// a free-text app box: type any app (suggestions from the list), never a closed dropdown
+const appInput = (ph) => { const i = document.createElement("input"); i.type = "text"; i.setAttribute("list", "appnames"); i.placeholder = ph; i.style.cssText = "flex:1 1 auto;width:auto;min-width:0"; return i; };
+function renderForm() {
+  const f = OFORMATS[oformat], el = $("orderForm"); el.innerHTML = "";
+  for (const [id, label, kind, a, b] of f.fields) {
+    const wrapEl = document.createElement("div"); wrapEl.className = "field"; wrapEl.innerHTML = `<span></span>`; wrapEl.querySelector("span").textContent = label;
+    let input;
+    if (kind === "angle") { input = document.createElement("select"); input.innerHTML = '<option value="">Any topic</option>' + Object.entries(ANGLES).map(([k, x]) => `<option value="${k}">${x.label}</option>`).join(""); }
+    else if (kind === "long") { input = document.createElement("textarea"); input.rows = 4; if (a) input.placeholder = a; wrapEl.style.gridColumn = "1 / -1"; }
+    else if (kind === "choice") { input = document.createElement("select"); input.innerHTML = a.map((c) => `<option>${c}</option>`).join(""); }
+    else if (kind === "style") {
+      // pick FOCO's look for this order: the official 3D states, the bold outline sheet, or the soft painted sheet
+      const STY = [["official", "Official 3D"], ["outline", "Bold outline"], ["soft", "Soft painted"]];
+      const box = document.createElement("div"); box.className = "chips"; box.id = "o-" + id; box.dataset.value = "outline";
+      for (const [k, l] of STY) {
+        const b = document.createElement("button"); b.type = "button"; b.dataset.k = k; b.setAttribute("aria-pressed", String(k === "outline"));
+        b.style.cssText = "display:flex;flex-direction:column;align-items:center;gap:6px;border-radius:14px;padding:8px";
+        b.innerHTML = `<img src="styles/${k}.jpg" alt="" style="width:96px;height:120px;border-radius:10px;object-fit:cover"><span>${l}</span>`;
+        b.onclick = () => { box.dataset.value = k; box.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", String(x === b))); };
+        box.appendChild(b);
+      }
+      wrapEl.style.gridColumn = "1 / -1"; wrapEl.appendChild(box); el.appendChild(wrapEl); continue;
+    }
+    else if (kind === "hook") {
+      // pick from the hook bank (viral-lab/hooks.md) or write your own
+      input = document.createElement("select");
+      input.innerHTML = '<option value="">Let Claude pick the best hook</option>' + HOOKS.map((h) => `<option>${h}</option>`).join("") + '<option value="__own">Write my own…</option>';
+      const own = document.createElement("input"); own.type = "text"; own.id = "o-" + id + "-own"; own.placeholder = "Your opening line"; own.hidden = true;
+      input.onchange = () => { own.hidden = input.value !== "__own"; if (!own.hidden) own.focus(); };
+      wrapEl.style.gridColumn = "1 / -1"; input.id = "o-" + id; wrapEl.append(input, own); el.appendChild(wrapEl); continue;
+    }
+    else if (kind === "apps") {
+      // free-text app boxes with + / ✕ (min a, max b)
+      const list = document.createElement("div"); list.className = "rows"; list.id = "o-" + id;
+      const add = () => {
+        if (list.children.length >= b) return;
+        const r = document.createElement("div"); r.className = "row"; r.style.flexWrap = "nowrap"; const i = appInput("Type any app name");
+        const x = document.createElement("button"); x.className = "btn"; x.type = "button"; x.textContent = "✕"; x.style.flex = "0 0 auto";
+        x.onclick = () => { if (list.children.length > Math.max(1, a)) r.remove(); else i.value = ""; };
+        r.append(i, x); list.appendChild(r);
+      };
+      for (let k = 0; k < Math.max(a, 1); k++) add();
+      const more = document.createElement("button"); more.className = "btn"; more.type = "button"; more.textContent = "+ Add an app"; more.style.alignSelf = "flex-start"; more.onclick = add;
+      wrapEl.style.gridColumn = "1 / -1"; wrapEl.append(list, more); el.appendChild(wrapEl); continue;
+    }
+    else { input = document.createElement("input"); input.type = "text"; if (kind === "app") { input.setAttribute("list", "appnames"); input.placeholder = "Type any app name"; } }
+    input.id = "o-" + id; wrapEl.appendChild(input); el.appendChild(wrapEl);
+  }
+  const row = document.createElement("div"); row.style.cssText = "grid-column:1/-1;display:flex;gap:12px;align-items:center;flex-wrap:wrap";
+  row.innerHTML = `<button class="go" id="orderBtn">Order this video</button><span class="note" id="omsg"></span>`;
+  el.appendChild(row);
+  $("orderBtn").onclick = placeOrder;
+}
+async function placeOrder() {
+  const f = OFORMATS[oformat], input = {};
+  for (const [id, label, kind, a] of f.fields) {
+    let v;
+    if (kind === "apps") v = [...$("o-" + id).querySelectorAll("input")].map((i) => i.value.trim()).filter(Boolean);
+    else if (kind === "style") v = $("o-" + id).dataset.value;
+    else if (kind === "hook") v = $("o-" + id).value === "__own" ? $("o-" + id + "-own").value.trim() : $("o-" + id).value;
+    else v = $("o-" + id).value.trim();
+    if (kind === "apps" && v.length < a) { $("omsg").textContent = `Add at least ${a} apps.`; return; }
+    if (kind !== "apps" && !v && !/optional/.test(label)) { $("omsg").textContent = `Fill in "${label}" first.`; return; }
+    if (kind === "apps" ? v.length : v) input[id] = v;
+  }
+  if (!odb) { $("omsg").textContent = "Orders need claude.ai: open this page there, signed in."; return; }
+  $("orderBtn").disabled = true;
+  try {
+    await odb.collection("jobs").add({ format: oformat, input, status: "queued", createdAt: new Date().toISOString() });
+    $("omsg").textContent = "Ordered. " + waitLine();
+  } catch (e) { $("omsg").textContent = "Couldn't place the order (" + e.code + ")."; }
+  $("orderBtn").disabled = false;
+}
+const STATE = { queued: "Waiting", making: "Being made", ready: "Ready", failed: "Needs a look" };
+// ---------- the worker: a background task on Adi's computer (factory/studio/worker.ps1) checks the queue every few
+// minutes and writes system/worker {lastSeen, everyMin, state}. The page reads it so "Waiting" always says why and how long.
+let worker = null, jobsNow = [];
+const minsSince = (iso) => Math.max(0, Math.round((Date.now() - new Date(iso).getTime()) / 60000));
+const ago = (m) => (m < 1 ? "just now" : m < 60 ? `${m} min ago` : `${Math.floor(m / 60)} h ${m % 60} min ago`);
+function workerState() {
+  if (!worker || !worker.lastSeen) return { on: false, seen: false };
+  const every = worker.everyMin || 10, since = minsSince(worker.lastSeen);
+  // while a video is being made the worker can't check in (one video takes up to ~45 min), so allow it 2 h of silence
+  const busy = worker.state === "making" && since <= 120;
+  return { on: busy || since <= every * 2 + 2, seen: true, every, since, next: Math.max(1, every - since), busy };
+}
+function waitLine() {
+  const w = workerState();
+  if (!w.seen) return "Nothing picks orders up automatically yet: it starts when you open Claude Code on your computer and say \"make my Studio orders\".";
+  if (!w.on) return "It won't start yet: the computer that makes the videos is off or asleep. It starts by itself when that computer is back on.";
+  if (w.busy) return "Claude is making another video now. This one starts right after it.";
+  return `Claude starts it at the next check, in about ${w.next} min. Making it then takes 15 to 30 min.`;
+}
+function statusLine(j) {
+  if (j.status === "queued") return `Ordered ${ago(minsSince(j.createdAt))}. ` + waitLine();
+  if (j.status === "making") return (j.step ? j.step + ". " : "") + `Started ${ago(minsSince(j.startedAt || j.createdAt))}. A video usually takes 15 to 30 min.`;
+  return j.note || new Date(j.createdAt).toLocaleString();
+}
+function renderWorker() {
+  const w = workerState(), el = $("worker");
+  el.hidden = false; el.className = "worker" + (w.on ? (w.busy ? " busy" : " on") : "");
+  $("workerTitle").textContent = !w.seen ? "Orders are not picked up automatically yet" : !w.on ? "Claude is off right now" : w.busy ? "Claude is making a video" : "Claude is on and checking for orders";
+  $("workerText").textContent = !w.seen
+    ? "This button puts your order in a list. A video is made only when Claude Code is open on your computer: open it and say \"make my Studio orders\". Until then the order stays on Waiting."
+    : !w.on
+    ? `Last seen ${ago(w.since)}. ` + "Videos are made on your computer, so it has to be on and awake. You can still order: orders wait and start by themselves when it's back."
+    : w.busy ? "New orders start as soon as this one is finished."
+    : `It checks every ${w.every} min (next check in about ${w.next} min). A new order starts at that check, then takes 15 to 30 min.`;
+}
+// the clock moves on without new data: refresh only the status texts (never rebuild the cards, a video may be playing)
+function tick() { if (!odb) return; renderWorker(); document.querySelectorAll("#jobs [data-live]").forEach((n) => { const j = jobsNow.find((x) => x.id === n.dataset.live); if (j) n.textContent = statusLine(j); }); }
+function describe(j) {
+  const i = j.input || {};
+  if (j.format === "versus") return i.apps ? i.apps.join(" vs ") : `${i.appA} vs ${i.appB}`;
+  if (j.format === "ugcreview") return (i.apps ? i.apps.join(", ") : "Claude picks the apps") + (i.length ? ` · ${i.length}` : "");
+  if (j.format === "review") return `${i.app} review`;
+  const b = i.brief || "Claude picks the idea";
+  return (i.hook ? `"${i.hook}" · ` : "") + (b.length > 90 ? b.slice(0, 90) + "…" : b);
+}
+function renderJobs(list) {
+  const el = $("jobs"); jobsNow = list;
+  if (!list.length) { el.innerHTML = '<div class="empty">No orders yet. Pick a format above and order your first video.</div>'; return; }
+  el.innerHTML = "";
+  for (const j of list) {
+    const card = document.createElement("article"); card.className = "job";
+    card.innerHTML = `<header><b></b><span class="state ${j.status}"></span></header><div class="note"></div><div class="outs"></div>`;
+    card.querySelector("b").textContent = (OFORMATS[j.format] || {}).name + ": " + describe(j);
+    card.querySelector(".state").textContent = STATE[j.status] || j.status;
+    const noteEl = card.querySelector(".note"); noteEl.textContent = statusLine(j);
+    if (j.status === "queued" || j.status === "making") noteEl.dataset.live = j.id;
+    for (const o of j.outputs || []) {
+      const fig = document.createElement("figure"); if (o.orientation === "horizontal") fig.className = "wide";
+      fig.innerHTML = `${o.preview ? `<video controls playsinline preload="metadata" src="/_blob/${o.preview}"></video><button class="btn primary">⬇ Download</button>` : ""}<figcaption></figcaption>`;
+      fig.querySelector("figcaption").textContent = o.label + (o.file ? " · on the computer: " + o.file : "");
+      const dlb = fig.querySelector("button");
+      if (dlb) dlb.onclick = () => downloadOutput(o, j, dlb);
+      card.querySelector(".outs").appendChild(fig);
+    }
+    el.appendChild(card);
+  }
+}
+// every finished video gets a Download button: fetch the stored file and hand it to the viewer
+async function downloadOutput(o, j, btn) {
+  btn.disabled = true; btn.textContent = "Getting the file…";
+  try {
+    const res = await within(60000, fetch("/_blob/" + o.preview));
+    if (!res || !res.ok) throw new Error("The video file couldn't be fetched. Try again.");
+    const blob = await res.blob();
+    const base = (describe(j) || j.format).replace(/[^\w\- ]+/g, "").trim().replace(/\s+/g, "-").toLowerCase() || "foco-video";
+    const name = `${base}-${o.orientation === "horizontal" ? "youtube" : "shorts"}.mp4`;
+    const dl = await within(5000, useCap("downloads"));
+    if (!dl) throw new Error("Downloads aren't available here. Open the page in claude.ai in a browser.");
+    await dl.save({ filename: name, data: blob }); toast("Saved " + name);
+  } catch (e) { toast(e.code === "declined" ? "Download cancelled" : e.message || "Couldn't save the video (" + e.code + ")"); }
+  finally { btn.disabled = false; btn.textContent = "⬇ Download"; }
+}
+async function initOrders() {
+  if (ordersReady) return; ordersReady = true;
+  renderFormats(); renderForm();
+  odb = await useCap("db");
+  if (!odb) { $("jobs").innerHTML = '<div class="empty">Open this page in claude.ai, signed in, to order videos.</div>'; return; }
+  const t = setTimeout(() => ($("jobs").innerHTML = '<div class="empty">Can\'t reach your orders yet. They\'ll appear when the connection is back.</div>'), 10000);
+  renderWorker();
+  odb.doc("system/worker").onSnapshot((s) => { worker = s.exists ? s.data() : null; tick(); }, () => {});
+  setInterval(tick, 30000);
+  odb.collection("jobs").orderBy("createdAt", "desc").limit(50).onSnapshot((s) => { clearTimeout(t); renderJobs(s.docs.map((d) => ({ id: d.id, ...d.data() }))); }, (e) => { clearTimeout(t); $("jobs").innerHTML = `<div class="empty">Orders couldn't load (${e.code}).</div>`; });
+}
+
+// open in a working state: three examples ready to play
+(async () => {
+  renderRows(); // nothing is generated until Create is pressed
+})();
+</script>

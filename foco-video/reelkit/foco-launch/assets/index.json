@@ -1,0 +1,74 @@
+[
+  {
+    "id": "a-a7c915ac",
+    "filename": "chat.png",
+    "key": "assets/user/a-a7c915ac-chat.png",
+    "kind": "image",
+    "contentType": "image/png",
+    "bytes": 222278,
+    "width": 768,
+    "height": 1496,
+    "description": "FOCO app chat screen: user typed call dentist tomorrow 7 am, FOCO scheduled it as a task card",
+    "createdAt": "2026-11-16T13:20:18.402Z"
+  },
+  {
+    "id": "a-ad236115",
+    "filename": "tasks.png",
+    "key": "assets/user/a-ad236115-tasks.png",
+    "kind": "image",
+    "contentType": "image/png",
+    "bytes": 386256,
+    "width": 768,
+    "height": 1496,
+    "description": "FOCO app day view with five tasks, banner FOCO is breaking this into steps",
+    "createdAt": "2026-11-16T13:20:19.805Z"
+  },
+  {
+    "id": "a-346cf38f",
+    "filename": "steps.png",
+    "key": "assets/user/a-346cf38f-steps.png",
+    "kind": "image",
+    "contentType": "image/png",
+    "bytes": 312559,
+    "width": 768,
+    "height": 1496,
+    "description": "FOCO app: Reply to important emails split into tiny steps (open inbox, flag urgent, draft reply)",
+    "createdAt": "2026-11-16T13:20:21.018Z"
+  },
+  {
+    "id": "a-3637df44",
+    "filename": "timer.png",
+    "key": "assets/user/a-3637df44-timer.png",
+    "kind": "image",
+    "contentType": "image/png",
+    "bytes": 242187,
+    "width": 768,
+    "height": 1496,
+    "description": "FOCO app focus timer 02:59 with the FOCO character inside a green ring",
+    "createdAt": "2026-11-16T13:20:22.136Z"
+  },
+  {
+    "id": "a-b27ee421",
+    "filename": "done.png",
+    "key": "assets/user/a-b27ee421-done.png",
+    "kind": "image",
+    "contentType": "image/png",
+    "bytes": 309332,
+    "width": 768,
+    "height": 1496,
+    "description": "FOCO app completion screen: You did it, FOCO character celebrating with orange glow",
+    "createdAt": "2026-11-16T13:20:23.240Z"
+  },
+  {
+    "id": "a-45c54aa2",
+    "filename": "foco-icon.png",
+    "key": "assets/user/a-45c54aa2-foco-icon.png",
+    "kind": "image",
+    "contentType": "image/png",
+    "bytes": 13842,
+    "width": 96,
+    "height": 96,
+    "description": "FOCO app icon, purple character on dark rounded square",
+    "createdAt": "2026-11-16T13:20:24.667Z"
+  }
+]

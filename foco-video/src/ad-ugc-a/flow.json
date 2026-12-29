@@ -1,0 +1,6 @@
+{
+  "edgeVoice": "en-US-AvaNeural",
+  "edgeRate": "+0%",
+  "text": "You know exactly what to do. You just can't start. So you scroll, and the list gets heavier. Tonight, try something smaller. Tell FOCO the one task you're avoiding. It breaks it into tiny first steps. Then it sits with you, with calm music, while you take the first one. And suddenly, you're doing it. Can't start? Start with FOCO.",
+  "scenes": [["You know exactly", "p1"], ["So you scroll", "p2"], ["and the list", "p3"], ["Tonight, try something", "p4"], ["Tell FOCO the", "aType"], ["It breaks it", "aSplit"], ["Then it sits", "aFocus"], ["while you take", "p5"], ["And suddenly, you're", "aDone"], ["doing it", "p6"], ["Can't start? Start", "end"]]
+}

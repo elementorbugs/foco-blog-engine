@@ -1,0 +1,34 @@
+{
+ "format": "applist",
+ "hook": "Studying with ADHD feels impossible?",
+ "items": [
+  {
+   "name": "FOCO",
+   "job": "Tiny first steps",
+   "icon": "factory/icons/foco.png"
+  },
+  {
+   "name": "Brain.fm",
+   "job": "Focus music",
+   "icon": "factory/icons/brainfm.png"
+  },
+  {
+   "name": "Duolingo",
+   "job": "Bite-size lessons",
+   "icon": "factory/icons/duolingo.png"
+  },
+  {
+   "name": "Habitica",
+   "job": "Build habits",
+   "icon": "factory/icons/habitica.png"
+  },
+  {
+   "name": "Endel",
+   "job": "Calming sounds",
+   "icon": "factory/icons/endel.png"
+  }
+ ],
+ "broll": "factory/broll/student-8086495.mp4",
+ "music": "factory/musiclib/bossa_antigua.mp3",
+ "end": "Links in the description"
+}

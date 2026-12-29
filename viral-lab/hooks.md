@@ -63,3 +63,4 @@ On-screen text for the silent aesthetic vlog (real desk, phone with FOCO on it, 
 | I'M A MOTHER / but I'm also a (Mind Reader, Driver, Money Keeper, Scheduling Expert... flood the screen) | identity + unfinished sentence, words flood in | charupawar IG | - | 39K likes | - | 8.3s, faceless beach B-roll, too many words to read = rewatch |
 | ADHD moms be like: (same list) -> she just stares | FOCO remake of the stacked list | FOCO idea 2026-11-18 | - | - | - | Jess; stare = paralysis, shown not told |
 | I HAVE ADHD / but I'm also the family's (calendar, alarm clock, memory, lost & found...) | FOCO remake of identity + flood | FOCO idea 2026-11-18 | - | - | - | faceless B-roll, words flood |
+| Nobody wants to admit this, but freelancers with ADHD can do the hard stuff. It's the easy stuff they can't start. | taboo + hard/easy contrast | FOCO hard-easy | - | - | - | ours 2026-11-23, sub-avatar 1, P1 |

@@ -1,0 +1,87 @@
+{
+  "text": "Nobody wants to admit this, but people with ADHD are exhausted from tasks they haven't even started. You didn't reply to that email. You didn't call the dentist. You didn't fold the laundry. And somehow, you're still tired. Because your brain has been carrying all of it, all day. It's like a backpack full of tasks you never put down. In the shower. In bed at 2am. Even on your day off! And the worst part? People only see that you didn't do it. They don't see you carrying it. So no, you're not lazy. You're overloaded. The fix is getting it out of your head, one tiny step at a time. Send this to someone who's tired from carrying it.",
+  "scenes": [
+    [
+      "Nobody wants to",
+      "01"
+    ],
+    [
+      "people with ADHD",
+      "02"
+    ],
+    [
+      "tasks they haven't",
+      "03"
+    ],
+    [
+      "You didn't reply",
+      "04"
+    ],
+    [
+      "You didn't call",
+      "05"
+    ],
+    [
+      "You didn't fold",
+      "06"
+    ],
+    [
+      "And somehow, you're",
+      "07"
+    ],
+    [
+      "Because your brain",
+      "08"
+    ],
+    [
+      "It's like a",
+      "09"
+    ],
+    [
+      "In the shower",
+      "10"
+    ],
+    [
+      "In bed at",
+      "11"
+    ],
+    [
+      "Even on your",
+      "12"
+    ],
+    [
+      "And the worst",
+      "13"
+    ],
+    [
+      "People only see",
+      "14"
+    ],
+    [
+      "They don't see",
+      "15"
+    ],
+    [
+      "So no, you're",
+      "16"
+    ],
+    [
+      "You're overloaded",
+      "17"
+    ],
+    [
+      "The fix is",
+      "18"
+    ],
+    [
+      "one tiny step",
+      "19"
+    ],
+    [
+      "Send this to",
+      "20"
+    ]
+  ],
+  "geminiVoice": "Puck",
+  "geminiDirection": "Read this like a warm, lively TikTok creator telling a friend something true they never said out loud: open in a lowered, confessional voice for 'Nobody wants to admit this, but', then energetic and fast, talking around 215 words per minute, smiling on the funny lines (the dentist, 2am, day off), stress the key words (exhausted, haven't even started, still tired, carrying, backpack, worst, lazy, overloaded, tiny), soften with real warmth on 'So no, you're not lazy. You're overloaded.', almost no pause between sentences."
+}

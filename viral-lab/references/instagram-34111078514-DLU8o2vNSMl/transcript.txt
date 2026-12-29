@@ -1,0 +1,85 @@
+  0.0-  2.4  I've always told people to learn UI on their own,
+  2.4-  4.2  and learn UX on their first job.
+  4.2-  5.5  But things have changed.
+  5.5-  8.2  Designers need to do more than ever to be effective.
+  8.2-  9.7  Now, I've been designing since 2010.
+  9.7- 11.2  Here's the roadmap I think you should take.
+ 11.2- 12.4  Starts with learning AI
+ 12.4- 14.6  so that you can practice your UX design skills.
+ 14.6- 17.2  While you learn UI design, to practice design systems.
+ 17.2- 18.0  Oh, I guess.
+ 18.0- 18.8  Yeah, it's a lot.
+ 18.8- 20.3  But the tools to bring your ideas to life
+ 20.3- 21.2  are better than ever,
+ 21.2- 23.8  meaning good design is more powerful than ever.
+ 23.8- 25.0  See, you can go to Figma Make,
+ 25.0- 27.4  or Loveable, or Bolt, type in an idea,
+ 27.4- 28.4  and now you've got to prototype.
+ 28.4- 29.2  Oh, it's a breeze.
+ 29.2- 31.8  Yeah, vague input means you get a vague output.
+ 31.8- 33.6  So learn prompting.
+ 33.6- 35.5  There's an awesome guide that Loveable made,
+ 35.5- 37.2  which goes into really great detail.
+ 37.2- 38.6  And their designer, Felix,
+ 38.6- 40.5  is posting awesome guides on his socials.
+ 40.5- 41.9  Read those, practice,
+ 41.9- 43.2  and now you've got good prompting.
+ 43.2- 45.0  And the output is gonna look better.
+ 45.0- 45.8  But now what?
+ 45.8- 47.3  Well, you need to learn to sell your designs
+ 47.3- 49.2  by honing in your UX design skills.
+ 49.2- 51.0  UX strategy comes down to two things.
+ 51.0- 52.1  Having a clear vision,
+ 52.1- 55.3  grounded in problems that specific people are experiencing.
+ 55.3- 57.4  And then having some way of validating
+ 57.4- 60.0  the solutions you make for those exact users.
+ 60.0- 62.4  You'll never get this perfect, and that is the point.
+ 62.4- 64.8  That's why design is never going away.
+ 64.8- 66.8  Everything can always be optimized.
+ 66.8- 69.3  But learning to prioritize what's being optimized
+ 69.3- 70.5  and how you're doing that
+ 70.5- 72.0  is the real work that we're doing.
+ 72.0- 74.1  And you do that through actual user testing.
+ 74.1- 76.4  You publish the prototypes that you're getting from AI
+ 76.4- 78.8  and watch real users struggle through your prototypes.
+ 78.8- 80.4  Staying quiet until they get stuck
+ 80.4- 82.1  and then asking non-leading questions
+ 82.1- 83.8  to try to understand why they're stuck at all.
+ 83.8- 86.1  Use those insights to iterate on your prototypes
+ 86.1- 88.0  and document the process by creating reports
+ 88.0- 89.8  of your reasoning every step of the way.
+ 89.8- 93.8  Send those to chatGBT and tell it to act as a product manager
+ 93.8- 95.8  that is gonna tear your designs up.
+ 95.8- 97.2  Fix it and then do it again,
+ 97.2- 99.6  but this time ask it to act as a CEO
+ 99.6-101.3  who doesn't care about design at all.
+101.3-103.1  Iterate, document, and refine.
+103.1-105.0  That is what fills your days now.
+105.0-107.3  It's months in, you've honed in your first project,
+107.3-108.2  now you do it again.
+108.2-110.4  But while you're doing that, it's time to learn Figma.
+110.4-112.7  So you can import those prototypes into Figma
+112.7-113.6  using plugins.
+113.6-115.8  And then you can edit the UI pixel by pixel
+115.8-118.4  to prep for final handoff and design system integration.
+118.4-120.0  To make edits, you need to understand
+120.0-122.7  information architecture, spacing, and typography.
+122.7-124.5  And when you have some basic UI skills,
+124.5-125.8  you can move faster in Figma
+125.8-127.6  by using frames instead of groups.
+127.6-130.0  Learn auto layout to create systemized UI
+130.0-131.6  and learn variables and components
+131.6-133.4  to build out a mini design system.
+133.4-135.0  I like atomic design methodology
+135.0-136.8  where you create repeatable atoms
+136.8-139.4  that are used in molecules that are used in organisms.
+139.4-141.5  And if you do all of that, it's a lot, I know.
+141.5-142.7  But you'll know the process
+142.7-144.9  that product teams take to ship new features.
+144.9-147.5  You'll have honed in your UX design and research skills
+147.5-149.9  and you'll be able to demonstrate all of that knowledge
+149.9-151.4  through some bang and case studies.
+151.4-152.3  Are you excited?
+152.3-153.6  If you're passionate, you can do this.
+153.6-154.8  I'm telling you, you got this.
+154.8-156.2  You freaking got this.

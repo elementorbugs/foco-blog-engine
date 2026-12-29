@@ -1,0 +1,62 @@
+[
+ {
+  "name": "bepresent-app-review-showcase",
+  "app": "BePresent",
+  "icon": "app-icon-bepresent.jpg",
+  "line": "Screen time blocker that turns staying off your phone into a game",
+  "accent": "#1E88E5",
+  "chips": [
+   "Blocking sessions and Beast Mode",
+   "Doomscroll reminders",
+   "Daily screen time review"
+  ],
+  "shots": [
+   {
+    "img": "bepresent-1.jpg",
+    "top": 0.25
+   },
+   {
+    "img": "bepresent-3.jpg",
+    "top": 0.255
+   },
+   {
+    "img": "bepresent-7.jpg",
+    "top": 0.27
+   }
+  ]
+ },
+ {
+  "name": "bepresent-social-streaks",
+  "app": "BePresent",
+  "icon": "app-icon-bepresent.jpg",
+  "line": "Streaks and friend groups keep you honest",
+  "accent": "#FB8C00",
+  "chips": [
+   "Daily goals and streaks",
+   "Focus groups with friends",
+   "Weekly leaderboards"
+  ],
+  "shots": [
+   {
+    "img": "bepresent-4.jpg",
+    "box": {
+     "l": 0.2,
+     "t": 0,
+     "r": 0.8,
+     "b": 0.3
+    },
+    "card": true
+   },
+   {
+    "img": "bepresent-6.jpg",
+    "box": {
+     "l": 0.19,
+     "t": 0.635,
+     "r": 0.81,
+     "b": 1
+    },
+    "card": true
+   }
+  ]
+ }
+]

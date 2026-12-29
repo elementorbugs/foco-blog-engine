@@ -1,0 +1,9 @@
+{
+  "pitch_median_hz": 184.9,
+  "voice": "female",
+  "pitch_range_semitones": 20.3,
+  "pitch_movement_sd": 7.74,
+  "loudness_swing_db": 6.4,
+  "pauses_per_10s": 0.0,
+  "pause_time_pct": 0.0
+}

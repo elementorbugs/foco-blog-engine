@@ -1,0 +1,91 @@
+{
+  "text": "No one talks about this, but task paralysis gets worse the more you care about the task. Stuff you don't care about? Done in five minutes! The thing that actually matters? You can't even open it. You sit down to answer one email. Twenty minutes later, you're staring at your phone like it owes you money! Your brain says, just start! Your body says, absolutely not. And everyone thinks you're lazy. You're not lazy. You care so much, the first step feels huge. And the funny part? The second someone says just do it, it gets ten times harder! The fix? A first step so small it feels stupid. Like opening the email. That's it! Send this to the person who's been about to start all day.",
+  "scenes": [
+    [
+      "No one talks",
+      "01"
+    ],
+    [
+      "task paralysis gets",
+      "02"
+    ],
+    [
+      "the more you",
+      "03"
+    ],
+    [
+      "Stuff you don't",
+      "04"
+    ],
+    [
+      "The thing that",
+      "05"
+    ],
+    [
+      "You can't even",
+      "06"
+    ],
+    [
+      "You sit down",
+      "07"
+    ],
+    [
+      "Twenty minutes later",
+      "08"
+    ],
+    [
+      "you're staring at",
+      "09"
+    ],
+    [
+      "Your brain says",
+      "10"
+    ],
+    [
+      "Your body says",
+      "11"
+    ],
+    [
+      "And everyone thinks",
+      "12"
+    ],
+    [
+      "You're not lazy",
+      "13"
+    ],
+    [
+      "You care so",
+      "14"
+    ],
+    [
+      "And the funny",
+      "15"
+    ],
+    [
+      "The second someone",
+      "16"
+    ],
+    [
+      "it gets ten",
+      "17"
+    ],
+    [
+      "The fix?",
+      "18"
+    ],
+    [
+      "A first step",
+      "19"
+    ],
+    [
+      "Like opening the",
+      "20"
+    ],
+    [
+      "Send this to",
+      "21"
+    ]
+  ],
+  "geminiVoice": "Puck",
+  "geminiDirection": "Read this like an excited, cheeky TikTok creator sharing a secret with a friend: open in a lowered, conspiratorial voice for 'No one talks about this, but', then big energy, talking FAST like you can't wait to get it out, around 215 words per minute, smiling while talking, fast and punchy, stress the key words (care, five minutes, can't, owes you money, absolutely not, lazy, huge, ten times, stupid, that's it), soften warmly on 'You're not lazy', almost no pause between sentences, end on a playful high."
+}

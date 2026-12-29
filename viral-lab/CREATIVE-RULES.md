@@ -25,6 +25,7 @@ Banned in social copy: inverted or clever-literary syntax ("starting it was"), p
 - FOCO does only what is verified: say / type / snap a task, it lands in your day, ONE optional tap breaks it into
   steps (never "automatic"), focus session with a timer + sounds and the character with you. FOCO does not do the work,
   stop interruptions, sync Google/Apple calendar or resume a task after an interruption.
+- Exception approved by Adi (2026-11-24, day-in-life invoice video): a first-person "this app actually changed my life" hook is allowed in organic posts. Not in paid ads, and not as a quote from a "customer".
 - No prices, no "free", no discounts, no store rating, no review quotes, no fake urgency.
 - **Strategy first (Adi, 2026-11-19: "the most important file there is"):** `tasks/avatar-research-2026-11-18/strategy-avatars-positioning-2026-11.md`. Every creative names its sub-avatar (1-6) and one pain row before anything is written; where it conflicts with these rules (em dashes, "finally", proposed-not-shipped features, prices/reviews), these rules win.
 - No invented statistics, studies, quotes or customers. A Reddit quote is copied exactly from `jess.md` or from
@@ -54,6 +55,7 @@ Banned in social copy: inverted or clever-literary syntax ("starting it was"), p
 - Adi never appears. No founder-on-camera formats.
 
 **Craft**
+- Illustrations look drawn by ONE hand (Adi, 2026-11-23, hard-easy reel: "everything looks very contrived"): no glossy 3D rooms with code-drawn UI, sticky notes, bubbles or phones pasted on top. The image model draws the props in the scene; code adds captions only. Compare the contact sheet with a reference frame before rendering.
 - Authentic beats polished: real footage, real desk, real screens. A "real" background shows the whole real scene,
   never an upscaled crop of one texture. Nothing that reads as an AI ad template (cut-out stock person, floating
   phone on a glow).
@@ -66,6 +68,25 @@ Banned in social copy: inverted or clever-literary syntax ("starting it was"), p
 - In any narration write the brand as "Foco" (the voice spells "FOCO" letter by letter); on screen it is FOCO.
   Transcribe every voice file with whisper before rendering and check the brand comes back as one word.
 - Before saying "done": look at sampled frames of the FINAL file, and say plainly what was not checked (the sound).
+
+## UGC edit of a talking-head ad (Adi, 2026-11-24, approved on ugc-arcads-1124 v4)
+Built in `foco-video/src/ugc/ArcadsUgc4.tsx`; reference editor @_radnolan (viral-lab/references/instagram-34111078514-*).
+- **Native, not designed.** No panels, chips, glows, emoji icons or spring pop-ins: that reads as generic AI motion graphics.
+  Small plain captions (TikTok Sans), one handwritten white aside beside the face at most.
+- **Hard cuts about every 1-2 s** between the face and real footage. Between her lines, cut to real moments from a
+  freelancer's day (Pexels portrait b-roll already on disk in `foco-video/public/factory/broll/`: stuck-desk, overwhelmed,
+  phone-scroll, work-laptop, focus-write) so the story goes stuck -> trying -> working.
+- **App screens:** if a recording doesn't look good full screen (low-res, cropped, personal info), put it SMALLER on top of
+  the situation it belongs to (phone screen ~520 px wide, dark bezel, over the b-roll of the person using it). Never crop a
+  screen so tight it looks cut off. Hide any personal name in a recording.
+- **Footage on disk first, no paid credits:** sharp FOCO recordings in `foco-video/foco-demo/work/` (type/say/snap/split/focus,
+  768x1496), paper to-do b-roll `Downloads/IMG_6840.mov`. Text behind the person = local rembg cut-out (`u2net_human_seg`).
+- **Cozy grade on the footage only** (sepia .18, saturate 1.08, contrast .95, warm soft-light + vignette). App screens,
+  text and badges stay ungraded so the product keeps its real colours.
+- **Cutting a line out of the voice:** cut inside silence, fade the audio 3-4 frames each side, and leave a ~0.6 s pause on a
+  visual before the next sentence, or the sentences join "like a bug".
+- **Process:** study the references Adi sends move by move, show 3-9 stills before rendering, then check sampled frames and
+  transcribe the whole soundtrack before saying it's done. AI actor = turn on the platform's AI label.
 
 ## 2. By format (where the old rules disagreed, the format decides)
 

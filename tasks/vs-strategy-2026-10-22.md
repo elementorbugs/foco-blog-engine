@@ -17,6 +17,9 @@ Volumes: Ubersuggest, US, monthly. SD = SEO difficulty (0-100).
 | todoist vs ticktick | 590 | post + video bB1v57viLLM, 2026-10-22 |
 | structured vs todoist | 30 | post (#5318) + video c3coXxsbb0I, 2026-10-22 |
 | goblin tools vs chatgpt | 30 | post (#5333) + video FGTW755FfEY, 2026-10-22 |
+| todoist vs notion | 170 (SD 30) | post #5362 live 2026-10-25, no video yet |
+| todoist vs trello | 260 (SD 27) | post #5364 live 2026-10-25, no video yet |
+| forest vs flora | 30 + 10 (SD 5-40) | post #5383 live 2026-10-25, no video yet |
 | routineflow review | 140 (brand) | review post (#5345) live 2026-10-22; next: routinery vs routineflow, routineflow alternatives |
 
 ## Queue (in order)

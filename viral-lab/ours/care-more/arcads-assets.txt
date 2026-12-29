@@ -1,0 +1,36 @@
+# Arcads asset ids, style A (soft-3D, plum #2b2147), scene order 01-15. Fetch with arcads_get_asset -> downloadUrl.
+A01 22cc5c85-f4af-40cb-a95a-208ea07878c5
+A02 b4115a98-66a5-44e6-ba88-aec02c01beec
+A03 0446ed3f-e310-4295-abd6-35f2fff4b3cf
+A04 d138d2a8-d6eb-4c15-b8a0-a3574d461cab
+A05 ae60535b-2a83-470a-a8c8-bdcc2a986f85
+A06 f8181706-0d66-436d-abf8-ceeab6a52669
+A07 9edee614-6753-4ee7-83df-67b84b763df3
+A08 65f2f7ae-1aa6-41ff-8928-929e75f91293
+A09 45d95c2d-599d-428e-a956-da7c5cd9fb56  (first try 6368f655 had a light floor)
+A10 9c0e890b-3f20-42f5-b85a-f2c92b549552
+A11 55f293a9-f884-4464-8cec-14bd7c01eb85
+A12 6964de4a-ef18-464b-ad63-b5840780a6cc
+A13 b73a65d6-87a8-4810-8cdc-09b65db9cfd3
+A14 2e6eaf8c-2971-4692-9013-8260f6b3dbf0
+A15 46c1dd03-0dac-4d5c-824c-179f097028e3  (first try d608f23e showed one arm)
+# v2 (Adi 2026-10-27: "improve the creatives one by one, especially the start; some don't match the text")
+N01-shh 502e561f-bafb-437e-8bb7-b9c3ef8c2c70
+N02-ice 0682cddc-e574-48f9-8b8c-a57c7e21fcbf
+N03-heavyheart 4590142c-dd43-4bb7-ab05-b66c9ebdfae3
+N05-envelope a09302c2-8656-4104-aa28-4f61404fd2f4
+N06-selfsabotage db8b313a-1399-446d-98d5-34bc41c5e1f6
+N08-cobwebs 73f978eb-1aad-48df-98f8-a955fc8c365c
+N09-owesmoney 22efabcd-d559-4b69-b4cd-b84f50800469
+N13-hug beb9e915-ac08-4d65-b157-725a6bf34714
+N17-boulder 0f5513d7-951e-4363-af87-3c0cd1ce1673
+N18-bulb 37fb646b-ce7b-4d8e-8955-6c7ab1c948e7
+# v2 retries (stick legs on 03/09/17/18, hidden arm on 13, unreadable joke on 06)
+R03-heavyheart a24c5efb-a076-43b9-8ebf-83ec482cc589
+R06-lockedenvelope 012a2792-696a-4c99-b9ea-8719d3374878
+R09-owesmoney c21d9d19-94cd-43cc-bbbf-4cfe0aa8141b
+R13-hug b6715a54-422a-49d1-abea-9748268c59fa
+R17-boulder b82ea107-c589-46ce-b21e-9476a82f9aeb
+R18-bulb 4c968dbd-ae4d-405d-80ac-d20beb7fb451
+R13b-medal 6872ee51-be9d-4ef4-a92a-671f8a78a8c6
+R17b-giantstairs 27041345-6c39-4983-b40a-22bd29c86c71

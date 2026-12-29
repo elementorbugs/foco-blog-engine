@@ -4,8 +4,9 @@
 import React from "react";
 import { AbsoluteFill, Easing, Img, Sequence, interpolate, random, spring, staticFile, useCurrentFrame } from "remotion";
 import { Audio, Video } from "@remotion/media";
-import { BODY, Background, C, HAND, HEAD } from "../Composition";
+import { BODY, Background, C, CAP, HAND, HEAD } from "../Composition";
 import VO_DUR from "./demo-vo.json";
+import VO_LINES from "./demo-vo-lines.json";
 
 export const CLIP_FPS = 30;
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
@@ -32,7 +33,7 @@ type Seg = {
   confetti?: boolean;
   // Full-screen real-life footage instead of the phone; from/to are seconds in this file.
   // pos = horizontal crop focus (0..1); timer = floating FOCO focus timer counting down from this many seconds
-  broll?: { src: string; pos: number; timer?: number };
+  broll?: { src: string; pos: number; timer?: number; tall?: boolean }; // tall = already 9:16 (phone footage)
 };
 // t = source seconds when it appears; spot = dim everything else on the screen
 type Mark = { t: number; x: number; y: number; w: number; h: number; spot?: boolean };
@@ -54,6 +55,10 @@ export type Cut = {
   stages?: string[]; // stage bar under the caption (Type · Say · Snap ...)
   montage?: Montage;
   bg?: string; // blurred real-life footage looping behind the phone
+  bgTall?: boolean; // bg is 9:16
+  top?: number; // y of the hook (captions sit 30px lower); default 80. Use >= 270 to stay inside the TikTok safe zone
+  vsl?: boolean; // narrated: word-by-word captions from each segment's voice line replace the hook and the static captions
+  ctaSub?: string; // line under the store badges (default "Free to download")
 };
 
 const hl = (s: string) => <span style={{ color: C.celebrate }}>{s}</span>;
@@ -65,9 +70,147 @@ const STEP1 = { title: "Clear all dishes into the sink", sub: "Step 1 of 5 · do
 const TEXT_NAME_COVER: Cover = { x: 0.12, y: 0.4, w: 0.76, h: 0.07, color: NAVY, text: "Good morning!" };
 
 const DISHES = "video/task-breakdown/broll-smaller.mp4"; // stock footage: woman washing dishes, 10s
+const VIRAL_HANDS = "video/viral-01/hands.mp4"; // foco-ad-ugc-pa cropped above its burned captions, 19s
 
 // ───────────────────────── The cuts ─────────────────────────
 export const CUTS: Cut[] = [
+  {
+    // Viral short from input/viral-01: real face + real hands with a paper list (public/video/viral-01, burned-in ad text
+    // cropped out) bookend the scan recording. One task flow end to end: the 5-task list -> "Reply to important emails".
+    id: "ViralSnap",
+    clip: "scan",
+    musicFrom: 100,
+    top: 280,
+    hook: ["ADHD brain:", "writes a to-do list"],
+    cta: ["Snap it. Split it.", "Start with FOCO."],
+    bg: VIRAL_HANDS,
+    bgTall: true,
+    segs: [
+      { from: 0, to: 2.7, rate: 1, broll: { src: "video/viral-01/face.mp4", pos: 0.5, tall: true } },
+      { from: 15.05, to: 16.6, rate: 1, caption: <>...and never reads it {hl("again")}</>, broll: { src: VIRAL_HANDS, pos: 0.5, tall: true } },
+      { from: 3.3, to: 5.6, rate: 1, caption: <>So I just {hl("snap it")}</>, broll: { src: VIRAL_HANDS, pos: 0.5, tall: true } },
+      {
+        from: 18.0, to: 24.3, rate: 1.5, caption: <>Every task, {hl("found")}</>, cam: { s: 1.2, y: 0.4 },
+        chips: { t: 21.0, items: ["Finish presentation", "Reply to important emails", "Book a doctor's appointment", "Pay the electricity bill", "Buy groceries for dinner"] },
+      },
+      { from: 27.5, to: 31.6, rate: 1, caption: <>Straight into {hl("my day")}</> },
+      // 31.8-32.6 the recording scrolls past other days' tasks (Drink Water, Work Session), so skip it
+      { from: 32.8, to: 35.4, rate: 1, caption: <>The one I keep {hl("avoiding?")}</>, marks: [{ t: 32.9, x: 0.035, y: 0.625, w: 0.93, h: 0.085, spot: true }], taps: [{ t: 35.1, x: 0.4, y: 0.665 }] },
+      { from: 35.6, to: 38.8, rate: 1.2, caption: <>One tap: {hl("AI splits it")}</>, cam: { s: 1.15, y: 0.7 }, marks: [{ t: 36.0, x: 0.04, y: 0.79, w: 0.92, h: 0.05, spot: true }], taps: [{ t: 38.6, x: 0.35, y: 0.815 }] },
+      {
+        from: 44.0, to: 49.5, rate: 1.4, caption: <>Suddenly, {hl("doable")}</>, cam: { s: 1.25, y: 0.45 },
+        chips: { t: 44.6, items: ["Open your email inbox", "Flag the 3 most urgent", "Draft the first reply", "Send quick responses", "Close the email tab"] },
+      },
+      { from: 82.0, to: 89.0, rate: 3, caption: <>Just {hl("step 1")}</>, cam: { s: 1.15, y: 0.42 } },
+      { from: 95.0, to: 97.6, rate: 1, caption: <>{hl("Done.")}</>, cam: { s: 1.12, y: 0.36 }, ding: true, confetti: true, card: { title: "Open your email", sub: "Step 1 of 5 · done" } },
+      { from: 17.0, to: 18.95, rate: 1, caption: <>So this list? {hl("Bye.")}</>, broll: { src: VIRAL_HANDS, pos: 0.5, tall: true } },
+    ],
+  },
+  {
+    // VSL version of ViralSnap: narrated (x* lines), Pexels b-roll for the problem/relief beats, word-by-word captions.
+    // Arc: hook -> problem (write, bed) -> agitate (clock, stress) -> turn (snap) -> solution (app) -> relief -> CTA.
+    id: "ViralVSL",
+    clip: "scan",
+    musicFrom: 100,
+    top: 280,
+    vsl: true,
+    hook: ["", ""],
+    cta: ["Snap your list.", "Start with FOCO."],
+    ctaVo: "xcta",
+    ctaSub: "Link in bio",
+    bg: VIRAL_HANDS,
+    bgTall: true,
+    segs: [
+      { from: 0, to: 2.7, rate: 1, vo: "x1", broll: { src: "video/viral-01/face.mp4", pos: 0.5, tall: true } },
+      { from: 0.5, to: 5.0, rate: 1, vo: "x2", broll: { src: "video/viral-01/px-write.mp4", pos: 0.5, tall: true } },
+      { from: 1.0, to: 3.9, rate: 1, vo: "x3", broll: { src: "video/viral-01/px-bed.mp4", pos: 0.5, tall: true } },
+      { from: 2.0, to: 5.4, rate: 1, vo: "x4", broll: { src: "video/viral-01/px-clock.mp4", pos: 0.5, tall: true } },
+      { from: 0.3, to: 3.7, rate: 1, vo: "x5", broll: { src: "video/viral-01/px-stress.mp4", pos: 0.5, tall: true } },
+      { from: 15.05, to: 16.6, rate: 1, vo: "x6", broll: { src: VIRAL_HANDS, pos: 0.5, tall: true } },
+      { from: 3.3, to: 5.6, rate: 1, vo: "x7", broll: { src: VIRAL_HANDS, pos: 0.5, tall: true } },
+      {
+        from: 18.0, to: 24.3, rate: 1.5, vo: "x8", cam: { s: 1.2, y: 0.4 },
+        chips: { t: 21.0, items: ["Finish presentation", "Reply to important emails", "Book a doctor's appointment", "Pay the electricity bill", "Buy groceries for dinner"] },
+      },
+      { from: 27.5, to: 31.6, rate: 1, vo: "x9" },
+      // 31.8-32.6 the recording scrolls past other days' tasks, so skip it
+      { from: 32.8, to: 35.4, rate: 1, vo: "x10", marks: [{ t: 32.9, x: 0.035, y: 0.625, w: 0.93, h: 0.085, spot: true }], taps: [{ t: 35.1, x: 0.4, y: 0.665 }] },
+      { from: 35.6, to: 38.8, rate: 1.2, vo: "x11", cam: { s: 1.15, y: 0.7 }, marks: [{ t: 36.0, x: 0.04, y: 0.79, w: 0.92, h: 0.05, spot: true }], taps: [{ t: 38.6, x: 0.35, y: 0.815 }] },
+      {
+        from: 44.0, to: 49.5, rate: 1.4, vo: "x12", cam: { s: 1.25, y: 0.45 },
+        chips: { t: 44.6, items: ["Open your email inbox", "Flag the 3 most urgent", "Draft the first reply", "Send quick responses", "Close the email tab"] },
+      },
+      { from: 82.0, to: 89.0, rate: 3, vo: "x13", cam: { s: 1.15, y: 0.42 } },
+      { from: 95.0, to: 97.6, rate: 1, vo: "x14", cam: { s: 1.12, y: 0.36 }, ding: true, confetti: true, card: { title: "Open your email", sub: "Step 1 of 5 · done" } },
+      { from: 0.3, to: 4.8, rate: 1, vo: "x15", broll: { src: "video/viral-01/px-relief.mp4", pos: 0.5, tall: true } },
+      { from: 17.0, to: 18.95, rate: 1, vo: "x16", broll: { src: VIRAL_HANDS, pos: 0.5, tall: true } },
+    ],
+  },
+  {
+    // VSL, voice capture: one task ("Clean the kitchen") said out loud -> AI steps -> focus -> step 1 done. Segments from DemoVoice.
+    id: "ViralVSLVoice",
+    clip: "voice",
+    musicFrom: 150,
+    top: 280,
+    vsl: true,
+    hook: ["", ""],
+    cta: ["Can't start?", "Just say it to FOCO."],
+    ctaVo: "kcta",
+    ctaSub: "Link in bio",
+    bg: DISHES,
+    segs: [
+      { from: 0.5, to: 4.0, rate: 1, vo: "k1", broll: { src: "video/viral-01/px-kmess.mp4", pos: 0.5, tall: true } },
+      { from: 2.0, to: 6.2, rate: 1, vo: "k2", broll: { src: "video/viral-01/px-kstare.mp4", pos: 0.5, tall: true } },
+      { from: 0.5, to: 3.4, rate: 1, vo: "k3", broll: { src: "video/viral-01/px-kcouch.mp4", pos: 0.5, tall: true } },
+      // 7.5-13.3 and 17.3-19.6 skip the failed first try ("Hold the mic and speak clearly" warning at 14-17s)
+      { from: 7.5, to: 13.3, rate: 1.4, vo: "k4", patch: "rgb(17,21,34)" },
+      { from: 17.3, to: 19.6, rate: 1, vo: "k5", patch: "rgb(17,21,34)" },
+      // the chat still shows an older "Call dentist" exchange above the kitchen one; from 24.5 (after the scroll) it sits
+      // at 10-40.5% of the screen, so a navy cover hides it and only the kitchen task is left
+      { from: 24.5, to: 28.5, rate: 1, vo: "k6", cam: { s: 1.25, y: 0.72 }, covers: [{ x: 0, y: 0.095, w: 1, h: 0.31, color: NAVY }] },
+      { from: 38.0, to: 48.5, rate: 1.5, vo: "k7", taps: [{ t: 40.0, x: 0.3, y: 0.34 }, { t: 42.4, x: 0.3, y: 0.81 }] },
+      { from: 53.0, to: 55.8, rate: 1, vo: "k8", cam: { s: 1.3, y: 0.3 } },
+      { from: 64.0, to: 69.9, rate: 1.3, vo: "k9", cam: { s: 1.12, y: 0.6 }, taps: [{ t: 67.4, x: 0.2, y: 0.71 }, { t: 68.6, x: 0.47, y: 0.574 }, { t: 69.6, x: 0.5, y: 0.75 }] },
+      { from: 72.0, to: 79.0, rate: 2.5, vo: "k10" },
+      { from: 79.0, to: 82.2, rate: 1, vo: "k11", cam: { s: 1.2, y: 0.4 } },
+      { from: 0.5, to: 3.0, rate: 1, vo: "k12", broll: { src: DISHES, pos: 0.38, timer: 180 } },
+      { from: 85.0, to: 88.6, rate: 1, vo: "k13", cam: { s: 1.12, y: 0.36 }, ding: true, confetti: true, card: STEP1 },
+      { from: 1.0, to: 5.6, rate: 1, vo: "k14", broll: { src: "video/viral-01/px-kclean.mp4", pos: 0.5, tall: true } },
+    ],
+  },
+  {
+    // VSL, text capture: one task ("Call dentist tomorrow 7 am") typed -> scheduled with a reminder. Segments from DemoSchedule.
+    id: "ViralVSLText",
+    clip: "text",
+    musicFrom: 60,
+    top: 280,
+    vsl: true,
+    hook: ["", ""],
+    cta: ["Just text it.", "FOCO schedules it."],
+    ctaVo: "tcta",
+    ctaSub: "Link in bio",
+    bg: "video/viral-01/px-tlater.mp4",
+    bgTall: true,
+    segs: [
+      { from: 0.5, to: 5.8, rate: 1, vo: "t1", broll: { src: "video/viral-01/px-tanx.mp4", pos: 0.5, tall: true } },
+      { from: 0.5, to: 4.0, rate: 1, vo: "t2", broll: { src: "video/viral-01/px-tnote.mp4", pos: 0.5, tall: true } },
+      { from: 1.0, to: 4.9, rate: 1, vo: "t3", broll: { src: "video/viral-01/px-tlater.mp4", pos: 0.5, tall: true } },
+      { from: 0.3, to: 3.4, rate: 1, vo: "t4", broll: { src: "video/viral-01/px-stress.mp4", pos: 0.5, tall: true } },
+      { from: 2.0, to: 8.0, rate: 1.6, vo: "t5", patch: "rgb(41,40,47)", covers: [TEXT_NAME_COVER] },
+      { from: 8.0, to: 10.6, rate: 1, vo: "t6", cam: { s: 1.25, y: 0.3 } },
+      {
+        from: 11.4, to: 15.4, rate: 1, vo: "t7", cam: { s: 1.28, y: 0.42 },
+        marks: [{ t: 11.8, x: 0.64, y: 0.356, w: 0.29, h: 0.036 }, { t: 12.6, x: 0.69, y: 0.29, w: 0.24, h: 0.037 }, { t: 13.4, x: 0.08, y: 0.584, w: 0.38, h: 0.031 }],
+      },
+      { from: 16.0, to: 17.4, rate: 1, vo: "t8", cam: { s: 1.25, y: 0.3 } },
+      {
+        from: 18.5, to: 20.6, rate: 1, vo: "t9", cam: { s: 1.3, y: 0.3 }, ding: true,
+        card: { title: "Call dentist", sub: "Scheduled · Thu Oct 8 · 7:00 AM" },
+        marks: [{ t: 18.8, x: 0.45, y: 0.168, w: 0.105, h: 0.072 }, { t: 19.4, x: 0.255, y: 0.362, w: 0.24, h: 0.024 }],
+      },
+      { from: 0.5, to: 4.6, rate: 1, vo: "t10", broll: { src: "video/viral-01/px-tcall.mp4", pos: 0.5, tall: true } },
+    ],
+  },
   {
     id: "DemoUGC",
     clip: "voice",
@@ -430,23 +573,69 @@ const TopShade: React.FC = () => (
   <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: 560, background: "linear-gradient(180deg, rgba(4,2,8,0.92) 0%, rgba(4,2,8,0.75) 55%, rgba(4,2,8,0) 100%)" }} />
 );
 
-const Caption: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+const Caption: React.FC<{ children: React.ReactNode; top?: number }> = ({ children, top = 80 }) => {
   const f = useCurrentFrame();
   const q = pop(f, 0, 16);
   return (
-    <div style={{ position: "absolute", top: 110, left: 60, right: 60, textAlign: "center", fontFamily: HEAD, fontWeight: 800, fontSize: 68, lineHeight: 1.12, opacity: q, transform: `translateY(${(1 - q) * 26}px)`, textShadow: "0 4px 24px rgba(0,0,0,0.8)" }}>
+    <div style={{ position: "absolute", top: top + 30, left: 60, right: 60, textAlign: "center", fontFamily: HEAD, fontWeight: 800, fontSize: 68, lineHeight: 1.12, opacity: q, transform: `translateY(${(1 - q) * 26}px)`, textShadow: "0 4px 24px rgba(0,0,0,0.8)" }}>
       {children}
     </div>
   );
 };
 
-const Hook: React.FC<{ hook: [string, string]; len: number }> = ({ hook, len }) => {
+// VSL captions: the voice line in chunks of up to 3 words, the spoken word lit in a purple pill.
+// Kokoro gives no timestamps, so word timing is spread by word length plus a pause after punctuation.
+const LINES = (VO_LINES as { lines: Record<string, string> }).lines;
+const WordCaption: React.FC<{ vo: string; y: number }> = ({ vo, y }) => {
+  const f = useCurrentFrame();
+  const words = LINES[vo].split(" ");
+  const weight = words.map((w) => w.length + 2 + (/[.,?!]$/.test(w) ? 5 : 0));
+  const total = weight.reduce((a, b) => a + b, 0);
+  const startOf: number[] = [];
+  weight.reduce((acc, w) => (startOf.push((acc / total) * VO[vo] * CLIP_FPS), acc + w), 0);
+  const chunks: number[][] = [[]];
+  words.forEach((w, i) => {
+    const cur = chunks[chunks.length - 1];
+    cur.push(i);
+    if ((cur.length === 3 || /[.,?!]$/.test(w)) && i < words.length - 1) chunks.push([]);
+  });
+  let active = 0;
+  while (active + 1 < words.length && f >= startOf[active + 1]) active++;
+  const chunk = chunks.find((c) => c.includes(active))!;
+  const inQ = pop(f, startOf[chunk[0]], 13);
+  return (
+    <div style={{ position: "absolute", left: 40, right: 40, top: y, display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "6px 18px", transform: `scale(${0.82 + inQ * 0.18})`, opacity: Math.min(1, inQ * 1.5) }}>
+      {chunk.map((i) => {
+        const on = i === active;
+        const q = pop(f, startOf[i], 12);
+        return (
+          <span
+            key={i}
+            style={{
+              fontFamily: CAP, fontWeight: 900, fontSize: 92, lineHeight: 1.08, textTransform: "uppercase", letterSpacing: -1,
+              color: "#fff", padding: "2px 18px", borderRadius: 18,
+              background: on ? C.primary : "transparent",
+              boxShadow: on ? "0 10px 30px rgba(124,58,237,0.55)" : "none",
+              WebkitTextStroke: on ? "0px" : "10px #0a0612", paintOrder: "stroke fill",
+              textShadow: "0 6px 22px rgba(0,0,0,0.65)",
+              transform: `scale(${on ? 1 + 0.08 * q : 1}) rotate(${on ? -2 : 0}deg)`,
+            }}
+          >
+            {words[i]}
+          </span>
+        );
+      })}
+    </div>
+  );
+};
+
+const Hook: React.FC<{ hook: [string, string]; len: number; top?: number }> = ({ hook, len, top = 80 }) => {
   const f = useCurrentFrame();
   const a = pop(f, 2, 15);
   const b = pop(f, 20, 11);
   const out = interpolate(f, [len - 8, len], [1, 0], clamp);
   return (
-    <div style={{ position: "absolute", top: 80, left: 50, right: 50, textAlign: "center", opacity: out, textShadow: "0 4px 24px rgba(0,0,0,0.8)" }}>
+    <div style={{ position: "absolute", top, left: 50, right: 50, textAlign: "center", opacity: out, textShadow: "0 4px 24px rgba(0,0,0,0.8)" }}>
       <div style={{ fontFamily: HEAD, fontWeight: 800, fontSize: 64, lineHeight: 1.12, color: C.muted, opacity: a, transform: `translateY(${(1 - a) * 24}px)` }}>{hook[0]}</div>
       <div style={{ fontFamily: HEAD, fontWeight: 800, fontSize: 104, lineHeight: 1.05, marginTop: 14, color: C.celebrate, opacity: b, transform: `scale(${0.8 + b * 0.2})` }}>{hook[1]}</div>
     </div>
@@ -535,7 +724,7 @@ const DoneCard: React.FC<{ title: string; sub: string; len: number }> = ({ title
   );
 };
 
-const Cta: React.FC<{ line?: [string, string] }> = ({ line }) => {
+const Cta: React.FC<{ line?: [string, string]; sub?: string; font?: string }> = ({ line, sub = "Free to download", font = HEAD }) => {
   const f = useCurrentFrame();
   const m = pop(f, 4, 10);
   const t = pop(f, 20);
@@ -547,7 +736,7 @@ const Cta: React.FC<{ line?: [string, string] }> = ({ line }) => {
         <AliveMascot src="mascots/foco_state_5_completion.png" size={440} mode="celebrate" />
       </div>
       <Img src={staticFile("foco-logo.png")} style={{ height: 116, marginTop: 26, opacity: t, transform: `scale(${0.8 + t * 0.2})` }} />
-      <div style={{ fontFamily: HEAD, fontWeight: 800, fontSize: 74, lineHeight: 1.12, textAlign: "center", marginTop: 36, opacity: s, transform: `translateY(${(1 - s) * 30}px)` }}>
+      <div style={{ fontFamily: font, fontWeight: font === CAP ? 900 : 800, fontSize: 74, lineHeight: 1.12, textAlign: "center", marginTop: 36, opacity: s, transform: `translateY(${(1 - s) * 30}px)` }}>
         {line ? (
           <>
             {line[0]}
@@ -566,7 +755,7 @@ const Cta: React.FC<{ line?: [string, string] }> = ({ line }) => {
         <Img src={staticFile("badges/app-store.png")} style={{ height: 108 }} />
         <Img src={staticFile("badges/google-play-cropped.png")} style={{ height: 108 }} />
       </div>
-      <div style={{ fontFamily: BODY, fontWeight: 700, fontSize: 40, color: C.muted, marginTop: 32, opacity: b }}>Free to download</div>
+      <div style={{ fontFamily: BODY, fontWeight: 700, fontSize: 40, color: C.muted, marginTop: 32, opacity: b }}>{sub}</div>
     </AbsoluteFill>
   );
 };
@@ -806,25 +995,27 @@ const Confetti: React.FC = () => {
 
 // 16:9 footage filling the 9:16 frame (the media Video ignores objectFit, so size + offset it by hand)
 const FILL_W = Math.round((1920 * 16) / 9);
-const FillVideo: React.FC<{ src: string; from?: number; rate?: number; pos: number; loop?: boolean }> = ({ src, from = 0, rate = 1, pos, loop }) => (
+const FillVideo: React.FC<{ src: string; from?: number; rate?: number; pos: number; loop?: boolean; w?: number }> = ({ src, from = 0, rate = 1, pos, loop, w = FILL_W }) => (
   <AbsoluteFill style={{ overflow: "hidden" }}>
-    <div style={{ position: "absolute", top: 0, left: Math.min(0, Math.max(1080 - FILL_W, 540 - FILL_W * pos)), width: FILL_W, height: 1920 }}>
-      <Video src={staticFile(src)} trimBefore={Math.round(from * CLIP_FPS)} playbackRate={rate} loop={loop} muted style={{ width: FILL_W, height: 1920 }} />
+    <div style={{ position: "absolute", top: 0, left: Math.min(0, Math.max(1080 - w, 540 - w * pos)), width: w, height: 1920 }}>
+      <Video src={staticFile(src)} trimBefore={Math.round(from * CLIP_FPS)} playbackRate={rate} loop={loop} muted style={{ width: w, height: 1920 }} />
     </div>
   </AbsoluteFill>
 );
 
 // Real-life footage cropped to 9:16, with an optional floating FOCO timer and a TikTok-style caption
-const BrollFull: React.FC<{ s: Seg; len: number }> = ({ s, len }) => {
+// joined = VSL mode: b-roll never fades through to the phone layer. It crossfades only over a previous b-roll
+// (soft) and stays opaque to the end, otherwise it hard-cuts in and out.
+const BrollFull: React.FC<{ s: Seg; len: number; joined?: boolean; soft?: boolean }> = ({ s, len, joined, soft }) => {
   const f = useCurrentFrame();
   const b = s.broll!;
-  const fade = interpolate(f, [0, 6, len - 6, len], [0, 1, 1, 0], clamp);
+  const fade = joined ? (soft ? interpolate(f, [0, 6], [0, 1], clamp) : 1) : interpolate(f, [0, 6, len - 6, len], [0, 1, 1, 0], clamp);
   const q = pop(f, 10, 13);
   const left = b.timer !== undefined ? Math.max(0, b.timer - Math.floor((f / CLIP_FPS) * 1)) : 0;
   const cap = pop(f, 4, 15);
   return (
     <AbsoluteFill style={{ opacity: fade }}>
-      <FillVideo src={b.src} from={s.from} rate={s.rate} pos={b.pos} />
+      <FillVideo src={b.src} from={s.from} rate={rateOf(s)} pos={b.pos} w={b.tall ? 1080 : undefined} />
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 60%, rgba(0,0,0,0.55) 100%)" }} />
       {b.timer !== undefined ? (
         <div style={{ position: "absolute", top: 230, right: 50, display: "flex", alignItems: "center", gap: 18, padding: "16px 30px 16px 16px", borderRadius: 999, background: "rgba(10,6,20,0.82)", border: `3px solid ${C.green}`, boxShadow: "0 18px 50px rgba(0,0,0,0.5)", transform: `scale(${q})`, transformOrigin: "100% 50%" }}>
@@ -847,11 +1038,11 @@ const BrollFull: React.FC<{ s: Seg; len: number }> = ({ s, len }) => {
 };
 
 // Blurred footage behind the phone (the "where this happens" layer)
-const BlurBg: React.FC<{ src: string; len: number }> = ({ src, len }) => {
+const BlurBg: React.FC<{ src: string; len: number; w?: number }> = ({ src, len, w }) => {
   const rate = 10 / (len / CLIP_FPS) > 1 ? 1 : 0.6;
   return (
     <AbsoluteFill style={{ filter: "blur(22px) brightness(0.42) saturate(1.2)", transform: "scale(1.1)" }}>
-      <FillVideo src={src} rate={rate} pos={0.4} loop />
+      <FillVideo src={src} rate={rate} pos={0.4} loop w={w} />
     </AbsoluteFill>
   );
 };
@@ -936,20 +1127,29 @@ export const ClipDemo: React.FC<{ id: string }> = ({ id }) => {
         </Sequence>
       ) : null}
       <Sequence from={P} durationInFrames={end}>
-        {cut.bg ? <BlurBg src={cut.bg} len={end} /> : null}
+        {cut.bg ? <BlurBg src={cut.bg} len={end} w={cut.bgTall ? 1080 : undefined} /> : null}
         <Phone cut={cut} len={end} />
         <TopShade />
         {cut.segs.map((s, i) =>
           s.broll ? (
-            <Sequence key={`broll${i}`} from={out[i]} durationInFrames={segLen(s)} layout="none">
-              <BrollFull s={s} len={segLen(s)} />
+            <Sequence key={`broll${i}`} from={out[i]} durationInFrames={segLen(s) + (cut.vsl && cut.segs[i + 1]?.broll ? 6 : 0)} layout="none">
+              <BrollFull s={s} len={segLen(s)} joined={cut.vsl} soft={!!cut.segs[i - 1]?.broll} />
             </Sequence>
           ) : null,
         )}
         {cut.stages ? <Stages cut={cut} showFrom={cut.intro ? 0 : HOOK} /> : null}
-        {cut.intro ? null : (
+        {cut.vsl
+          ? cut.segs.map((s, i) =>
+              s.vo ? (
+                <Sequence key={`wc${i}`} from={out[i] + VO_LEAD} durationInFrames={Math.min(segLen(s) - VO_LEAD, Math.ceil(VO[s.vo] * CLIP_FPS) + 8)} layout="none">
+                  <WordCaption vo={s.vo} y={s.broll ? 1180 : (cut.top ?? 80) + 10} />
+                </Sequence>
+              ) : null,
+            )
+          : null}
+        {cut.intro || cut.vsl ? null : (
           <Sequence durationInFrames={HOOK} layout="none">
-            <Hook hook={cut.hook} len={HOOK} />
+            <Hook hook={cut.hook} len={HOOK} top={cut.top} />
           </Sequence>
         )}
         {cut.segs.map((s, i) =>
@@ -966,7 +1166,7 @@ export const ClipDemo: React.FC<{ id: string }> = ({ id }) => {
           if (until - from < 20) return null;
           return (
             <Sequence key={i} from={from} durationInFrames={until - from} layout="none">
-              <Caption>{s.caption}</Caption>
+              <Caption top={cut.top}>{s.caption}</Caption>
             </Sequence>
           );
         })}
@@ -984,7 +1184,7 @@ export const ClipDemo: React.FC<{ id: string }> = ({ id }) => {
         )}
       </Sequence>
       <Sequence from={P + end}>
-        <Cta line={cut.cta} />
+        <Cta line={cut.cta} sub={cut.ctaSub} font={cut.vsl ? CAP : HEAD} />
       </Sequence>
       <Audio src={staticFile("music/dreamscape.mp3")} trimBefore={(cut.musicFrom ?? 0) * CLIP_FPS} volume={music} />
       {vo.map((v) => (

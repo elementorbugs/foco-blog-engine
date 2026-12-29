@@ -1,0 +1,79 @@
+{
+  "assets/user/a-1d101da1-laptop.jpg": {
+    "textZone": {
+      "region": "top",
+      "luminance": 0.609,
+      "busy": 0.404
+    }
+  },
+  "assets/user/a-24748745-monitor.jpg": {
+    "textZone": {
+      "region": "bottom",
+      "luminance": 0.309,
+      "busy": 0.37
+    }
+  },
+  "assets/user/a-1d6ec790-paper.jpg": {
+    "textZone": {
+      "region": "bottom",
+      "luminance": 0.389,
+      "busy": 0.326
+    }
+  },
+  "assets/user/a-65326758-floor.jpg": {
+    "textZone": {
+      "region": "middle",
+      "luminance": 0.302,
+      "busy": 0.452
+    }
+  },
+  "assets/user/a-6e2d59a7-s2.jpg": {
+    "textZone": {
+      "region": "top",
+      "luminance": 0.533,
+      "busy": 0.286
+    }
+  },
+  "assets/user/a-a7178cc1-done.jpg": {
+    "textZone": {
+      "region": "left",
+      "luminance": 0.487,
+      "busy": 0.478
+    }
+  },
+  "assets/user/a-6c5122c4-cut2.png": {
+    "textZone": {
+      "region": "top",
+      "luminance": 0.816,
+      "busy": 0.322
+    }
+  },
+  "assets/user/a-cf3af790-cut5.png": {
+    "textZone": {
+      "region": "top",
+      "luminance": 0.812,
+      "busy": 0.409
+    }
+  },
+  "assets/user/a-f3ccc964-cut7.png": {
+    "textZone": {
+      "region": "right",
+      "luminance": 0.836,
+      "busy": 0.25
+    }
+  },
+  "assets/user/a-26591612-foco-icon.png": {
+    "textZone": {
+      "region": "top",
+      "luminance": 0.24,
+      "busy": 0.163
+    }
+  },
+  "assets/user/a-740e671f-badge-google-play.png": {
+    "textZone": {
+      "region": "top",
+      "luminance": 0.113,
+      "busy": 0.537
+    }
+  }
+}

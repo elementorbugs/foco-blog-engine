@@ -1,0 +1,6 @@
+[{ "name": "clarify-app-review-showcase", "app": "Clarify", "icon": "app-icon-clarify.jpg", "line": "A to-do list, focus timer and lessons from the makers of Fabulous", "accent": "#1E8AA0",
+   "chips": ["Timed to-do lists", "Immersive focus timer", "Goals and streaks"],
+   "shots": [{ "img": "clarify-2.jpg", "top": 0.2 }, { "img": "clarify-5.jpg", "top": 0.2 }, { "img": "clarify-4.jpg", "top": 0.2 }] },
+ { "name": "clarify-ai-coaches", "app": "Clarify", "icon": "app-icon-clarify.jpg", "line": "AI coaches pitched as a body-doubling partner", "accent": "#7B5CD6",
+   "chips": ["Time Sculptor", "Focus Toolkit", "Motivation Booster"],
+   "shots": [{ "img": "clarify-3.jpg", "box": {"l":0.0,"t":0.0,"r":1.0,"b":1.0}, "card": true }, { "img": "clarify-1.jpg", "box": {"l":0.0,"t":0.0,"r":1.0,"b":1.0}, "card": true }] }]

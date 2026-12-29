@@ -349,11 +349,17 @@ function extractInternalLinks(content) {
   return [...slugs];
 }
 
-function checkSlugInWp(slug) {
+// Posts first, then pages (tool pages like /body-doubling/ and /visual-timer/ are Pages)
+async function checkSlugInWp(slug) {
+  const post = await checkSlugOfType(slug, 'posts');
+  return post.exists ? post : checkSlugOfType(slug, 'pages');
+}
+
+function checkSlugOfType(slug, type) {
   return new Promise(resolve => {
     const req = https.request({
       hostname: WP_HOST,
-      path: `/wp-json/wp/v2/posts?slug=${encodeURIComponent(slug)}&status=any&_fields=id,status`,
+      path: `/wp-json/wp/v2/${type}?slug=${encodeURIComponent(slug)}&status=any&_fields=id,status`,
       method: 'GET', headers: { Authorization: 'Basic ' + auth },
     }, r => {
       let chunks = [];
@@ -393,7 +399,7 @@ async function validateInternalLinks(content) {
 // Outbound links to these get rel="nofollow" so we never pass equity to a competitor.
 // NOT competitors (stay dofollow as authority citations): *.gov, *.edu, nih.gov, cdc.gov,
 // chadd.org, pubmed, nature.com, russellbarkley.org, who.int, etc.
-const COMPETITOR_RE = /(?:additudemag|healthline|verywellmind|psychcentral|choosingtherapy|webmd|psychologytoday|getinflow|focusmate|flowclub|tiimoapp|goblin\.tools|sunsama|brili|llamalife|routinery|saner\.ai|usemotion|todoist|structured\.app|amazingmarvin|forestapp|appfinca|habitica|ticktick|finchcare|yourfocusfriend|honeybgames)/i;
+const COMPETITOR_RE = /(?:additudemag|healthline|verywellmind|psychcentral|choosingtherapy|webmd|psychologytoday|getinflow|focusmate|flowclub|tiimoapp|goblin\.tools|sunsama|brili|llamalife|routinery|saner\.ai|usemotion|todoist|structured\.app|amazingmarvin|forestapp|appfinca|habitica|ticktick|finchcare|yourfocusfriend|honeybgames|brain.fm|endel.io|mynoise|opalapp|getbrick|lofi.town|theliven|bepresentapp|thefabulous)/i;
 
 function autoFixExternalLinks(content) {
   let fixed = 0;

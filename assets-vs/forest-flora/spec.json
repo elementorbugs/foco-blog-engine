@@ -1,0 +1,60 @@
+[
+ {
+  "name": "forest-vs-flora-forest",
+  "app": "Forest",
+  "icon": "C:/Users/USER/foco website/foco-video/public/apps/forest-icon.png",
+  "line": "Stay off your phone and a tree grows",
+  "accent": "#3BAF8C",
+  "chips": [
+   "Free + Forest Plus",
+   "Grow trees with friends",
+   "Stats and focus tags"
+  ],
+  "shots": [
+   {
+    "img": "C:/Users/USER/foco website/foco-video/public/apps/forest-4.png",
+    "top": 0.31,
+    "bottom": 1
+   },
+   {
+    "img": "C:/Users/USER/foco website/foco-video/public/apps/forest-7.png",
+    "top": 0.31,
+    "bottom": 1
+   },
+   {
+    "img": "C:/Users/USER/foco website/foco-video/public/apps/forest-6.png",
+    "top": 0.31,
+    "bottom": 1
+   }
+  ]
+ },
+ {
+  "name": "forest-vs-flora-flora",
+  "app": "Flora",
+  "icon": "C:/Users/USER/foco website/foco-video/public/apps/flora-icon.png",
+  "line": "A focus tree plus to-dos and habits",
+  "accent": "#1BA9C2",
+  "chips": [
+   "Free with in-app purchases",
+   "Focus trees with friends",
+   "To-do list + habit tracker"
+  ],
+  "shots": [
+   {
+    "img": "C:/Users/USER/foco website/foco-video/public/apps/flora-1.png",
+    "top": 0.16,
+    "bottom": 1
+   },
+   {
+    "img": "C:/Users/USER/foco website/foco-video/public/apps/flora-6.png",
+    "top": 0.2,
+    "bottom": 1
+   },
+   {
+    "img": "C:/Users/USER/foco website/foco-video/public/apps/flora-8.png",
+    "top": 0.2,
+    "bottom": 1
+   }
+  ]
+ }
+]

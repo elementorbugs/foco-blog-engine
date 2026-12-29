@@ -1,0 +1,58 @@
+{
+  "assets/user/a-de58a007-foco-icon.png": {
+    "textZone": {
+      "region": "top",
+      "luminance": 0.24,
+      "busy": 0.163
+    }
+  },
+  "assets/user/a-4bb637bc-girl-stuck.png": {
+    "textZone": {
+      "region": "top",
+      "luminance": 0.228,
+      "busy": 0.073
+    }
+  },
+  "assets/user/a-cf636792-girl-smile.png": {
+    "textZone": {
+      "region": "top",
+      "luminance": 0.22,
+      "busy": 0.07
+    }
+  },
+  "assets/user/a-088ec567-girl-slump.png": {
+    "textZone": {
+      "region": "top",
+      "luminance": 0.229,
+      "busy": 0.06
+    }
+  },
+  "assets/user/a-d7382c0e-badge-google-play.png": {
+    "textZone": {
+      "region": "top",
+      "luminance": 0.113,
+      "busy": 0.537
+    }
+  },
+  "assets/user/a-946f46b4-plate-page2.png": {
+    "textZone": {
+      "region": "middle",
+      "luminance": 0.634,
+      "busy": 0.084
+    }
+  },
+  "assets/user/a-fa6c517d-girl-scroll.png": {
+    "textZone": {
+      "region": "top",
+      "luminance": 0.273,
+      "busy": 0.062
+    }
+  },
+  "assets/user/a-6f8cbf55-plate-desk.png": {
+    "textZone": {
+      "region": "bottom",
+      "luminance": 0.59,
+      "busy": 0.078
+    }
+  }
+}

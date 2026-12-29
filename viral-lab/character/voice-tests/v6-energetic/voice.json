@@ -1,0 +1,9 @@
+{
+  "pitch_median_hz": 140.1,
+  "voice": "male",
+  "pitch_range_semitones": 11.9,
+  "pitch_movement_sd": 4.49,
+  "loudness_swing_db": 7.6,
+  "pauses_per_10s": 4.5,
+  "pause_time_pct": 14.6
+}

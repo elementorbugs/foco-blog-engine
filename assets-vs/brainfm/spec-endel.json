@@ -1,0 +1,3 @@
+[{ "name": "endel-focus-and-sleep", "app": "Endel", "icon": "endel-icon.png", "line": "Focus and Sleep soundscapes that follow your energy through the day", "accent": "#5B6B8C", "accent2": "#7C3AED",
+   "chips": ["Focus, Sleep, Relax, Move", "Changes with time of day", "Works offline"],
+   "shots": [{ "img": "endel-4.jpg", "box": {"l":0.15,"t":0.2,"r":0.85,"b":0.575} }, { "img": "endel-5.jpg", "box": {"l":0.15,"t":0.2,"r":0.85,"b":0.575} }] }]

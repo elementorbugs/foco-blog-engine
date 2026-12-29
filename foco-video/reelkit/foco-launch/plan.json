@@ -1,0 +1,27 @@
+{
+  "title": "FOCO: Can't start? Start with FOCO.",
+  "aspect": "9:16",
+  "mode": "motion",
+  "voice": "none",
+  "captions": "none",
+  "scenes": [
+    { "id": "hook", "narration": "", "seconds": 2.1, "treatment": "motion-graphic", "onScreenText": ["Can't start?"], "imagePrompt": null, "clipPrompt": null, "shareable": false, "imageTags": [], "userAssetIds": [],
+      "notes": "Launch film, about 19 s, no voice. Look: one calm near-black ground (#040208) with a slow violet aurora, ONE accent (FOCO purple #7C3AED, lilac for small text), orange only on the win. One hero object carried across cuts: the phone with FOCO's real screens, re-posed in 3D every scene. Type sits ABOVE the phone, never over it. Colour script: dark, dark, dark, dark, dark, dark, dark, dark, dark (one ground). Hook: the question lands word by word, big." },
+    { "id": "pile", "narration": "", "seconds": 1.6, "treatment": "motion-graphic", "onScreenText": ["Reply to emails", "Clean the kitchen", "Pay the bill"], "imagePrompt": null, "clipPrompt": null, "shareable": false, "imageTags": [], "userAssetIds": [],
+      "notes": "The pile: task chips fly in from every side, stack up and start to shake. The feeling of too many things." },
+    { "id": "one", "narration": "", "seconds": 0.6, "treatment": "motion-graphic", "onScreenText": ["Just one."], "imagePrompt": null, "clipPrompt": null, "shareable": false, "imageTags": [], "userAssetIds": [],
+      "notes": "Short hit after a flash: two words, the turn of the film." },
+    { "id": "tell", "narration": "", "seconds": 2.7, "treatment": "motion-graphic", "onScreenText": ["Tell FOCO the task"], "imagePrompt": null, "clipPrompt": null, "shareable": false, "imageTags": [], "userAssetIds": ["a-a7c915ac"],
+      "notes": "The phone arrives from below, tilted, and settles. Real chat screen. Headline above it." },
+    { "id": "split", "narration": "", "seconds": 3.2, "treatment": "motion-graphic", "onScreenText": ["It makes it tiny", "Open your inbox", "Flag 3 urgent emails", "Draft the first reply"], "imagePrompt": null, "clipPrompt": null, "shareable": false, "imageTags": [], "userAssetIds": ["a-346cf38f"],
+      "notes": "Same phone turns to the other side, real steps screen. Three numbered step chips fly out of the phone, one per beat. The longest shot." },
+    { "id": "focus", "narration": "", "seconds": 2.7, "treatment": "motion-graphic", "onScreenText": ["And stays with you"], "imagePrompt": null, "clipPrompt": null, "shareable": false, "imageTags": [], "userAssetIds": ["a-3637df44"],
+      "notes": "Phone turns back, real focus timer. A calm ring pulses behind it. The rest before the win: fewer sounds." },
+    { "id": "hit", "narration": "", "seconds": 0.6, "treatment": "motion-graphic", "onScreenText": ["Done."], "imagePrompt": null, "clipPrompt": null, "shareable": false, "imageTags": [], "userAssetIds": [],
+      "notes": "One word in orange after a flash." },
+    { "id": "done", "narration": "", "seconds": 2.1, "treatment": "motion-graphic", "onScreenText": ["You did it."], "imagePrompt": null, "clipPrompt": null, "shareable": false, "imageTags": [], "userAssetIds": ["a-b27ee421"],
+      "notes": "Phone faces the camera, real You did it screen, confetti dots burst from behind it." },
+    { "id": "end", "narration": "", "seconds": 3.2, "treatment": "motion-graphic", "onScreenText": ["Can't start?", "Start with FOCO.", "App Store · Google Play"], "imagePrompt": null, "clipPrompt": null, "shareable": false, "imageTags": [], "userAssetIds": ["a-45c54aa2"],
+      "notes": "End card: the app icon lands with a glow, the line under it, where to get it. A clear second before it." }
+  ]
+}

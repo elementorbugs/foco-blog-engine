@@ -1,0 +1,6 @@
+[{ "name": "focusmate-review-showcase", "app": "Focusmate", "icon": "fm-icon.png", "line": "Book a 25, 50 or 75 minute video session with a stranger and work side by side", "accent": "#4F46E5", "accent2": "#F59E0B",
+   "chips": ["Camera on, mic optional", "3 free sessions a week", "Web only, no app"],
+   "web": { "img": "fm-home-crop.png", "url": "focusmate.com" } },
+ { "name": "foco-focus-room-no-camera", "app": "Focus Room", "icon": "foco-text-icon.png", "line": "Our free live body doubling room: no camera, no account, no booking", "accent": "#7C3AED", "accent2": "#C026D3",
+   "chips": ["Pick 15 to 90 minutes", "Say what you're working on", "Send kind words to the table"],
+   "shots": [{ "img": "room-seat.png", "card": true, "box": {"l":0,"t":0,"r":1,"b":1} }, { "img": "room-kind.png", "card": true, "box": {"l":0,"t":0,"r":1,"b":1} }] }]

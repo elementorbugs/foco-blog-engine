@@ -148,7 +148,7 @@ Allow all major AI crawlers explicitly: GPTBot, ChatGPT-User, PerplexityBot, Cla
 | Glossary | `DefinedTermSet` |
 | Research/data posts | `Dataset` |
 | App comparisons | `SoftwareApplication` + `Review` |
-| All posts | `Article` baseline |
+| All posts | `BlogPosting` baseline, output by RankMath (never inject a second Article: deduped 2026-10-20, `scripts/fix-duplicate-article-schema.js`) |
 
 Most ADHD blogs ship `FAQPage` and stop. We layer schema by content type - that's the authority signal AI engines trigger on.
 
@@ -159,7 +159,7 @@ Set in RankMath → Titles & Meta → Local SEO. The site-wide brand entity must
 - `https://www.youtube.com/@FOCO-ADHDCOMPANION`
 - `https://www.pinterest.com/FOC0_ADHD_APP/` (note: handle uses a zero "FOC0", not letter O)
 - `https://play.google.com/store/apps/details?id=com.adiben.foco` (Android app, LIVE 2026-07-02 — strongest brand-entity signal)
-- `https://apps.apple.com/us/app/foco-adhd-task-planner/id6762489184` (iOS app "FOCO - ADHD Task Planner", LIVE 2026-07-26, free, iOS 13+, iPhone + iPad)
+- `https://apps.apple.com/us/app/foco-adhd-task-planner/id6762489184` (iOS app, LIVE 2026-07-26, free download, iOS 13+, iPhone + iPad). Store name changes with ASO tests (Adi edits it in App Store Connect; "ADHD Planner Organizer : FOCO" as of 2026-10-20), so read the current name from `https://itunes.apple.com/lookup?id=6762489184&country=us` before quoting it. The id-based URL keeps working whatever the name.
 
 **Store links: which URL form to use where.** In page copy and buttons use the storefront-neutral `https://apps.apple.com/app/id6762489184`, which routes each visitor to their own country's App Store. Never paste a country-prefixed URL (`/sk/`, `/il/`) into the site: it pins international visitors to one storefront. In `sameAs` and other schema use Apple's canonical `https://apps.apple.com/us/app/foco-adhd-task-planner/id6762489184`. The same list is hardcoded in `create-post.js` (Organization schema) so every new post carries it; keep the two in sync.
 Entity type confirmed live as **Organization** (was Person) on 2026-07-02.
@@ -262,7 +262,7 @@ node create-post.js posts-new/post-{slug}.html \
 7. **Inject TL;DR** if missing - generates 40-60 word answer-style summary, wraps in `<div class="foco-tldr">`.
 8. **Rebuild SVG charts** from `chart-configs.js` (strips existing + re-injects fresh).
 9. **Inline images** - auto-fetches ~3 Pexels images using keyword + H2 section context. Skipped if no `.pexels-key` or `--skip-pexels`.
-10. **Build + inject schema** - Article (always) + FAQPage (if FAQ H2 present) + HowTo (if procedural post detected via `--howto` flag).
+10. **Build + inject schema** - FAQPage (if FAQ H2 present) + HowTo (if `--howto`) + Organization with RankMath's `@id` (`https://www.tryfoco.com/#organization`) so it merges into one entity. The article entity is RankMath's BlogPosting; the pipeline strips any old Article block.
 11. **Push to WP** - CREATE if new (status=draft); UPDATE if exists (preserves current status, never demotes published→draft). If `--publish` AND post count ≥ 11, sets status=publish.
 12. **Set RankMath focus keyword** via `/wp-json/rankmath/v1/updateMeta`.
 13. **Set RankMath pillar flag** if `--pillar`.

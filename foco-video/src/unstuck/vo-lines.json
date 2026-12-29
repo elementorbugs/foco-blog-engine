@@ -1,0 +1,40 @@
+{
+  "voice": "af_heart",
+  "fast": [
+    "x0",
+    "x6",
+    "x7",
+    "x8"
+  ],
+  "lines": {
+    "k1": "Every ranking video saves number one for the end.",
+    "k2": "But you have ADHD. You're not making it to the end.",
+    "k3": "So we're starting with number one.",
+    "k4": "Eight planner apps, ranked by one question. Does it actually help you start?",
+    "k5": "Full disclosure, we make number one. So judge it harder.",
+    "f1": "Number one. FOCO.",
+    "f2": "This is what stuck looks like. One deck to finish, and your whole brain just freezes.",
+    "f3": "FOCO breaks it into tiny first steps, a few minutes each.",
+    "f4": "Then it's one timer, and one task.",
+    "f5": "Can't even type it? Say it out loud, or scan your handwritten list.",
+    "f6": "Everything lands in one day calendar, with focus sounds, streaks, and a companion that works next to you.",
+    "f7": "And when you freeze anyway, you talk it out, and it hands you the next step.",
+    "f8": "It's built for the moment before you start. That's why it's number one.",
+    "d1": "Okay. Number two is",
+    "d2": "And, we lost you. That's fine. That's exactly why number one went first.",
+    "g1": "Number two. Goblin Tools. Type a task, and Magic To Do splits it into steps. The spice level sets how small.",
+    "g2": "A brilliant quick breakdown. It's a set of helpers, though, not a planner.",
+    "l1": "Number three. Llama Life. Every task gets its own countdown, so drifting gets loud.",
+    "l2": "You still decide what goes on the list.",
+    "t1": "Number four. Tiimo. A calm, visual day for time blindness, with an AI brain dump.",
+    "t2": "It can break tasks into steps too, but it's built around planning your whole day.",
+    "s1": "Number five. Structured. Your whole day as one timeline you can actually see.",
+    "s2": "Its AI can split tasks into subtasks, but only on the newest iPhones.",
+    "x0": "Speed round, because we can see you reaching for your phone.",
+    "x6": "Six. Sunsama. A calm daily ritual for overplanners. Easy to skip on a bad day.",
+    "x7": "Seven. Motion. AI schedules your calendar for you. A lot of system to set up.",
+    "x8": "Eight. Todoist. Catches everything. Doesn't help you start any of it.",
+    "o1": "So if starting is the hard part, start with number one.",
+    "o2": "And if you missed half of this, don't worry. It loops."
+  }
+}

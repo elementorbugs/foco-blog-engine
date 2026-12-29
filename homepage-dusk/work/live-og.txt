@@ -1,0 +1,14 @@
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="FOCO: The ADHD App for Task Paralysis &amp; Body Doubling" />
+<meta property="og:description" content="Stuck in task paralysis? FOCO is an ADHD app that gives you one subtask at a time, with an AI body doubling companion that stays while you work." />
+<meta property="og:url" content="https://www.tryfoco.com/" />
+<meta property="og:site_name" content="Foco ADHD Planner App" />
+<meta property="og:updated_time" content="2026-11-26T16:35:22+00:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="FOCO: The ADHD App for Task Paralysis &amp; Body Doubling" />
+<meta name="twitter:description" content="Stuck in task paralysis? FOCO is an ADHD app that gives you one subtask at a time, with an AI body doubling companion that stays while you work." />
+<meta name="twitter:label1" content="Written by" />
+<meta name="twitter:data1" content="ADI BEN ELYAHU" />
+<meta name="twitter:label2" content="Time to read" />
+<meta name="twitter:data2" content="5 minutes" />

@@ -1,0 +1,34 @@
+{
+ "format": "applist",
+ "hook": "ADHD + a messy room?",
+ "items": [
+  {
+   "name": "FOCO",
+   "job": "Tiny first steps",
+   "icon": "factory/icons/foco.png"
+  },
+  {
+   "name": "Habitica",
+   "job": "Earn gold and XP",
+   "icon": "factory/icons/habitica.png"
+  },
+  {
+   "name": "Finch",
+   "job": "Tiny daily goals",
+   "icon": "factory/icons/finch.png"
+  },
+  {
+   "name": "Brain.fm",
+   "job": "ADHD mode",
+   "icon": "factory/icons/brainfm.png"
+  },
+  {
+   "name": "MindShift CBT",
+   "job": "Thought journal",
+   "icon": "factory/icons/mindshift.png"
+  }
+ ],
+ "broll": "factory/broll/messy-room-8453727.mp4",
+ "music": "factory/musiclib/carefree.mp3",
+ "end": "Links in the description"
+}

@@ -1,0 +1,6 @@
+{
+  "edgeVoice": "en-US-AndrewNeural",
+  "edgeRate": "+8%",
+  "text": "Nobody wants to admit this, but people with ADHD can spend three hours avoiding a task that takes ten minutes. Not because it's hard. Because starting feels like jumping into cold water. So the brain finds anything else to do. Water the plants. Sort the bookshelf. Check the phone, again. And then, at eleven at night, the ten minute task gets done in, yes, ten minutes. The trick isn't more willpower. It's a smaller first step. Not answer the email. Just open it. That's exactly what FOCO does. It turns the scary task into one tiny first step, and sits with you while you take it.",
+  "scenes": [["Nobody wants to", "a1"], ["Not because it's", "a2"], ["So the brain", "b1"], ["And then, at", "c1"], ["The trick isn't", "c2"], ["That's exactly what", "d1"]]
+}

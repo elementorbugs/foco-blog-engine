@@ -1,223 +1,853 @@
 {
-  "startDate": "2026-09-14",
-  "endDate": "2026-10-11",
+  "startDate": "2026-08-30",
+  "endDate": "2026-11-27",
   "rows": [
     {
+      "page": "https://www.tryfoco.com/aligned-app-review/",
+      "clicks": 420,
+      "impressions": 20042,
+      "ctr": 0.020955992415926553,
+      "position": 5.559774473605429
+    },
+    {
       "page": "https://www.tryfoco.com/",
-      "clicks": 66,
-      "impressions": 1986,
-      "ctr": 0.03323262839879154,
-      "position": 5.22809667673716
+      "clicks": 295,
+      "impressions": 11200,
+      "ctr": 0.026339285714285714,
+      "position": 5.214553571428572
+    },
+    {
+      "page": "https://www.tryfoco.com/best-free-adhd-apps/",
+      "clicks": 89,
+      "impressions": 2890,
+      "ctr": 0.030795847750865052,
+      "position": 9.429065743944637
     },
     {
       "page": "https://www.tryfoco.com/best-adhd-app/",
-      "clicks": 34,
-      "impressions": 2280,
-      "ctr": 0.014912280701754385,
-      "position": 11.589035087719298
-    },
-    {
-      "page": "https://www.tryfoco.com/best-apps-for-adhd-task-paralysis/",
-      "clicks": 24,
-      "impressions": 443,
-      "ctr": 0.05417607223476298,
-      "position": 7.27313769751693
+      "clicks": 87,
+      "impressions": 7865,
+      "ctr": 0.011061665607120153,
+      "position": 14.93006993006993
     },
     {
       "page": "https://www.tryfoco.com/goblin-tools-alternative/",
-      "clicks": 24,
-      "impressions": 736,
-      "ctr": 0.03260869565217391,
-      "position": 6.380434782608695
+      "clicks": 79,
+      "impressions": 2612,
+      "ctr": 0.03024502297090352,
+      "position": 6.3644716692189895
     },
     {
-      "page": "https://www.tryfoco.com/aligned-app-review/",
-      "clicks": 18,
-      "impressions": 958,
-      "ctr": 0.018789144050104383,
-      "position": 6.891440501043841
+      "page": "https://www.tryfoco.com/chillio-app-review/",
+      "clicks": 74,
+      "impressions": 9365,
+      "ctr": 0.00790176187933796,
+      "position": 7.9856914041644425
+    },
+    {
+      "page": "https://www.tryfoco.com/best-apps-for-adhd-task-paralysis/",
+      "clicks": 73,
+      "impressions": 1574,
+      "ctr": 0.04637865311308768,
+      "position": 6.915501905972046
     },
     {
       "page": "https://www.tryfoco.com/adhd-weekly-planner/",
-      "clicks": 17,
-      "impressions": 170,
-      "ctr": 0.1,
-      "position": 7.2823529411764705
+      "clicks": 72,
+      "impressions": 855,
+      "ctr": 0.08421052631578947,
+      "position": 8.464327485380117
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-visual-schedule/",
+      "clicks": 65,
+      "impressions": 876,
+      "ctr": 0.07420091324200913,
+      "position": 9.065068493150685
     },
     {
       "page": "https://www.tryfoco.com/adhd-task-initiation-research/",
-      "clicks": 16,
-      "impressions": 2862,
-      "ctr": 0.005590496156533892,
-      "position": 8.732704402515722
+      "clicks": 51,
+      "impressions": 7748,
+      "ctr": 0.006582343830665978,
+      "position": 9.285751161590088
     },
     {
-      "page": "https://www.tryfoco.com/best-apps-for-adults-with-adhd/",
-      "clicks": 7,
-      "impressions": 1087,
-      "ctr": 0.006439742410303588,
-      "position": 42.33946642134315
+      "page": "https://www.tryfoco.com/focus-friend-app-review/",
+      "clicks": 50,
+      "impressions": 5357,
+      "ctr": 0.009333582228859437,
+      "position": 7.164084375583349
     },
     {
-      "page": "https://www.tryfoco.com/inflow-review/",
-      "clicks": 7,
-      "impressions": 926,
-      "ctr": 0.00755939524838013,
-      "position": 9.23110151187905
+      "page": "https://www.tryfoco.com/bepresent-app-review/",
+      "clicks": 47,
+      "impressions": 6439,
+      "ctr": 0.0072992700729927005,
+      "position": 7.01009473520733
     },
     {
       "page": "https://www.tryfoco.com/structured-app-alternative/",
-      "clicks": 7,
-      "impressions": 740,
-      "ctr": 0.00945945945945946,
-      "position": 8.233783783783784
+      "clicks": 43,
+      "impressions": 3023,
+      "ctr": 0.014224280516043665,
+      "position": 6.500165398610652
     },
     {
-      "page": "https://www.tryfoco.com/best-adhd-apps-for-adult-women/",
-      "clicks": 6,
-      "impressions": 312,
-      "ctr": 0.019230769230769232,
-      "position": 10.740384615384615
+      "page": "https://www.tryfoco.com/lofi-town-review/",
+      "clicks": 37,
+      "impressions": 9368,
+      "ctr": 0.003949615713065756,
+      "position": 6.567463706233988
     },
     {
-      "page": "https://www.tryfoco.com/family-calendar-apps-for-adhd-moms/",
-      "clicks": 6,
-      "impressions": 312,
-      "ctr": 0.019230769230769232,
-      "position": 8.112179487179487
+      "page": "https://www.tryfoco.com/mindflow-ai-review/",
+      "clicks": 32,
+      "impressions": 2923,
+      "ctr": 0.01094765651727677,
+      "position": 7.048238111529251
     },
     {
-      "page": "https://www.tryfoco.com/get-foco/",
-      "clicks": 5,
-      "impressions": 438,
-      "ctr": 0.01141552511415525,
-      "position": 5.472602739726027
-    },
-    {
-      "page": "https://www.tryfoco.com/adhd-meal-planner/",
-      "clicks": 4,
-      "impressions": 22,
-      "ctr": 0.18181818181818182,
-      "position": 5.136363636363637
-    },
-    {
-      "page": "https://www.tryfoco.com/adhd-tools/",
-      "clicks": 4,
-      "impressions": 109,
-      "ctr": 0.03669724770642202,
-      "position": 4.073394495412844
-    },
-    {
-      "page": "https://www.tryfoco.com/best-adhd-planner/",
-      "clicks": 4,
-      "impressions": 966,
-      "ctr": 0.004140786749482402,
-      "position": 28.74327122153209
-    },
-    {
-      "page": "https://www.tryfoco.com/tiimo-vs-structured/",
-      "clicks": 4,
-      "impressions": 248,
-      "ctr": 0.016129032258064516,
-      "position": 7.983870967741935
+      "page": "https://www.tryfoco.com/ticktick-vs-structured/",
+      "clicks": 32,
+      "impressions": 727,
+      "ctr": 0.04401650618982118,
+      "position": 4.485557083906465
     },
     {
       "page": "https://www.tryfoco.com/russell-barkley-executive-function-model/",
-      "clicks": 3,
-      "impressions": 94,
-      "ctr": 0.031914893617021274,
-      "position": 8.085106382978722
+      "clicks": 30,
+      "impressions": 1102,
+      "ctr": 0.02722323049001815,
+      "position": 7.245916515426497
+    },
+    {
+      "page": "https://www.tryfoco.com/body-doubling/",
+      "clicks": 29,
+      "impressions": 441,
+      "ctr": 0.06575963718820861,
+      "position": 10.793650793650794
+    },
+    {
+      "page": "https://www.tryfoco.com/inflow-review/",
+      "clicks": 29,
+      "impressions": 4498,
+      "ctr": 0.006447309915518008,
+      "position": 8.510449088483771
+    },
+    {
+      "page": "https://www.tryfoco.com/best-adhd-planner/",
+      "clicks": 27,
+      "impressions": 3875,
+      "ctr": 0.006967741935483871,
+      "position": 28.401032258064514
+    },
+    {
+      "page": "https://www.tryfoco.com/family-calendar-apps-for-adhd-moms/",
+      "clicks": 27,
+      "impressions": 1237,
+      "ctr": 0.021827000808407437,
+      "position": 8.482619240097009
+    },
+    {
+      "page": "https://www.tryfoco.com/best-adhd-apps-for-adult-women/",
+      "clicks": 22,
+      "impressions": 992,
+      "ctr": 0.02217741935483871,
+      "position": 14.28225806451613
+    },
+    {
+      "page": "https://www.tryfoco.com/brainrot-app-review/",
+      "clicks": 19,
+      "impressions": 1208,
+      "ctr": 0.015728476821192054,
+      "position": 6.6092715231788075
+    },
+    {
+      "page": "https://www.tryfoco.com/get-foco/",
+      "clicks": 19,
+      "impressions": 1703,
+      "ctr": 0.011156782149148562,
+      "position": 5.598355842630652
+    },
+    {
+      "page": "https://www.tryfoco.com/fabulous-app-review/",
+      "clicks": 17,
+      "impressions": 4121,
+      "ctr": 0.004125212327105072,
+      "position": 8.61417131764135
+    },
+    {
+      "page": "https://www.tryfoco.com/mellow-flow-app-review/",
+      "clicks": 17,
+      "impressions": 1916,
+      "ctr": 0.008872651356993737,
+      "position": 7.213465553235908
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-vs-ticktick/",
+      "clicks": 15,
+      "impressions": 327,
+      "ctr": 0.045871559633027525,
+      "position": 4.559633027522936
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-planner/",
+      "clicks": 14,
+      "impressions": 239,
+      "ctr": 0.058577405857740586,
+      "position": 7.138075313807532
+    },
+    {
+      "page": "https://www.tryfoco.com/best-apps-for-adults-with-adhd/",
+      "clicks": 14,
+      "impressions": 3211,
+      "ctr": 0.004360012457178449,
+      "position": 44.55309872313921
+    },
+    {
+      "page": "https://www.tryfoco.com/task-breakdown/",
+      "clicks": 14,
+      "impressions": 3023,
+      "ctr": 0.004631161098246774,
+      "position": 6.59609659278862
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-dopamine-menu/",
+      "clicks": 13,
+      "impressions": 429,
+      "ctr": 0.030303030303030304,
+      "position": 16.98135198135198
+    },
+    {
+      "page": "https://www.tryfoco.com/screenzen-review/",
+      "clicks": 12,
+      "impressions": 2811,
+      "ctr": 0.004268943436499467,
+      "position": 8.611170401992172
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-meal-planner/",
+      "clicks": 11,
+      "impressions": 108,
+      "ctr": 0.10185185185185185,
+      "position": 6.935185185185185
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-tools/",
+      "clicks": 11,
+      "impressions": 419,
+      "ctr": 0.026252983293556086,
+      "position": 4.224343675417661
+    },
+    {
+      "page": "https://www.tryfoco.com/best-app-blocker-apps/",
+      "clicks": 11,
+      "impressions": 589,
+      "ctr": 0.01867572156196944,
+      "position": 8.6213921901528
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-app-review/",
+      "clicks": 10,
+      "impressions": 886,
+      "ctr": 0.011286681715575621,
+      "position": 7.801354401805869
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-vs-todoist/",
+      "clicks": 10,
+      "impressions": 234,
+      "ctr": 0.042735042735042736,
+      "position": 5.072649572649572
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-alarm-clock/",
+      "clicks": 9,
+      "impressions": 1032,
+      "ctr": 0.00872093023255814,
+      "position": 9.601744186046512
+    },
+    {
+      "page": "https://www.tryfoco.com/bloom-app-blocker-review/",
+      "clicks": 8,
+      "impressions": 1843,
+      "ctr": 0.004340748779164406,
+      "position": 8.581660336408031
+    },
+    {
+      "page": "https://www.tryfoco.com/clarify-app-review/",
+      "clicks": 8,
+      "impressions": 908,
+      "ctr": 0.00881057268722467,
+      "position": 7.601321585903084
+    },
+    {
+      "page": "https://www.tryfoco.com/finch-app-review/",
+      "clicks": 8,
+      "impressions": 1903,
+      "ctr": 0.004203888596952181,
+      "position": 8.696794534944825
     },
     {
       "page": "https://www.tryfoco.com/tiimo-alternative/",
-      "clicks": 3,
-      "impressions": 60,
-      "ctr": 0.05,
-      "position": 8.85
+      "clicks": 8,
+      "impressions": 392,
+      "ctr": 0.02040816326530612,
+      "position": 9.410714285714286
     },
     {
-      "page": "https://www.tryfoco.com/adhd-brain-dump/",
-      "clicks": 2,
-      "impressions": 20,
-      "ctr": 0.1,
-      "position": 5.95
+      "page": "https://www.tryfoco.com/tiimo-vs-structured/",
+      "clicks": 8,
+      "impressions": 767,
+      "ctr": 0.010430247718383311,
+      "position": 6.8370273794002605
+    },
+    {
+      "page": "https://www.tryfoco.com/appblock-review/",
+      "clicks": 7,
+      "impressions": 797,
+      "ctr": 0.00878293601003764,
+      "position": 7.560853199498118
+    },
+    {
+      "page": "https://www.tryfoco.com/best-career-for-people-with-adhd/",
+      "clicks": 7,
+      "impressions": 741,
+      "ctr": 0.009446693657219974,
+      "position": 17.098515519568153
+    },
+    {
+      "page": "https://www.tryfoco.com/day-to-day-planner-app/",
+      "clicks": 7,
+      "impressions": 2135,
+      "ctr": 0.003278688524590164,
+      "position": 31.47775175644028
+    },
+    {
+      "page": "https://www.tryfoco.com/routineflow-review/",
+      "clicks": 7,
+      "impressions": 263,
+      "ctr": 0.026615969581749048,
+      "position": 6.083650190114068
+    },
+    {
+      "page": "https://www.tryfoco.com/structured-vs-todoist/",
+      "clicks": 7,
+      "impressions": 266,
+      "ctr": 0.02631578947368421,
+      "position": 5.18796992481203
+    },
+    {
+      "page": "https://www.tryfoco.com/sunsama-alternative/",
+      "clicks": 7,
+      "impressions": 694,
+      "ctr": 0.010086455331412104,
+      "position": 10.20028818443804
+    },
+    {
+      "page": "https://www.tryfoco.com/task-initiation-strategies-for-adults/",
+      "clicks": 7,
+      "impressions": 399,
+      "ctr": 0.017543859649122806,
+      "position": 8.897243107769423
+    },
+    {
+      "page": "https://www.tryfoco.com/15-minute-timer-adhd/",
+      "clicks": 6,
+      "impressions": 317,
+      "ctr": 0.01892744479495268,
+      "position": 6.621451104100946
+    },
+    {
+      "page": "https://www.tryfoco.com/best-ai-calendar-apps-for-adhd/",
+      "clicks": 6,
+      "impressions": 768,
+      "ctr": 0.0078125,
+      "position": 7.264322916666667
+    },
+    {
+      "page": "https://www.tryfoco.com/focusmate-review/",
+      "clicks": 6,
+      "impressions": 491,
+      "ctr": 0.012219959266802444,
+      "position": 11.012219959266803
+    },
+    {
+      "page": "https://www.tryfoco.com/forest-vs-flora/",
+      "clicks": 6,
+      "impressions": 727,
+      "ctr": 0.008253094910591471,
+      "position": 7.2530949105914715
+    },
+    {
+      "page": "https://www.tryfoco.com/best-procrastination-apps/",
+      "clicks": 5,
+      "impressions": 373,
+      "ctr": 0.013404825737265416,
+      "position": 18.943699731903486
     },
     {
       "page": "https://www.tryfoco.com/cant-follow-my-own-rules-adhd/",
+      "clicks": 5,
+      "impressions": 452,
+      "ctr": 0.011061946902654867,
+      "position": 6.674778761061947
+    },
+    {
+      "page": "https://www.tryfoco.com/goblin-tools-vs-chatgpt/",
+      "clicks": 5,
+      "impressions": 321,
+      "ctr": 0.01557632398753894,
+      "position": 5.573208722741433
+    },
+    {
+      "page": "https://www.tryfoco.com/routinery-app-review/",
+      "clicks": 5,
+      "impressions": 682,
+      "ctr": 0.007331378299120235,
+      "position": 7.89882697947214
+    },
+    {
+      "page": "https://www.tryfoco.com/todoist-vs-ticktick/",
+      "clicks": 5,
+      "impressions": 304,
+      "ctr": 0.01644736842105263,
+      "position": 11.789473684210526
+    },
+    {
+      "page": "https://www.tryfoco.com/visual-timer/",
+      "clicks": 5,
+      "impressions": 133,
+      "ctr": 0.03759398496240601,
+      "position": 9.796992481203008
+    },
+    {
+      "page": "https://www.tryfoco.com/visual-timer/2-minute/",
+      "clicks": 5,
+      "impressions": 160,
+      "ctr": 0.03125,
+      "position": 8.74375
+    },
+    {
+      "page": "https://www.tryfoco.com/wp-content/uploads/2026/10/adhd-dopamine-menu-template-foco.pdf",
+      "clicks": 5,
+      "impressions": 83,
+      "ctr": 0.060240963855421686,
+      "position": 17.710843373493976
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-task-apps-for-freelancers/",
+      "clicks": 4,
+      "impressions": 230,
+      "ctr": 0.017391304347826087,
+      "position": 8.486956521739131
+    },
+    {
+      "page": "https://www.tryfoco.com/aligned-app-review/#sec-1-aligned-at-a-glance",
+      "clicks": 4,
+      "impressions": 5523,
+      "ctr": 0.0007242440702516748,
+      "position": 5.873257287705957
+    },
+    {
+      "page": "https://www.tryfoco.com/contact/",
+      "clicks": 4,
+      "impressions": 1827,
+      "ctr": 0.0021893814997263274,
+      "position": 8.389709906951285
+    },
+    {
+      "page": "https://www.tryfoco.com/dubbii-review/",
+      "clicks": 4,
+      "impressions": 544,
+      "ctr": 0.007352941176470588,
+      "position": 10.034926470588236
+    },
+    {
+      "page": "https://www.tryfoco.com/endel-app-review/",
+      "clicks": 4,
+      "impressions": 950,
+      "ctr": 0.004210526315789474,
+      "position": 11.196842105263158
+    },
+    {
+      "page": "https://www.tryfoco.com/forest-app-for-adhd/",
+      "clicks": 4,
+      "impressions": 576,
+      "ctr": 0.006944444444444444,
+      "position": 7.333333333333333
+    },
+    {
+      "page": "https://www.tryfoco.com/liven-app-review/",
+      "clicks": 4,
+      "impressions": 2024,
+      "ctr": 0.001976284584980237,
+      "position": 12.887845849802371
+    },
+    {
+      "page": "https://www.tryfoco.com/llama-life-review/",
+      "clicks": 4,
+      "impressions": 353,
+      "ctr": 0.0113314447592068,
+      "position": 7.263456090651558
+    },
+    {
+      "page": "https://www.tryfoco.com/numo-app-review/",
+      "clicks": 4,
+      "impressions": 551,
+      "ctr": 0.007259528130671506,
+      "position": 6.932849364791289
+    },
+    {
+      "page": "https://www.tryfoco.com/saner-ai-review/",
+      "clicks": 4,
+      "impressions": 703,
+      "ctr": 0.005689900426742532,
+      "position": 8.203413940256045
+    },
+    {
+      "page": "https://www.tryfoco.com/sunsama-review/",
+      "clicks": 4,
+      "impressions": 128,
+      "ctr": 0.03125,
+      "position": 18.6796875
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-brain-dump/",
+      "clicks": 3,
+      "impressions": 49,
+      "ctr": 0.061224489795918366,
+      "position": 6.204081632653061
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-cleaning-apps/",
+      "clicks": 3,
+      "impressions": 167,
+      "ctr": 0.017964071856287425,
+      "position": 7.958083832335329
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-habit-tracker-printable/",
+      "clicks": 3,
+      "impressions": 24,
+      "ctr": 0.125,
+      "position": 7.625
+    },
+    {
+      "page": "https://www.tryfoco.com/brain-fm-review/",
+      "clicks": 3,
+      "impressions": 707,
+      "ctr": 0.004243281471004243,
+      "position": 14.117397454031117
+    },
+    {
+      "page": "https://www.tryfoco.com/brick-app-review/",
+      "clicks": 3,
+      "impressions": 986,
+      "ctr": 0.0030425963488843813,
+      "position": 11.706896551724139
+    },
+    {
+      "page": "https://www.tryfoco.com/cold-turkey-blocker-review/",
+      "clicks": 3,
+      "impressions": 1253,
+      "ctr": 0.0023942537909018356,
+      "position": 9.47246608140463
+    },
+    {
+      "page": "https://www.tryfoco.com/finch-vs-habitica/",
+      "clicks": 3,
+      "impressions": 404,
+      "ctr": 0.007425742574257425,
+      "position": 10.220297029702971
+    },
+    {
+      "page": "https://www.tryfoco.com/goblin-tools-vs-tiimo/",
+      "clicks": 3,
+      "impressions": 424,
+      "ctr": 0.007075471698113208,
+      "position": 6.488207547169812
+    },
+    {
+      "page": "https://www.tryfoco.com/procrastination-vs-paralysis/",
+      "clicks": 3,
+      "impressions": 328,
+      "ctr": 0.009146341463414634,
+      "position": 22.015243902439025
+    },
+    {
+      "page": "https://www.tryfoco.com/task-initiation-deficit-explained/",
+      "clicks": 3,
+      "impressions": 227,
+      "ctr": 0.013215859030837005,
+      "position": 9.418502202643172
+    },
+    {
+      "page": "https://www.tryfoco.com/ticktick-alternative/",
+      "clicks": 3,
+      "impressions": 207,
+      "ctr": 0.014492753623188406,
+      "position": 9.33816425120773
+    },
+    {
+      "page": "https://www.tryfoco.com/visual-timer/45-minute/",
+      "clicks": 3,
+      "impressions": 107,
+      "ctr": 0.028037383177570093,
+      "position": 9.037383177570094
+    },
+    {
+      "page": "https://www.tryfoco.com/10-minute-timer-adhd/",
       "clicks": 2,
-      "impressions": 137,
-      "ctr": 0.014598540145985401,
-      "position": 7.737226277372263
+      "impressions": 66,
+      "ctr": 0.030303030303030304,
+      "position": 5.2727272727272725
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-1-3-5-rule/",
+      "clicks": 2,
+      "impressions": 144,
+      "ctr": 0.013888888888888888,
+      "position": 7.597222222222222
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-cleaning-planner/",
+      "clicks": 2,
+      "impressions": 28,
+      "ctr": 0.07142857142857142,
+      "position": 6.035714285714286
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-daily-planner/",
+      "clicks": 2,
+      "impressions": 24,
+      "ctr": 0.08333333333333333,
+      "position": 4.916666666666666
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-task-paralysis-reset-checklist/",
+      "clicks": 2,
+      "impressions": 8,
+      "ctr": 0.25,
+      "position": 13.875
+    },
+    {
+      "page": "https://www.tryfoco.com/ellie-planner-review/",
+      "clicks": 2,
+      "impressions": 218,
+      "ctr": 0.009174311926605505,
+      "position": 6.408256880733945
     },
     {
       "page": "https://www.tryfoco.com/foco-vs-inflow/",
       "clicks": 2,
-      "impressions": 103,
-      "ctr": 0.019417475728155338,
-      "position": 7.388349514563107
+      "impressions": 298,
+      "ctr": 0.006711409395973154,
+      "position": 9.080536912751677
+    },
+    {
+      "page": "https://www.tryfoco.com/foco-vs-tiimo/",
+      "clicks": 2,
+      "impressions": 97,
+      "ctr": 0.020618556701030927,
+      "position": 5.762886597938144
+    },
+    {
+      "page": "https://www.tryfoco.com/freedom-app-review/",
+      "clicks": 2,
+      "impressions": 638,
+      "ctr": 0.003134796238244514,
+      "position": 10.39498432601881
+    },
+    {
+      "page": "https://www.tryfoco.com/term-and-use/",
+      "clicks": 2,
+      "impressions": 149,
+      "ctr": 0.013422818791946308,
+      "position": 6.577181208053691
+    },
+    {
+      "page": "https://www.tryfoco.com/todoist-vs-trello/",
+      "clicks": 2,
+      "impressions": 196,
+      "ctr": 0.01020408163265306,
+      "position": 24.903061224489797
+    },
+    {
+      "page": "https://www.tryfoco.com/visual-timer/1-minute/",
+      "clicks": 2,
+      "impressions": 292,
+      "ctr": 0.00684931506849315,
+      "position": 9.57876712328767
+    },
+    {
+      "page": "https://www.tryfoco.com/visual-timer/15-minute/",
+      "clicks": 2,
+      "impressions": 300,
+      "ctr": 0.006666666666666667,
+      "position": 9.613333333333333
+    },
+    {
+      "page": "https://www.tryfoco.com/visual-timer/25-minute/",
+      "clicks": 2,
+      "impressions": 443,
+      "ctr": 0.004514672686230248,
+      "position": 19.108352144469524
+    },
+    {
+      "page": "https://www.tryfoco.com/why-am-i-more-productive-at-night/",
+      "clicks": 2,
+      "impressions": 499,
+      "ctr": 0.004008016032064128,
+      "position": 9.294589178356713
+    },
+    {
+      "page": "https://www.tryfoco.com/why-people-with-adhd-forget-to-eat/",
+      "clicks": 2,
+      "impressions": 323,
+      "ctr": 0.006191950464396285,
+      "position": 8.012383900928793
+    },
+    {
+      "page": "https://www.tryfoco.com/wisey-app-review/",
+      "clicks": 2,
+      "impressions": 292,
+      "ctr": 0.00684931506849315,
+      "position": 10.29109589041096
+    },
+    {
+      "page": "https://www.tryfoco.com/wp-content/uploads/2026/07/adhd-weekly-planner-template-foco.pdf",
+      "clicks": 2,
+      "impressions": 16,
+      "ctr": 0.125,
+      "position": 4.4375
+    },
+    {
+      "page": "https://tryfoco.com/",
+      "clicks": 1,
+      "impressions": 12,
+      "ctr": 0.08333333333333333,
+      "position": 1.4166666666666667
     },
     {
       "page": "https://www.tryfoco.com/2-minute-rule-adhd/",
       "clicks": 1,
-      "impressions": 13,
-      "ctr": 0.07692307692307693,
-      "position": 6.461538461538462
+      "impressions": 58,
+      "ctr": 0.017241379310344827,
+      "position": 6.637931034482759
+    },
+    {
+      "page": "https://www.tryfoco.com/30-minute-timer-adhd/",
+      "clicks": 1,
+      "impressions": 31,
+      "ctr": 0.03225806451612903,
+      "position": 6.516129032258065
+    },
+    {
+      "page": "https://www.tryfoco.com/5-minute-timer-adhd/",
+      "clicks": 1,
+      "impressions": 70,
+      "ctr": 0.014285714285714285,
+      "position": 5.228571428571429
     },
     {
       "page": "https://www.tryfoco.com/about/",
       "clicks": 1,
-      "impressions": 63,
-      "ctr": 0.015873015873015872,
-      "position": 4.492063492063492
+      "impressions": 362,
+      "ctr": 0.0027624309392265192,
+      "position": 4.732044198895028
     },
     {
-      "page": "https://www.tryfoco.com/adhd-1-3-5-rule/",
+      "page": "https://www.tryfoco.com/adhd-bedtime-routine/",
       "clicks": 1,
-      "impressions": 94,
-      "ctr": 0.010638297872340425,
-      "position": 7.329787234042553
+      "impressions": 27,
+      "ctr": 0.037037037037037035,
+      "position": 5.2592592592592595
     },
     {
-      "page": "https://www.tryfoco.com/adhd-daily-planner/",
+      "page": "https://www.tryfoco.com/adhd-execution-paralysis-survey/",
       "clicks": 1,
-      "impressions": 14,
-      "ctr": 0.07142857142857142,
-      "position": 4.214285714285714
+      "impressions": 324,
+      "ctr": 0.0030864197530864196,
+      "position": 8.549382716049383
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-fidget-toys/",
+      "clicks": 1,
+      "impressions": 85,
+      "ctr": 0.011764705882352941,
+      "position": 10.458823529411765
     },
     {
       "page": "https://www.tryfoco.com/adhd-remote-work/",
       "clicks": 1,
-      "impressions": 27,
-      "ctr": 0.037037037037037035,
-      "position": 14.296296296296296
+      "impressions": 43,
+      "ctr": 0.023255813953488372,
+      "position": 10.953488372093023
     },
     {
-      "page": "https://www.tryfoco.com/adhd-task-apps-for-freelancers/",
+      "page": "https://www.tryfoco.com/adhd-task-paralysis/",
       "clicks": 1,
-      "impressions": 73,
-      "ctr": 0.0136986301369863,
-      "position": 7.534246575342466
+      "impressions": 347,
+      "ctr": 0.002881844380403458,
+      "position": 48.389048991354464
     },
     {
       "page": "https://www.tryfoco.com/adhd-workbook/",
       "clicks": 1,
-      "impressions": 5,
-      "ctr": 0.2,
-      "position": 14
+      "impressions": 18,
+      "ctr": 0.05555555555555555,
+      "position": 8.222222222222221
+    },
+    {
+      "page": "https://www.tryfoco.com/author/adi/page/8/",
+      "clicks": 1,
+      "impressions": 7,
+      "ctr": 0.14285714285714285,
+      "position": 2
     },
     {
       "page": "https://www.tryfoco.com/best-productivity-apps-for-adhd/",
       "clicks": 1,
-      "impressions": 217,
-      "ctr": 0.004608294930875576,
-      "position": 28.589861751152075
+      "impressions": 550,
+      "ctr": 0.0018181818181818182,
+      "position": 30.12727272727273
     },
     {
-      "page": "https://www.tryfoco.com/contact/",
+      "page": "https://www.tryfoco.com/brainway-app-review/",
       "clicks": 1,
-      "impressions": 549,
-      "ctr": 0.0018214936247723133,
-      "position": 8.262295081967213
+      "impressions": 122,
+      "ctr": 0.00819672131147541,
+      "position": 7.360655737704918
+    },
+    {
+      "page": "https://www.tryfoco.com/chillio-app-review/#chillio-at-a-glance",
+      "clicks": 1,
+      "impressions": 453,
+      "ctr": 0.002207505518763797,
+      "position": 8.66887417218543
+    },
+    {
+      "page": "https://www.tryfoco.com/elevate-app-review/",
+      "clicks": 1,
+      "impressions": 527,
+      "ctr": 0.0018975332068311196,
+      "position": 7.320683111954459
+    },
+    {
+      "page": "https://www.tryfoco.com/features/",
+      "clicks": 1,
+      "impressions": 590,
+      "ctr": 0.001694915254237288,
+      "position": 5.422033898305084
+    },
+    {
+      "page": "https://www.tryfoco.com/features/adhd-mascot-companion/",
+      "clicks": 1,
+      "impressions": 16,
+      "ctr": 0.0625,
+      "position": 4.875
     },
     {
       "page": "https://www.tryfoco.com/foco-review/",
@@ -227,249 +857,368 @@
       "position": 1
     },
     {
-      "page": "https://www.tryfoco.com/foco-vs-tiimo/",
+      "page": "https://www.tryfoco.com/foco-vs-amazing-marvin/",
       "clicks": 1,
-      "impressions": 37,
-      "ctr": 0.02702702702702703,
-      "position": 3.972972972972973
+      "impressions": 102,
+      "ctr": 0.00980392156862745,
+      "position": 7.401960784313726
     },
     {
-      "page": "https://www.tryfoco.com/procrastination-vs-paralysis/",
+      "page": "https://www.tryfoco.com/founders/",
       "clicks": 1,
-      "impressions": 21,
-      "ctr": 0.047619047619047616,
-      "position": 25.333333333333332
+      "impressions": 315,
+      "ctr": 0.0031746031746031746,
+      "position": 6.742857142857143
     },
     {
-      "page": "https://www.tryfoco.com/sunsama-alternative/",
+      "page": "https://www.tryfoco.com/household-planning-for-adhd/",
       "clicks": 1,
-      "impressions": 158,
-      "ctr": 0.006329113924050633,
-      "position": 12.487341772151899
+      "impressions": 15,
+      "ctr": 0.06666666666666667,
+      "position": 6.266666666666667
     },
     {
-      "page": "https://www.tryfoco.com/task-breakdown/",
+      "page": "https://www.tryfoco.com/how-to-focus-with-adhd/",
       "clicks": 1,
-      "impressions": 324,
-      "ctr": 0.0030864197530864196,
-      "position": 7.20679012345679
+      "impressions": 33,
+      "ctr": 0.030303030303030304,
+      "position": 10.454545454545455
     },
     {
-      "page": "https://www.tryfoco.com/task-initiation-strategies-for-adults/",
+      "page": "https://www.tryfoco.com/how-to-stay-focused-at-work-with-adhd/",
       "clicks": 1,
-      "impressions": 141,
-      "ctr": 0.0070921985815602835,
-      "position": 8.50354609929078
+      "impressions": 76,
+      "ctr": 0.013157894736842105,
+      "position": 22.94736842105263
     },
     {
-      "page": "https://www.tryfoco.com/term-and-use/",
+      "page": "https://www.tryfoco.com/one-sec-app-review/",
       "clicks": 1,
-      "impressions": 34,
-      "ctr": 0.029411764705882353,
-      "position": 5.352941176470588
+      "impressions": 247,
+      "ctr": 0.004048582995951417,
+      "position": 11.327935222672064
     },
     {
-      "page": "https://www.tryfoco.com/ticktick-alternative/",
+      "page": "https://www.tryfoco.com/opal-app-review/",
       "clicks": 1,
-      "impressions": 84,
-      "ctr": 0.011904761904761904,
-      "position": 9.880952380952381
+      "impressions": 486,
+      "ctr": 0.00205761316872428,
+      "position": 13.051440329218106
     },
     {
-      "page": "https://www.tryfoco.com/why-people-with-adhd-forget-to-eat/",
+      "page": "https://www.tryfoco.com/plexii-review/",
       "clicks": 1,
-      "impressions": 96,
-      "ctr": 0.010416666666666666,
-      "position": 8.78125
+      "impressions": 27,
+      "ctr": 0.037037037037037035,
+      "position": 6.703703703703703
     },
     {
-      "page": "https://www.tryfoco.com/wp-content/uploads/2026/07/adhd-weekly-planner-template-foco.pdf",
+      "page": "https://www.tryfoco.com/reclaim-ai-review/",
+      "clicks": 1,
+      "impressions": 377,
+      "ctr": 0.002652519893899204,
+      "position": 9.312997347480106
+    },
+    {
+      "page": "https://www.tryfoco.com/recordo-app-review/",
+      "clicks": 1,
+      "impressions": 197,
+      "ctr": 0.005076142131979695,
+      "position": 5.98984771573604
+    },
+    {
+      "page": "https://www.tryfoco.com/things-3-review/",
+      "clicks": 1,
+      "impressions": 86,
+      "ctr": 0.011627906976744186,
+      "position": 8.604651162790699
+    },
+    {
+      "page": "https://www.tryfoco.com/time-blindness-adhd/",
+      "clicks": 1,
+      "impressions": 42,
+      "ctr": 0.023809523809523808,
+      "position": 13.166666666666666
+    },
+    {
+      "page": "https://www.tryfoco.com/todoist-alternative-for-adhd/",
+      "clicks": 1,
+      "impressions": 130,
+      "ctr": 0.007692307692307693,
+      "position": 10.46923076923077
+    },
+    {
+      "page": "https://www.tryfoco.com/todoist-vs-notion/",
+      "clicks": 1,
+      "impressions": 41,
+      "ctr": 0.024390243902439025,
+      "position": 8.414634146341463
+    },
+    {
+      "page": "https://www.tryfoco.com/visual-timer/60-minute/",
+      "clicks": 1,
+      "impressions": 51,
+      "ctr": 0.0196078431372549,
+      "position": 9.294117647058824
+    },
+    {
+      "page": "https://www.tryfoco.com/wall-of-awful-adhd/",
+      "clicks": 1,
+      "impressions": 185,
+      "ctr": 0.005405405405405406,
+      "position": 9.108108108108109
+    },
+    {
+      "page": "https://www.tryfoco.com/wp-content/uploads/2026/06/adhd-daily-planner-template-foco.pdf",
       "clicks": 1,
       "impressions": 6,
       "ctr": 0.16666666666666666,
-      "position": 5.666666666666667
+      "position": 15.333333333333334
     },
     {
-      "page": "https://tryfoco.com/",
+      "page": "http://tryfoco.com/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 6,
       "ctr": 0,
-      "position": 1.25
+      "position": 1.3333333333333333
+    },
+    {
+      "page": "https://tryfoco.com/adhd-and-depression/",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 34.166666666666664
     },
     {
       "page": "https://tryfoco.com/adhd-tools/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 6
+      "position": 4.333333333333334
     },
     {
       "page": "https://tryfoco.com/editorial-policy/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 14,
       "ctr": 0,
-      "position": 8.5
-    },
-    {
-      "page": "https://www.tryfoco.com/10-minute-timer-adhd/",
-      "clicks": 0,
-      "impressions": 21,
-      "ctr": 0,
-      "position": 4.9523809523809526
-    },
-    {
-      "page": "https://www.tryfoco.com/15-minute-timer-adhd/",
-      "clicks": 0,
-      "impressions": 53,
-      "ctr": 0,
-      "position": 6.283018867924528
+      "position": 4.428571428571429
     },
     {
       "page": "https://www.tryfoco.com/25-minute-timer-adhd/",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 19,
       "ctr": 0,
-      "position": 6.7
+      "position": 6.421052631578948
     },
     {
-      "page": "https://www.tryfoco.com/30-minute-timer-adhd/",
+      "page": "https://www.tryfoco.com/accessibility-statement/",
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 14,
       "ctr": 0,
-      "position": 7.25
-    },
-    {
-      "page": "https://www.tryfoco.com/5-minute-timer-adhd/",
-      "clicks": 0,
-      "impressions": 33,
-      "ctr": 0,
-      "position": 5.121212121212121
+      "position": 9.357142857142858
     },
     {
       "page": "https://www.tryfoco.com/adhd-activation/",
       "clicks": 0,
-      "impressions": 64,
+      "impressions": 175,
       "ctr": 0,
-      "position": 7.28125
+      "position": 6.862857142857143
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-and-depression/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 76
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-and-dopamine/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 27.5
     },
     {
       "page": "https://www.tryfoco.com/adhd-and-rejection-sensitive-dysphoria/",
       "clicks": 0,
-      "impressions": 7,
-      "ctr": 0,
-      "position": 20.428571428571427
-    },
-    {
-      "page": "https://www.tryfoco.com/adhd-bedtime-routine/",
-      "clicks": 0,
       "impressions": 15,
       "ctr": 0,
-      "position": 3.933333333333333
+      "position": 28.733333333333334
     },
     {
-      "page": "https://www.tryfoco.com/adhd-cleaning-planner/",
+      "page": "https://www.tryfoco.com/adhd-diagnostic-codes/",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 65,
       "ctr": 0,
-      "position": 5.888888888888889
-    },
-    {
-      "page": "https://www.tryfoco.com/adhd-execution-paralysis-survey/",
-      "clicks": 0,
-      "impressions": 258,
-      "ctr": 0,
-      "position": 9.189922480620154
+      "position": 18
     },
     {
       "page": "https://www.tryfoco.com/adhd-executive-function/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 33,
       "ctr": 0,
-      "position": 22.25
-    },
-    {
-      "page": "https://www.tryfoco.com/adhd-fidget-toys/",
-      "clicks": 0,
-      "impressions": 10,
-      "ctr": 0,
-      "position": 10.7
+      "position": 26.242424242424242
     },
     {
       "page": "https://www.tryfoco.com/adhd-glossary/",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 37,
       "ctr": 0,
-      "position": 7.4
-    },
-    {
-      "page": "https://www.tryfoco.com/adhd-habit-tracker-printable/",
-      "clicks": 0,
-      "impressions": 10,
-      "ctr": 0,
-      "position": 6
+      "position": 8.324324324324325
     },
     {
       "page": "https://www.tryfoco.com/adhd-imposter-syndrome/",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 26,
       "ctr": 0,
-      "position": 9.4
+      "position": 9.961538461538462
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-in-adult-symptoms/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 62
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-mom-periscope/",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 4.9
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-morning-routine/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 37
     },
     {
       "page": "https://www.tryfoco.com/adhd-music/",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 16,
       "ctr": 0,
-      "position": 6.8
+      "position": 8.9375
     },
     {
-      "page": "https://www.tryfoco.com/adhd-planner/",
+      "page": "https://www.tryfoco.com/adhd-or-add/",
       "clicks": 0,
-      "impressions": 25,
+      "impressions": 7,
       "ctr": 0,
-      "position": 6.56
+      "position": 54.142857142857146
     },
     {
       "page": "https://www.tryfoco.com/adhd-resources/",
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 82,
       "ctr": 0,
-      "position": 5.904761904761905
+      "position": 7.841463414634147
     },
     {
       "page": "https://www.tryfoco.com/adhd-sleep-music/",
       "clicks": 0,
-      "impressions": 118,
+      "impressions": 443,
       "ctr": 0,
-      "position": 8.457627118644067
+      "position": 7.8826185101580135
     },
     {
       "page": "https://www.tryfoco.com/adhd-struggles-nobody-talks-about/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 8,
       "ctr": 0,
-      "position": 5.333333333333333
+      "position": 27.125
     },
     {
-      "page": "https://www.tryfoco.com/adhd-task-paralysis/",
+      "page": "https://www.tryfoco.com/adhd-symptoms-women/",
       "clicks": 0,
-      "impressions": 169,
+      "impressions": 1,
       "ctr": 0,
-      "position": 48.38461538461539
+      "position": 100
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-task-initiation-research/#how-common-is-task-initiation-deficit-in-adhd",
+      "clicks": 0,
+      "impressions": 24,
+      "ctr": 0,
+      "position": 6.791666666666667
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-task-initiation-research/#the-foco-approach-how-research-translates-to-practice",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 5.5
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-task-initiation-research/#what-does-the-brain-science-actually-show",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 5.5
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-task-initiation-research/#what-does-the-research-say-actually-works",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-task-initiation-research/#what-doesnt-work-and-why",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-task-initiation-research/#where-is-research-heading",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 5.5
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-task-initiation-research/#why-is-task-initiation-deficit-so-often-misdiagnosed-as-lazi",
+      "clicks": 0,
+      "impressions": 24,
+      "ctr": 0,
+      "position": 6.791666666666667
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-task-initiation-research/#why-this-matters",
+      "clicks": 0,
+      "impressions": 23,
+      "ctr": 0,
+      "position": 7.086956521739131
     },
     {
       "page": "https://www.tryfoco.com/adhd-transitions/",
       "clicks": 0,
-      "impressions": 17,
+      "impressions": 48,
       "ctr": 0,
-      "position": 9.176470588235293
+      "position": 8.458333333333332
     },
     {
       "page": "https://www.tryfoco.com/adhd-type/",
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 22,
       "ctr": 0,
-      "position": 7.0625
+      "position": 6.7727272727272725
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-visual-schedule/#sec-4-what-s-in-the-free-visual-schedule-pack",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 7.5
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-visual-schedule/#sec-6-how-do-you-use-a-visual-schedule-with-a-child-who-",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 7.5
     },
     {
       "page": "https://www.tryfoco.com/adhd-vs-autism/",
@@ -481,16 +1230,93 @@
     {
       "page": "https://www.tryfoco.com/adhd-weekly-planner/#what-do-you-do-when-the-week-collapses-on-wednesday",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 108,
       "ctr": 0,
-      "position": 8.5
+      "position": 6.583333333333333
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-weekly-planner/#what-does-the-one-thing-this-week-mean",
+      "clicks": 0,
+      "impressions": 33,
+      "ctr": 0,
+      "position": 7.242424242424242
     },
     {
       "page": "https://www.tryfoco.com/adhd-weekly-planner/#what-is-on-the-adhd-weekly-planner",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 114,
       "ctr": 0,
-      "position": 8.5
+      "position": 6.535087719298246
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-weekly-planner/#why-does-a-weekly-view-work-better-than-a-daily-one",
+      "clicks": 0,
+      "impressions": 32,
+      "ctr": 0,
+      "position": 7.15625
+    },
+    {
+      "page": "https://www.tryfoco.com/adhd-weekly-planner/#why-does-the-sheet-ask-for-a-first-physical-action",
+      "clicks": 0,
+      "impressions": 37,
+      "ctr": 0,
+      "position": 6.837837837837838
+    },
+    {
+      "page": "https://www.tryfoco.com/ai-task-breakdown/",
+      "clicks": 0,
+      "impressions": 63,
+      "ctr": 0,
+      "position": 9.095238095238095
+    },
+    {
+      "page": "https://www.tryfoco.com/aligned-app-review/#sec-2-what-does-aligned-look-like-in-use",
+      "clicks": 0,
+      "impressions": 5544,
+      "ctr": 0,
+      "position": 5.862012987012987
+    },
+    {
+      "page": "https://www.tryfoco.com/aligned-app-review/#sec-3-is-aligned-built-for-adhd",
+      "clicks": 0,
+      "impressions": 5521,
+      "ctr": 0,
+      "position": 5.874479261003441
+    },
+    {
+      "page": "https://www.tryfoco.com/aligned-app-review/#sec-4-what-does-aligned-get-right-for-adhd-brains",
+      "clicks": 0,
+      "impressions": 5147,
+      "ctr": 0,
+      "position": 5.816397901690305
+    },
+    {
+      "page": "https://www.tryfoco.com/aligned-app-review/#sec-5-where-does-aligned-fall-short",
+      "clicks": 0,
+      "impressions": 5119,
+      "ctr": 0,
+      "position": 5.8122680210978706
+    },
+    {
+      "page": "https://www.tryfoco.com/aligned-app-review/#sec-6-is-aligned-coaching-or-therapy",
+      "clicks": 0,
+      "impressions": 5120,
+      "ctr": 0,
+      "position": 5.8142578125
+    },
+    {
+      "page": "https://www.tryfoco.com/aligned-app-review/#sec-7-how-much-does-aligned-cost",
+      "clicks": 0,
+      "impressions": 5164,
+      "ctr": 0,
+      "position": 5.802091402013943
+    },
+    {
+      "page": "https://www.tryfoco.com/author/adi/page/11/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11
     },
     {
       "page": "https://www.tryfoco.com/author/adi/page/2/",
@@ -502,23 +1328,23 @@
     {
       "page": "https://www.tryfoco.com/author/adi/page/3/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 4.5
+      "position": 5
     },
     {
       "page": "https://www.tryfoco.com/author/adi/page/4/",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0,
-      "position": 10
+      "position": 6.333333333333333
     },
     {
       "page": "https://www.tryfoco.com/author/adi/page/5/",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 4
+      "position": 4.285714285714286
     },
     {
       "page": "https://www.tryfoco.com/author/adi/page/7/",
@@ -528,95 +1354,193 @@
       "position": 1
     },
     {
-      "page": "https://www.tryfoco.com/author/adi/page/8/",
+      "page": "https://www.tryfoco.com/author/adi/page/9/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 4,
       "ctr": 0,
-      "position": 1.5
+      "position": 6.5
+    },
+    {
+      "page": "https://www.tryfoco.com/bepresent-app-review/#how-do-you-cancel-bepresent-and-turn-it-off",
+      "clicks": 0,
+      "impressions": 27,
+      "ctr": 0,
+      "position": 7.481481481481482
+    },
+    {
+      "page": "https://www.tryfoco.com/bepresent-app-review/#how-does-bepresent-work",
+      "clicks": 0,
+      "impressions": 27,
+      "ctr": 0,
+      "position": 7.481481481481482
+    },
+    {
+      "page": "https://www.tryfoco.com/bepresent-app-review/#how-much-does-bepresent-cost",
+      "clicks": 0,
+      "impressions": 27,
+      "ctr": 0,
+      "position": 7.481481481481482
+    },
+    {
+      "page": "https://www.tryfoco.com/bepresent-app-review/#what-do-bepresent-users-say",
+      "clicks": 0,
+      "impressions": 28,
+      "ctr": 0,
+      "position": 7.5
+    },
+    {
+      "page": "https://www.tryfoco.com/bepresent-app-review/#what-does-bepresent-look-like-in-use",
+      "clicks": 0,
+      "impressions": 27,
+      "ctr": 0,
+      "position": 7.481481481481482
+    },
+    {
+      "page": "https://www.tryfoco.com/bepresent-app-review/#what-is-the-bepresent-app",
+      "clicks": 0,
+      "impressions": 28,
+      "ctr": 0,
+      "position": 7.5
     },
     {
       "page": "https://www.tryfoco.com/best-adhd-app/#are-free-adhd-apps-good",
       "clicks": 0,
-      "impressions": 41,
+      "impressions": 53,
       "ctr": 0,
-      "position": 9.292682926829269
+      "position": 9
     },
     {
       "page": "https://www.tryfoco.com/best-adhd-app/#best-adhd-apps-comparison",
       "clicks": 0,
-      "impressions": 33,
+      "impressions": 96,
       "ctr": 0,
-      "position": 9.909090909090908
+      "position": 9.208333333333334
     },
     {
       "page": "https://www.tryfoco.com/best-adhd-app/#foco-review",
       "clicks": 0,
-      "impressions": 58,
+      "impressions": 115,
       "ctr": 0,
-      "position": 8.258620689655173
+      "position": 8.356521739130436
     },
     {
       "page": "https://www.tryfoco.com/best-adhd-app/#goblin-tools-review",
       "clicks": 0,
-      "impressions": 62,
+      "impressions": 175,
       "ctr": 0,
-      "position": 7.67741935483871
+      "position": 8.097142857142856
     },
     {
       "page": "https://www.tryfoco.com/best-adhd-app/#habitica-review",
       "clicks": 0,
-      "impressions": 108,
+      "impressions": 270,
       "ctr": 0,
-      "position": 8.148148148148149
+      "position": 8.062962962962963
     },
     {
       "page": "https://www.tryfoco.com/best-adhd-app/#how-we-tested",
       "clicks": 0,
-      "impressions": 27,
+      "impressions": 49,
       "ctr": 0,
-      "position": 9.592592592592593
+      "position": 9.081632653061224
     },
     {
       "page": "https://www.tryfoco.com/best-adhd-app/#inflow-review",
       "clicks": 0,
-      "impressions": 34,
+      "impressions": 150,
       "ctr": 0,
-      "position": 7.205882352941177
+      "position": 8.046666666666667
     },
     {
       "page": "https://www.tryfoco.com/best-adhd-app/#remindher-review",
       "clicks": 0,
-      "impressions": 76,
+      "impressions": 176,
       "ctr": 0,
-      "position": 7.868421052631579
+      "position": 8.107954545454547
     },
     {
       "page": "https://www.tryfoco.com/best-adhd-app/#what-makes-an-adhd-app-work",
       "clicks": 0,
-      "impressions": 116,
+      "impressions": 254,
       "ctr": 0,
-      "position": 8.28448275862069
+      "position": 8.122047244094489
     },
     {
       "page": "https://www.tryfoco.com/best-adhd-app/#which-adhd-app-is-best",
       "clicks": 0,
-      "impressions": 100,
+      "impressions": 240,
       "ctr": 0,
-      "position": 8.23
+      "position": 8.241666666666667
     },
     {
       "page": "https://www.tryfoco.com/best-adhd-app/#which-adhd-app-should-you-pick-first",
       "clicks": 0,
-      "impressions": 92,
+      "impressions": 199,
       "ctr": 0,
-      "position": 8.119565217391305
+      "position": 8.040201005025125
+    },
+    {
+      "page": "https://www.tryfoco.com/best-adhd-app/#worst-adhd-apps",
+      "clicks": 0,
+      "impressions": 30,
+      "ctr": 0,
+      "position": 9.266666666666667
+    },
+    {
+      "page": "https://www.tryfoco.com/best-adhd-apps-for-adult-women/#adhd-in-adult-women",
+      "clicks": 0,
+      "impressions": 32,
+      "ctr": 0,
+      "position": 7.875
+    },
+    {
+      "page": "https://www.tryfoco.com/best-adhd-apps-for-adult-women/#apps-we-dont-recommend",
+      "clicks": 0,
+      "impressions": 31,
+      "ctr": 0,
+      "position": 7.903225806451613
+    },
+    {
+      "page": "https://www.tryfoco.com/best-adhd-apps-for-adult-women/#hormonal-symptom-tracking",
+      "clicks": 0,
+      "impressions": 32,
+      "ctr": 0,
+      "position": 7.875
+    },
+    {
+      "page": "https://www.tryfoco.com/best-adhd-apps-for-adult-women/#late-diagnosis-app",
+      "clicks": 0,
+      "impressions": 31,
+      "ctr": 0,
+      "position": 7.903225806451613
+    },
+    {
+      "page": "https://www.tryfoco.com/best-adhd-apps-for-adult-women/#match-app-to-your-problem",
+      "clicks": 0,
+      "impressions": 31,
+      "ctr": 0,
+      "position": 7.903225806451613
+    },
+    {
+      "page": "https://www.tryfoco.com/best-adhd-apps-for-adult-women/#what-adult-women-actually-need",
+      "clicks": 0,
+      "impressions": 44,
+      "ctr": 0,
+      "position": 8.022727272727273
+    },
+    {
+      "page": "https://www.tryfoco.com/best-adhd-apps-for-adult-women/#why-most-adhd-app-lists-fail-women",
+      "clicks": 0,
+      "impressions": 43,
+      "ctr": 0,
+      "position": 8.046511627906977
     },
     {
       "page": "https://www.tryfoco.com/best-adhd-planner/#digital-options",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 1.5
+      "position": 2
     },
     {
       "page": "https://www.tryfoco.com/best-adhd-planner/#paper-options",
@@ -624,6 +1548,13 @@
       "impressions": 2,
       "ctr": 0,
       "position": 1.5
+    },
+    {
+      "page": "https://www.tryfoco.com/best-adhd-planner/#why-fail",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3
     },
     {
       "page": "https://www.tryfoco.com/best-adhd-task-paralysis/",
@@ -647,165 +1578,508 @@
       "position": 1
     },
     {
-      "page": "https://www.tryfoco.com/best-career-for-people-with-adhd/",
+      "page": "https://www.tryfoco.com/best-free-adhd-apps/#sec-1-what-are-the-best-free-adhd-apps-at-a-glance",
       "clicks": 0,
-      "impressions": 96,
+      "impressions": 52,
       "ctr": 0,
-      "position": 12.645833333333334
+      "position": 8.173076923076923
+    },
+    {
+      "page": "https://www.tryfoco.com/best-free-adhd-apps/#sec-2-which-free-adhd-app-fits-your-struggle",
+      "clicks": 0,
+      "impressions": 39,
+      "ctr": 0,
+      "position": 7.9743589743589745
+    },
+    {
+      "page": "https://www.tryfoco.com/best-free-adhd-apps/#sec-3-how-free-is-free-for-each-app",
+      "clicks": 0,
+      "impressions": 37,
+      "ctr": 0,
+      "position": 8.027027027027028
+    },
+    {
+      "page": "https://www.tryfoco.com/best-free-adhd-apps/#sec-4-the-12-best-free-adhd-apps-by-need",
+      "clicks": 0,
+      "impressions": 54,
+      "ctr": 0,
+      "position": 8.12962962962963
+    },
+    {
+      "page": "https://www.tryfoco.com/best-free-adhd-apps/#sec-5-are-there-free-adhd-tools-that-need-no-app-at-all",
+      "clicks": 0,
+      "impressions": 37,
+      "ctr": 0,
+      "position": 8.027027027027028
+    },
+    {
+      "page": "https://www.tryfoco.com/best-free-adhd-apps/#sec-6-how-do-you-build-a-free-adhd-app-setup",
+      "clicks": 0,
+      "impressions": 37,
+      "ctr": 0,
+      "position": 8.027027027027028
     },
     {
       "page": "https://www.tryfoco.com/blog",
       "clicks": 0,
-      "impressions": 34,
+      "impressions": 147,
       "ctr": 0,
-      "position": 2.2941176470588234
+      "position": 2
     },
     {
       "page": "https://www.tryfoco.com/blog/",
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 137,
       "ctr": 0,
-      "position": 5.285714285714286
+      "position": 10.430656934306569
+    },
+    {
+      "page": "https://www.tryfoco.com/blog/page/10/",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 6.875
+    },
+    {
+      "page": "https://www.tryfoco.com/blog/page/11/",
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 7.235294117647059
+    },
+    {
+      "page": "https://www.tryfoco.com/blog/page/12/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "page": "https://www.tryfoco.com/blog/page/14/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 8
     },
     {
       "page": "https://www.tryfoco.com/blog/page/2/",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 6,
       "ctr": 0,
-      "position": 10
+      "position": 6.166666666666667
     },
     {
       "page": "https://www.tryfoco.com/blog/page/3/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 5.333333333333333
+    },
+    {
+      "page": "https://www.tryfoco.com/blog/page/4/",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 7.1875
+    },
+    {
+      "page": "https://www.tryfoco.com/blog/page/9/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "page": "https://www.tryfoco.com/body-doubling-adhd/",
+      "clicks": 0,
+      "impressions": 365,
+      "ctr": 0,
+      "position": 33.8054794520548
+    },
+    {
+      "page": "https://www.tryfoco.com/brainrot-app-review/#brainrot-at-a-glance",
+      "clicks": 0,
+      "impressions": 81,
+      "ctr": 0,
+      "position": 7.45679012345679
+    },
+    {
+      "page": "https://www.tryfoco.com/brainrot-app-review/#does-brainrot-work-for-adhd",
+      "clicks": 0,
+      "impressions": 76,
+      "ctr": 0,
+      "position": 7.447368421052632
+    },
+    {
+      "page": "https://www.tryfoco.com/brainrot-app-review/#is-the-brainrot-app-free",
+      "clicks": 0,
+      "impressions": 77,
+      "ctr": 0,
+      "position": 7.428571428571429
+    },
+    {
+      "page": "https://www.tryfoco.com/brainrot-app-review/#what-are-the-best-brainrot-alternatives",
+      "clicks": 0,
+      "impressions": 74,
+      "ctr": 0,
+      "position": 7.4324324324324325
+    },
+    {
+      "page": "https://www.tryfoco.com/brainrot-app-review/#what-do-brainrots-reviews-say",
+      "clicks": 0,
+      "impressions": 76,
+      "ctr": 0,
+      "position": 7.394736842105263
+    },
+    {
+      "page": "https://www.tryfoco.com/brainrot-app-review/#what-is-the-brainrot-app-and-how-does-it-work",
+      "clicks": 0,
+      "impressions": 82,
+      "ctr": 0,
+      "position": 7.414634146341464
+    },
+    {
+      "page": "https://www.tryfoco.com/brainrot-app-review/#where-does-brainrot-fall-short",
+      "clicks": 0,
+      "impressions": 73,
+      "ctr": 0,
+      "position": 7.424657534246576
+    },
+    {
+      "page": "https://www.tryfoco.com/brown-noise-adhd/",
+      "clicks": 0,
+      "impressions": 83,
+      "ctr": 0,
+      "position": 11.626506024096386
+    },
+    {
+      "page": "https://www.tryfoco.com/chillio-app-review/#chillio-vs-aligned-which-is-better",
+      "clicks": 0,
+      "impressions": 414,
+      "ctr": 0,
+      "position": 8.620772946859903
+    },
+    {
+      "page": "https://www.tryfoco.com/chillio-app-review/#how-do-you-cancel-chillio-and-get-a-refund",
+      "clicks": 0,
+      "impressions": 453,
+      "ctr": 0,
+      "position": 8.662251655629138
+    },
+    {
+      "page": "https://www.tryfoco.com/chillio-app-review/#how-much-does-chillio-cost",
+      "clicks": 0,
+      "impressions": 325,
+      "ctr": 0,
+      "position": 8.781538461538462
+    },
+    {
+      "page": "https://www.tryfoco.com/chillio-app-review/#is-chillio-good-for-adhd",
+      "clicks": 0,
+      "impressions": 412,
+      "ctr": 0,
+      "position": 8.62864077669903
+    },
+    {
+      "page": "https://www.tryfoco.com/chillio-app-review/#is-chillio-legit",
+      "clicks": 0,
+      "impressions": 113,
+      "ctr": 0,
+      "position": 8.044247787610619
+    },
+    {
+      "page": "https://www.tryfoco.com/chillio-app-review/#what-do-chillio-users-say",
+      "clicks": 0,
+      "impressions": 445,
+      "ctr": 0,
+      "position": 8.647191011235954
+    },
+    {
+      "page": "https://www.tryfoco.com/chillio-app-review/#what-does-chillio-look-like-in-use",
+      "clicks": 0,
+      "impressions": 413,
+      "ctr": 0,
+      "position": 8.631961259079903
+    },
+    {
+      "page": "https://www.tryfoco.com/classical-music-for-adhd/",
+      "clicks": 0,
+      "impressions": 83,
+      "ctr": 0,
+      "position": 6.674698795180723
+    },
+    {
+      "page": "https://www.tryfoco.com/do-i-have-adhd-or-am-i-just-lazy/",
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 7.647058823529412
+    },
+    {
+      "page": "https://www.tryfoco.com/editorial-policy/",
+      "clicks": 0,
+      "impressions": 1,
       "ctr": 0,
       "position": 6
     },
     {
-      "page": "https://www.tryfoco.com/blog/page/4/",
+      "page": "https://www.tryfoco.com/emotional-regulation-adhd/",
+      "clicks": 0,
+      "impressions": 29,
+      "ctr": 0,
+      "position": 28.482758620689655
+    },
+    {
+      "page": "https://www.tryfoco.com/endel-app-review/#does-endel-actually-work",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 7.888888888888889
+    },
+    {
+      "page": "https://www.tryfoco.com/endel-app-review/#endel-at-a-glance",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 8.1
+    },
+    {
+      "page": "https://www.tryfoco.com/endel-app-review/#endel-vs-brainfm-which-is-better",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 8.1
+    },
+    {
+      "page": "https://www.tryfoco.com/endel-app-review/#is-endel-free-and-how-much-is-endel-premium",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 7.888888888888889
+    },
+    {
+      "page": "https://www.tryfoco.com/endel-app-review/#is-endel-good-for-adhd",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 7.888888888888889
+    },
+    {
+      "page": "https://www.tryfoco.com/endel-app-review/#what-is-endel-and-how-does-it-work",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 8.1
+    },
+    {
+      "page": "https://www.tryfoco.com/endel-app-review/#where-does-endel-fall-short",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 7.888888888888889
+    },
+    {
+      "page": "https://www.tryfoco.com/executive-function-skills-list/",
+      "clicks": 0,
+      "impressions": 50,
+      "ctr": 0,
+      "position": 12.04
+    },
+    {
+      "page": "https://www.tryfoco.com/fabulous-app-review/#fabulous-at-a-glance",
+      "clicks": 0,
+      "impressions": 87,
+      "ctr": 0,
+      "position": 9.471264367816092
+    },
+    {
+      "page": "https://www.tryfoco.com/fabulous-app-review/#how-do-you-cancel-a-fabulous-subscription",
+      "clicks": 0,
+      "impressions": 83,
+      "ctr": 0,
+      "position": 9.46987951807229
+    },
+    {
+      "page": "https://www.tryfoco.com/fabulous-app-review/#is-fabulous-good-for-adhd",
+      "clicks": 0,
+      "impressions": 93,
+      "ctr": 0,
+      "position": 9.473118279569892
+    },
+    {
+      "page": "https://www.tryfoco.com/fabulous-app-review/#is-the-fabulous-app-free-and-how-much-does-premium-cost",
+      "clicks": 0,
+      "impressions": 101,
+      "ctr": 0,
+      "position": 9.613861386138614
+    },
+    {
+      "page": "https://www.tryfoco.com/fabulous-app-review/#is-the-fabulous-app-legit",
+      "clicks": 0,
+      "impressions": 87,
+      "ctr": 0,
+      "position": 9.471264367816092
+    },
+    {
+      "page": "https://www.tryfoco.com/fabulous-app-review/#what-are-the-best-fabulous-alternatives",
+      "clicks": 0,
+      "impressions": 83,
+      "ctr": 0,
+      "position": 9.46987951807229
+    },
+    {
+      "page": "https://www.tryfoco.com/fabulous-app-review/#what-is-the-fabulous-app-and-how-does-it-work",
+      "clicks": 0,
+      "impressions": 101,
+      "ctr": 0,
+      "position": 9.564356435643564
+    },
+    {
+      "page": "https://www.tryfoco.com/features/adhd-brain-dump/",
+      "clicks": 0,
+      "impressions": 21,
+      "ctr": 0,
+      "position": 2.380952380952381
+    },
+    {
+      "page": "https://www.tryfoco.com/features/adhd-focus-mode/",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 7.5
+    },
+    {
+      "page": "https://www.tryfoco.com/features/adhd-task-breakdown/",
+      "clicks": 0,
+      "impressions": 39,
+      "ctr": 0,
+      "position": 6.230769230769231
+    },
+    {
+      "page": "https://www.tryfoco.com/features/adhd-time-estimates/",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 6.1
+    },
+    {
+      "page": "https://www.tryfoco.com/features/adhd-voice-capture/",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 4.166666666666666
+    },
+    {
+      "page": "https://www.tryfoco.com/finch-vs-habitica/#sec-1-finch-vs-habitica-how-do-they-compare-at-a-glance",
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
       "position": 5.5
     },
     {
-      "page": "https://www.tryfoco.com/body-doubling-adhd/",
-      "clicks": 0,
-      "impressions": 99,
-      "ctr": 0,
-      "position": 36.60606060606061
-    },
-    {
-      "page": "https://www.tryfoco.com/classical-music-for-adhd/",
-      "clicks": 0,
-      "impressions": 15,
-      "ctr": 0,
-      "position": 11.066666666666666
-    },
-    {
-      "page": "https://www.tryfoco.com/do-i-have-adhd-or-am-i-just-lazy/",
-      "clicks": 0,
-      "impressions": 12,
-      "ctr": 0,
-      "position": 7.75
-    },
-    {
-      "page": "https://www.tryfoco.com/executive-function-skills-list/",
-      "clicks": 0,
-      "impressions": 18,
-      "ctr": 0,
-      "position": 12.055555555555555
-    },
-    {
-      "page": "https://www.tryfoco.com/features/",
-      "clicks": 0,
-      "impressions": 134,
-      "ctr": 0,
-      "position": 4.865671641791044
-    },
-    {
-      "page": "https://www.tryfoco.com/features/adhd-brain-dump/",
-      "clicks": 0,
-      "impressions": 17,
-      "ctr": 0,
-      "position": 2.0588235294117645
-    },
-    {
-      "page": "https://www.tryfoco.com/features/adhd-focus-mode/",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 9
-    },
-    {
-      "page": "https://www.tryfoco.com/features/adhd-mascot-companion/",
+      "page": "https://www.tryfoco.com/finch-vs-habitica/#sec-2-what-do-the-two-apps-actually-look-like",
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
-      "position": 6.75
+      "position": 5.5
     },
     {
-      "page": "https://www.tryfoco.com/features/adhd-task-breakdown/",
-      "clicks": 0,
-      "impressions": 21,
-      "ctr": 0,
-      "position": 5.761904761904762
-    },
-    {
-      "page": "https://www.tryfoco.com/features/adhd-time-estimates/",
-      "clicks": 0,
-      "impressions": 7,
-      "ctr": 0,
-      "position": 7.285714285714286
-    },
-    {
-      "page": "https://www.tryfoco.com/features/adhd-voice-capture/",
+      "page": "https://www.tryfoco.com/finch-vs-habitica/#sec-3-is-finch-or-habitica-better-for-adhd",
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
-      "position": 3
+      "position": 5.5
+    },
+    {
+      "page": "https://www.tryfoco.com/finch-vs-habitica/#sec-4-what-happens-when-you-miss-a-day",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 5.5
+    },
+    {
+      "page": "https://www.tryfoco.com/finch-vs-habitica/#sec-5-which-one-helps-you-build-habits",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 5.5
+    },
+    {
+      "page": "https://www.tryfoco.com/flow-club-review/",
+      "clicks": 0,
+      "impressions": 149,
+      "ctr": 0,
+      "position": 13.778523489932885
     },
     {
       "page": "https://www.tryfoco.com/foco-research/",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 10,
       "ctr": 0,
-      "position": 9
+      "position": 5.6
     },
     {
       "page": "https://www.tryfoco.com/foco-start-method/",
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 32,
       "ctr": 0,
-      "position": 3.875
-    },
-    {
-      "page": "https://www.tryfoco.com/foco-vs-amazing-marvin/",
-      "clicks": 0,
-      "impressions": 44,
-      "ctr": 0,
-      "position": 7.2727272727272725
+      "position": 4.78125
     },
     {
       "page": "https://www.tryfoco.com/foco-vs-goblin-tools/",
       "clicks": 0,
-      "impressions": 46,
+      "impressions": 101,
       "ctr": 0,
-      "position": 6.282608695652174
+      "position": 6.7227722772277225
     },
     {
-      "page": "https://www.tryfoco.com/founders/",
+      "page": "https://www.tryfoco.com/focus-friend-app-review/#focus-friend-at-a-glance",
       "clicks": 0,
-      "impressions": 73,
+      "impressions": 64,
       "ctr": 0,
-      "position": 6.589041095890411
+      "position": 6.640625
+    },
+    {
+      "page": "https://www.tryfoco.com/focus-friend-app-review/#how-does-focus-friend-work",
+      "clicks": 0,
+      "impressions": 49,
+      "ctr": 0,
+      "position": 6.714285714285714
+    },
+    {
+      "page": "https://www.tryfoco.com/focus-friend-app-review/#is-focus-friend-free-and-what-does-pro-cost",
+      "clicks": 0,
+      "impressions": 65,
+      "ctr": 0,
+      "position": 6.676923076923077
+    },
+    {
+      "page": "https://www.tryfoco.com/focus-friend-app-review/#is-focus-friend-good-for-adhd",
+      "clicks": 0,
+      "impressions": 51,
+      "ctr": 0,
+      "position": 6.784313725490196
+    },
+    {
+      "page": "https://www.tryfoco.com/focus-friend-app-review/#what-are-the-rooms-and-decorations-in-focus-friend",
+      "clicks": 0,
+      "impressions": 47,
+      "ctr": 0,
+      "position": 6.680851063829787
+    },
+    {
+      "page": "https://www.tryfoco.com/focus-friend-app-review/#where-does-focus-friend-fall-short",
+      "clicks": 0,
+      "impressions": 48,
+      "ctr": 0,
+      "position": 6.708333333333333
     },
     {
       "page": "https://www.tryfoco.com/gifted-and-adhd/",
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 60,
       "ctr": 0,
-      "position": 8.473684210526315
+      "position": 8.466666666666667
     },
     {
       "page": "https://www.tryfoco.com/goblin-tools-alternative/#compare",
@@ -817,9 +2091,9 @@
     {
       "page": "https://www.tryfoco.com/goblin-tools-alternative/#list",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 6
+      "position": 6.666666666666667
     },
     {
       "page": "https://www.tryfoco.com/goblin-tools-alternative/#mapping",
@@ -829,172 +2103,683 @@
       "position": 6
     },
     {
+      "page": "https://www.tryfoco.com/goblin-tools-alternative/#sec-1-which-goblin-tools-alternatives-are-best-at-a-glan",
+      "clicks": 0,
+      "impressions": 92,
+      "ctr": 0,
+      "position": 5.315217391304348
+    },
+    {
+      "page": "https://www.tryfoco.com/goblin-tools-alternative/#sec-2-why-do-people-look-for-a-goblin-tools-alternative",
+      "clicks": 0,
+      "impressions": 55,
+      "ctr": 0,
+      "position": 5.236363636363636
+    },
+    {
+      "page": "https://www.tryfoco.com/goblin-tools-alternative/#sec-3-what-are-the-best-goblin-tools-alternatives-for-ad",
+      "clicks": 0,
+      "impressions": 100,
+      "ctr": 0,
+      "position": 5.22
+    },
+    {
       "page": "https://www.tryfoco.com/goblin-tools-alternative/#why",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 6
+      "position": 6.666666666666667
     },
     {
-      "page": "https://www.tryfoco.com/goblin-tools-vs-tiimo/",
+      "page": "https://www.tryfoco.com/habitica-alternative/",
       "clicks": 0,
-      "impressions": 230,
+      "impressions": 4,
       "ctr": 0,
-      "position": 6.856521739130435
+      "position": 4.5
     },
     {
-      "page": "https://www.tryfoco.com/household-planning-for-adhd/",
+      "page": "https://www.tryfoco.com/habitica-review/",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 261,
       "ctr": 0,
-      "position": 8.285714285714285
+      "position": 7.819923371647509
+    },
+    {
+      "page": "https://www.tryfoco.com/habitify-review/",
+      "clicks": 0,
+      "impressions": 172,
+      "ctr": 0,
+      "position": 9.482558139534884
     },
     {
       "page": "https://www.tryfoco.com/how-small-should-adhd-task-steps-be/",
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 19,
       "ctr": 0,
-      "position": 5.375
+      "position": 5.473684210526316
     },
     {
       "page": "https://www.tryfoco.com/how-to-focus-with-adhd-without-medication/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 12,
       "ctr": 0,
-      "position": 6.5
-    },
-    {
-      "page": "https://www.tryfoco.com/how-to-focus-with-adhd/",
-      "clicks": 0,
-      "impressions": 18,
-      "ctr": 0,
-      "position": 9.88888888888889
-    },
-    {
-      "page": "https://www.tryfoco.com/how-to-stay-focused-at-work-with-adhd/",
-      "clicks": 0,
-      "impressions": 18,
-      "ctr": 0,
-      "position": 19.11111111111111
+      "position": 7.833333333333333
     },
     {
       "page": "https://www.tryfoco.com/hyperfocus-adhd/",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 11,
       "ctr": 0,
-      "position": 7.2
+      "position": 8.818181818181818
     },
     {
       "page": "https://www.tryfoco.com/inflow-review/#sec-1-inflow-at-a-glance",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 245,
       "ctr": 0,
-      "position": 10.538461538461538
+      "position": 9.428571428571429
     },
     {
       "page": "https://www.tryfoco.com/inflow-review/#sec-2-what-does-inflow-actually-look-like",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 245,
       "ctr": 0,
-      "position": 10.538461538461538
+      "position": 9.428571428571429
     },
     {
       "page": "https://www.tryfoco.com/inflow-review/#sec-3-is-inflow-legit-and-backed-by-research",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 241,
       "ctr": 0,
-      "position": 10.538461538461538
+      "position": 9.431535269709544
     },
     {
       "page": "https://www.tryfoco.com/inflow-review/#sec-4-how-much-does-inflow-cost-and-is-it-free",
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 224,
       "ctr": 0,
-      "position": 10.583333333333334
+      "position": 9.392857142857142
     },
     {
       "page": "https://www.tryfoco.com/instrumental-music-for-adhd/",
       "clicks": 0,
-      "impressions": 20,
+      "impressions": 70,
       "ctr": 0,
-      "position": 8.15
+      "position": 8.114285714285714
+    },
+    {
+      "page": "https://www.tryfoco.com/joon-app-review/",
+      "clicks": 0,
+      "impressions": 903,
+      "ctr": 0,
+      "position": 8.05204872646733
+    },
+    {
+      "page": "https://www.tryfoco.com/lofi-town-review/#is-lofi-town-free-and-what-do-cozy-and-cozier-cost",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 4.363636363636363
+    },
+    {
+      "page": "https://www.tryfoco.com/lofi-town-review/#is-lofi-town-good-for-adhd",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 4.4
+    },
+    {
+      "page": "https://www.tryfoco.com/lofi-town-review/#lofi-town-at-a-glance",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 4.4
+    },
+    {
+      "page": "https://www.tryfoco.com/lofi-town-review/#what-focus-tools-does-lofi-town-have",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 4.4
+    },
+    {
+      "page": "https://www.tryfoco.com/lofi-town-review/#what-is-lofi-town-and-how-does-it-work",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 4.363636363636363
+    },
+    {
+      "page": "https://www.tryfoco.com/lofi-town-review/#where-does-lofi-town-fall-short",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 4.4
+    },
+    {
+      "page": "https://www.tryfoco.com/mindflow-ai-review/#sec-1-mindflow-ai-at-a-glance",
+      "clicks": 0,
+      "impressions": 473,
+      "ctr": 0,
+      "position": 6.021141649048626
+    },
+    {
+      "page": "https://www.tryfoco.com/mindflow-ai-review/#sec-2-what-does-mindflow-ai-look-like-in-use",
+      "clicks": 0,
+      "impressions": 464,
+      "ctr": 0,
+      "position": 6.002155172413793
+    },
+    {
+      "page": "https://www.tryfoco.com/mindflow-ai-review/#sec-4-what-does-mindflow-ai-get-right-for-adhd-brains",
+      "clicks": 0,
+      "impressions": 413,
+      "ctr": 0,
+      "position": 5.946731234866828
+    },
+    {
+      "page": "https://www.tryfoco.com/mindflow-ai-review/#sec-5-where-does-mindflow-ai-fall-short",
+      "clicks": 0,
+      "impressions": 402,
+      "ctr": 0,
+      "position": 5.912935323383085
     },
     {
       "page": "https://www.tryfoco.com/motion-app-alternative/",
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 48,
       "ctr": 0,
-      "position": 9.421052631578947
+      "position": 7.416666666666667
     },
     {
       "page": "https://www.tryfoco.com/pomodoro-for-adhd/",
       "clicks": 0,
-      "impressions": 20,
+      "impressions": 55,
       "ctr": 0,
-      "position": 24.8
+      "position": 16.10909090909091
+    },
+    {
+      "page": "https://www.tryfoco.com/pomofocus-app-review/",
+      "clicks": 0,
+      "impressions": 531,
+      "ctr": 0,
+      "position": 8.849340866290019
     },
     {
       "page": "https://www.tryfoco.com/privacy-policy/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 12,
       "ctr": 0,
-      "position": 4.25
+      "position": 9.833333333333334
+    },
+    {
+      "page": "https://www.tryfoco.com/procrastination-vs-paralysis/#whats-the-difference-between-procrastination-and-task-paraly",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 8.333333333333332
+    },
+    {
+      "page": "https://www.tryfoco.com/procrastination-vs-paralysis/#why-does-task-paralysis-happen",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 8.333333333333332
+    },
+    {
+      "page": "https://www.tryfoco.com/screenzen-review/#how-does-screenzen-work",
+      "clicks": 0,
+      "impressions": 28,
+      "ctr": 0,
+      "position": 7.607142857142857
+    },
+    {
+      "page": "https://www.tryfoco.com/screenzen-review/#is-screenzen-good-for-adhd",
+      "clicks": 0,
+      "impressions": 24,
+      "ctr": 0,
+      "position": 7.5
+    },
+    {
+      "page": "https://www.tryfoco.com/screenzen-review/#screenzen-at-a-glance",
+      "clicks": 0,
+      "impressions": 28,
+      "ctr": 0,
+      "position": 7.607142857142857
+    },
+    {
+      "page": "https://www.tryfoco.com/screenzen-review/#what-is-screenzen-halo",
+      "clicks": 0,
+      "impressions": 28,
+      "ctr": 0,
+      "position": 7.607142857142857
+    },
+    {
+      "page": "https://www.tryfoco.com/screenzen-review/#where-does-screenzen-fall-short",
+      "clicks": 0,
+      "impressions": 24,
+      "ctr": 0,
+      "position": 7.5
+    },
+    {
+      "page": "https://www.tryfoco.com/screenzen-review/#why-is-screenzen-not-working",
+      "clicks": 0,
+      "impressions": 24,
+      "ctr": 0,
+      "position": 7.5
     },
     {
       "page": "https://www.tryfoco.com/structured-app-alternative/#choose",
       "clicks": 0,
-      "impressions": 70,
+      "impressions": 111,
       "ctr": 0,
-      "position": 8.442857142857143
+      "position": 8.558558558558559
     },
     {
       "page": "https://www.tryfoco.com/structured-app-alternative/#compare",
       "clicks": 0,
-      "impressions": 72,
+      "impressions": 118,
       "ctr": 0,
-      "position": 8.26388888888889
+      "position": 8.364406779661017
     },
     {
       "page": "https://www.tryfoco.com/structured-app-alternative/#list",
       "clicks": 0,
-      "impressions": 120,
+      "impressions": 197,
       "ctr": 0,
-      "position": 8.125
+      "position": 8.228426395939087
+    },
+    {
+      "page": "https://www.tryfoco.com/structured-app-alternative/#sec-1-which-structured-alternatives-are-best-at-a-glance",
+      "clicks": 0,
+      "impressions": 392,
+      "ctr": 0,
+      "position": 7.216836734693878
+    },
+    {
+      "page": "https://www.tryfoco.com/structured-app-alternative/#sec-2-why-do-people-look-for-a-structured-alternative",
+      "clicks": 0,
+      "impressions": 284,
+      "ctr": 0,
+      "position": 7.140845070422535
+    },
+    {
+      "page": "https://www.tryfoco.com/structured-app-alternative/#sec-3-what-are-the-best-structured-alternatives-for-adhd",
+      "clicks": 0,
+      "impressions": 430,
+      "ctr": 0,
+      "position": 7.069767441860465
     },
     {
       "page": "https://www.tryfoco.com/structured-app-alternative/#why",
       "clicks": 0,
-      "impressions": 118,
+      "impressions": 188,
       "ctr": 0,
-      "position": 8.228813559322035
+      "position": 8.319148936170212
     },
     {
-      "page": "https://www.tryfoco.com/task-initiation-deficit-explained/",
+      "page": "https://www.tryfoco.com/structured-vs-todoist/#sec-1-structured-vs-todoist-how-do-they-compare-at-a-gla",
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 25,
       "ctr": 0,
-      "position": 7.7368421052631575
+      "position": 3.88
     },
     {
-      "page": "https://www.tryfoco.com/time-blindness-adhd/",
+      "page": "https://www.tryfoco.com/structured-vs-todoist/#sec-2-what-do-the-two-apps-actually-look-like",
       "clicks": 0,
-      "impressions": 23,
+      "impressions": 15,
       "ctr": 0,
-      "position": 13.521739130434783
+      "position": 3.8666666666666667
     },
     {
-      "page": "https://www.tryfoco.com/todoist-alternative-for-adhd/",
+      "page": "https://www.tryfoco.com/structured-vs-todoist/#sec-3-which-is-better-for-adhd-structured-or-todoist",
       "clicks": 0,
-      "impressions": 66,
+      "impressions": 25,
       "ctr": 0,
-      "position": 10.666666666666666
+      "position": 3.88
+    },
+    {
+      "page": "https://www.tryfoco.com/structured-vs-todoist/#sec-4-which-helps-more-with-time-blindness",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 3.8666666666666667
+    },
+    {
+      "page": "https://www.tryfoco.com/structured-vs-todoist/#sec-5-which-is-faster-for-getting-tasks-out-of-your-head",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 3.8666666666666667
+    },
+    {
+      "page": "https://www.tryfoco.com/structured-vs-todoist/#sec-6-which-handles-big-projects-better",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 3.8666666666666667
+    },
+    {
+      "page": "https://www.tryfoco.com/sweepy-app-review/",
+      "clicks": 0,
+      "impressions": 330,
+      "ctr": 0,
+      "position": 8.687878787878788
+    },
+    {
+      "page": "https://www.tryfoco.com/ticktick-alternative/#sec-1-which-ticktick-alternatives-are-best-at-a-glance",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "page": "https://www.tryfoco.com/ticktick-alternative/#sec-3-what-are-the-best-ticktick-alternatives-for-adhd",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "page": "https://www.tryfoco.com/ticktick-vs-structured",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "page": "https://www.tryfoco.com/ticktick-vs-structured/#sec-1-ticktick-vs-structured-how-do-they-compare-at-a-gl",
+      "clicks": 0,
+      "impressions": 147,
+      "ctr": 0,
+      "position": 3.816326530612245
+    },
+    {
+      "page": "https://www.tryfoco.com/ticktick-vs-structured/#sec-2-what-do-the-two-apps-actually-look-like",
+      "clicks": 0,
+      "impressions": 140,
+      "ctr": 0,
+      "position": 3.7928571428571427
+    },
+    {
+      "page": "https://www.tryfoco.com/ticktick-vs-structured/#sec-3-which-one-is-better-for-adhd",
+      "clicks": 0,
+      "impressions": 88,
+      "ctr": 0,
+      "position": 3.8863636363636362
+    },
+    {
+      "page": "https://www.tryfoco.com/ticktick-vs-structured/#sec-4-which-helps-more-with-time-blindness",
+      "clicks": 0,
+      "impressions": 90,
+      "ctr": 0,
+      "position": 3.933333333333333
+    },
+    {
+      "page": "https://www.tryfoco.com/ticktick-vs-structured/#sec-5-can-either-app-break-a-big-task-into-steps",
+      "clicks": 0,
+      "impressions": 93,
+      "ctr": 0,
+      "position": 3.870967741935484
+    },
+    {
+      "page": "https://www.tryfoco.com/ticktick-vs-structured/#sec-7-which-is-better-for-staying-focused-once-you-start",
+      "clicks": 0,
+      "impressions": 88,
+      "ctr": 0,
+      "position": 3.8863636363636362
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-alternative/#sec-1-which-tiimo-alternatives-are-best-at-a-glance",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-alternative/#sec-2-why-do-people-look-for-a-tiimo-alternative",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 10.5
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-alternative/#sec-3-what-are-the-best-tiimo-alternatives-for-adhd",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 10.25
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-app-review/#how-much-does-tiimo-cost",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 9.5
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-app-review/#is-tiimo-good-for-adhd",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 10.333333333333334
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-app-review/#tiimo-at-a-glance",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 9.5
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-app-review/#what-do-tiimo-users-say",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 9.5
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-app-review/#what-does-tiimo-look-like-in-use",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 10.333333333333334
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-app-review/#where-does-tiimo-fall-short",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 10.333333333333334
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-vs-structured/#sec-1-how-do-tiimo-and-structured-compare-at-a-glance",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-vs-structured/#sec-2-what-do-the-two-apps-actually-look-like",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-vs-structured/#sec-3-which-one-is-actually-built-for-adhd",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-vs-structured/#sec-4-which-handles-time-blindness-better",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-vs-structured/#sec-5-which-works-on-my-devices",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-vs-structured/#sec-6-which-is-cheaper",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-vs-ticktick/#sec-1-tiimo-vs-ticktick-how-do-they-compare-at-a-glance",
+      "clicks": 0,
+      "impressions": 30,
+      "ctr": 0,
+      "position": 3.7333333333333334
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-vs-ticktick/#sec-2-what-do-the-two-apps-actually-look-like",
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 3.7058823529411766
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-vs-ticktick/#sec-3-which-one-is-built-for-adhd",
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 3.7058823529411766
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-vs-ticktick/#sec-4-which-helps-more-with-time-blindness",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 3.8125
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-vs-ticktick/#sec-5-which-is-better-for-staying-focused-once-you-start",
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 3.7058823529411766
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-vs-ticktick/#sec-6-can-either-app-break-a-big-task-into-steps",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 3.75
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-vs-ticktick/#sec-7-which-is-cheaper",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 2.5
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-vs-ticktick/#sec-8-does-either-app-help-you-start-a-task-you-re-avoid",
+      "clicks": 0,
+      "impressions": 30,
+      "ctr": 0,
+      "position": 3.7333333333333334
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-vs-todoist/#sec-1-tiimo-vs-todoist-how-do-they-compare-at-a-glance",
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": 0,
+      "position": 4.166666666666666
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-vs-todoist/#sec-11-how-do-you-set-up-todoist-so-it-doesn-t-become-a-w",
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 4.235294117647059
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-vs-todoist/#sec-2-which-one-is-built-for-adhd",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 4.428571428571429
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-vs-todoist/#sec-3-which-is-better-at-getting-tasks-out-of-your-head",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 4.428571428571429
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-vs-todoist/#sec-4-which-helps-more-with-time-blindness",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 4.428571428571429
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-vs-todoist/#sec-6-which-keeps-bigger-projects-organized",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 4.428571428571429
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-vs-todoist/#sec-7-which-helps-you-stay-on-task-once-you-start",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 4.428571428571429
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-vs-todoist/#sec-8-can-either-app-break-a-big-task-into-steps",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3
+    },
+    {
+      "page": "https://www.tryfoco.com/tiimo-vs-todoist/#sec-9-which-is-cheaper",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3
     },
     {
       "page": "https://www.tryfoco.com/todoist-alternatives/",
       "clicks": 0,
-      "impressions": 110,
+      "impressions": 180,
       "ctr": 0,
-      "position": 6.318181818181818
+      "position": 6.95
+    },
+    {
+      "page": "https://www.tryfoco.com/todoist-vs-trello/#sec-2-what-do-the-two-apps-actually-look-like",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "page": "https://www.tryfoco.com/todoist-vs-trello/#sec-3-which-is-better-for-adhd-todoist-or-trello",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "page": "https://www.tryfoco.com/tryfoco.com/-focus-companion",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
     },
     {
       "page": "https://www.tryfoco.com/tryfoco.com/family-calendar-apps-for-adhd-moms/",
@@ -1011,11 +2796,39 @@
       "position": 1
     },
     {
-      "page": "https://www.tryfoco.com/wall-of-awful-adhd/",
+      "page": "https://www.tryfoco.com/visual-timer/10-minute/",
       "clicks": 0,
-      "impressions": 40,
+      "impressions": 23,
       "ctr": 0,
-      "position": 9.425
+      "position": 6.260869565217392
+    },
+    {
+      "page": "https://www.tryfoco.com/visual-timer/20-minute/",
+      "clicks": 0,
+      "impressions": 88,
+      "ctr": 0,
+      "position": 13.602272727272727
+    },
+    {
+      "page": "https://www.tryfoco.com/visual-timer/3-minute/",
+      "clicks": 0,
+      "impressions": 19,
+      "ctr": 0,
+      "position": 8.789473684210527
+    },
+    {
+      "page": "https://www.tryfoco.com/visual-timer/30-minute/",
+      "clicks": 0,
+      "impressions": 156,
+      "ctr": 0,
+      "position": 13.320512820512821
+    },
+    {
+      "page": "https://www.tryfoco.com/visual-timer/5-minute/",
+      "clicks": 0,
+      "impressions": 73,
+      "ctr": 0,
+      "position": 9.808219178082192
     },
     {
       "page": "https://www.tryfoco.com/watch-how-to-add-the-foco-widget/",
@@ -1027,30 +2840,107 @@
     {
       "page": "https://www.tryfoco.com/why-adhd-makes-you-forget-to-send-invoices/",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 25,
       "ctr": 0,
-      "position": 6.125
+      "position": 5.2
     },
     {
       "page": "https://www.tryfoco.com/why-you-keep-abandoning-adhd-planner-apps/",
       "clicks": 0,
-      "impressions": 39,
+      "impressions": 71,
       "ctr": 0,
-      "position": 4.3589743589743595
+      "position": 4.887323943661972
     },
     {
       "page": "https://www.tryfoco.com/working-memory-adhd/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 9.4
+    },
+    {
+      "page": "https://www.tryfoco.com/wp-content/uploads/2026/06/adhd-cleaning-planner-foco.pdf",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 8.4
+    },
+    {
+      "page": "https://www.tryfoco.com/wp-content/uploads/2026/09/foco-adhd-morning-routine-checklist.pdf",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 8.571428571428571
+    },
+    {
+      "page": "https://www.tryfoco.com/wp-content/uploads/2026/09/foco-adhd-task-paralysis-reset-checklist.pdf",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "page": "https://www.tryfoco.com/wp-content/uploads/2026/10/adhd-cleaning-cleaning-cards-foco-v2.pdf",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "page": "https://www.tryfoco.com/wp-content/uploads/2026/10/adhd-cleaning-kit-foco-ink-saver-v2.pdf",
+      "clicks": 0,
+      "impressions": 1,
       "ctr": 0,
       "position": 9
     },
     {
-      "page": "https://www.tryfoco.com/wp-content/uploads/2026/06/adhd-daily-planner-template-foco.pdf",
+      "page": "https://www.tryfoco.com/wp-content/uploads/2026/10/adhd-cleaning-room-by-room-foco-v2.pdf",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "page": "https://www.tryfoco.com/wp-content/uploads/2026/11/adhd-apps-list.pdf",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 12
+    },
+    {
+      "page": "https://www.tryfoco.com/wp-content/uploads/2026/11/foco-adhd-monthly-planner-v4.pdf",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "page": "https://www.tryfoco.com/wp-content/uploads/2026/11/foco-adhd-planner-kit-a4-v4.pdf",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "page": "https://www.tryfoco.com/wp-content/uploads/2026/11/foco-adhd-planner-kit-ink-saver-a4-v4.pdf",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "page": "https://www.tryfoco.com/wp-content/uploads/2026/11/foco-adhd-task-breakdown-planner-v4.pdf",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "page": "https://www.tryfoco.com/wp-content/uploads/2026/11/foco-adhd-time-block-planner-v4.pdf",
       "clicks": 0,
       "impressions": 3,
       "ctr": 0,
-      "position": 9
+      "position": 4
     }
   ]
 }

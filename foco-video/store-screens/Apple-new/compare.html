@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>App Store Order</title>
+<style>
+:root{--bg:#f5f3fa;--card:#fff;--text:#1a1033;--muted:#6b6280;--accent:#7C3AED;--new:#7C3AED;--drop:#c2bccf}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a0410;--card:#140c22;--text:#fff;--muted:#B8B0CC;--drop:#4a4060}}
+:root[data-theme="dark"]{--bg:#0a0410;--card:#140c22;--text:#fff;--muted:#B8B0CC;--drop:#4a4060}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;padding:32px 16px}
+.wrap{max-width:1500px;margin:0 auto}
+h1{font-size:26px;margin:0 0 6px}
+p.lead{color:var(--muted);margin:0 0 28px}
+h2{font-size:18px;margin:32px 0 12px;display:flex;align-items:center;gap:10px}
+h2 small{font-weight:400;color:var(--muted);font-size:14px}
+.row{display:flex;gap:10px;overflow-x:auto;padding-bottom:10px}
+.s{flex:none;width:150px;text-align:center;font-size:13px;color:var(--muted)}
+.s img{width:150px;border-radius:14px;display:block;margin-bottom:6px;box-shadow:0 6px 20px rgba(0,0,0,.18)}
+.s b{display:inline-block;color:#fff;background:var(--new);border-radius:999px;padding:1px 9px;font-size:11px;margin-bottom:3px}
+.s.search img{outline:3px solid var(--accent);outline-offset:3px}
+.s.drop{opacity:.4}
+.note{background:var(--card);border-radius:16px;padding:16px 20px;margin-top:28px;color:var(--muted);max-width:760px}
+.note strong{color:var(--text)}
+</style></head><body><div class="wrap">
+<h1>FOCO App Store screenshots: current vs proposed</h1>
+<p class="lead">The outlined slides are the first 3, the ones people see in search results.</p>
+
+<h2>Current <small>8 screenshots</small></h2>
+<div class="row">
+  <div class="s search"><img src="../Apple/FINAL-01.png" alt="">1. Stuck before you start?</div>
+  <div class="s search"><img src="../Apple/FINAL-02.png" alt="">2. Get it out of your head</div>
+  <div class="s search"><img src="../Apple/FINAL-03.png" alt="">3. Snap your paper list</div>
+  <div class="s"><img src="../Apple/FINAL-04.png" alt="">4. Or just say it</div>
+  <div class="s"><img src="../Apple/FINAL-05.png" alt="">5. It all lands in your day</div>
+  <div class="s"><img src="../Apple/FINAL-06.png" alt="">6. Big task? Tiny steps</div>
+  <div class="s"><img src="../Apple/FINAL-07.png" alt="">7. One task. Full focus</div>
+  <div class="s"><img src="../Apple/FINAL-08.png" alt="">8. Watch your momentum grow</div>
+</div>
+
+<h2>Proposed <small>8 screenshots (2 new replace FINAL-01 and FINAL-07)</small></h2>
+<div class="row">
+  <div class="s search"><img src="NEW-hero.png" alt=""><b>NEW</b><br>1. Meet FOCO, your ADHD planner</div>
+  <div class="s search"><img src="../Apple/FINAL-02.png" alt="">2. Get it out of your head</div>
+  <div class="s search"><img src="NEW-focus.png" alt=""><b>NEW</b><br>3. FOCO focuses with you</div>
+  <div class="s"><img src="../Apple/FINAL-03.png" alt="">4. Snap your paper list</div>
+  <div class="s"><img src="../Apple/FINAL-04.png" alt="">5. Or just say it</div>
+  <div class="s"><img src="../Apple/FINAL-05.png" alt="">6. It all lands in your day</div>
+  <div class="s"><img src="../Apple/FINAL-06.png" alt="">7. Big task? Tiny steps</div>
+  <div class="s"><img src="../Apple/FINAL-08.png" alt="">8. Watch your momentum grow</div>
+  <div class="s drop"><img src="../Apple/FINAL-01.png" alt="">Out: Stuck before you start? (same screen as the new slide 1)</div>
+  <div class="s drop"><img src="../Apple/FINAL-07.png" alt="">Out: One task. Full focus (replaced by slide 3)</div>
+</div>
+
+<div class="note"><strong>Why:</strong> today the first 3 show only capture. The proposed first 3 show all of FOCO's differentiators: the character, everything landing in your calendar, and FOCO focusing with you.<br><br>
+<strong>How to test:</strong> App Store Connect → Product Page Optimization → new treatment with this order, current set as the control.</div>
+</div></body></html>

@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+  @font-face { font-family: 'Fredoka'; src: url('Fredoka.ttf'); font-weight: 300 700; }
+  @font-face { font-family: 'Montserrat'; src: url('Montserrat.ttf'); font-weight: 100 900; }
+  @font-face { font-family: 'Caveat'; src: url('Caveat.ttf'); font-weight: 400 700; }
+  @font-face { font-family: 'Emoji'; src: url('NotoColorEmoji.woff2'); }
+  @page { size: var(--paper, letter); margin: 0; }
+  :root { --navy: #1E1650; --purple: #7C3AED; --purple-2: #A78BFA; --sun: #F5B800; --ink: #3A3160; --muted: #6E6684; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Montserrat', sans-serif; color: var(--ink); }
+  .emo { font-family: 'Emoji', sans-serif; }
+  .hand { font-family: 'Caveat', cursive; }
+
+  .page { width: var(--pw, 8.5in); height: var(--ph, 11in); padding: 0.42in 0.5in 0.36in; position: relative; display: flex; flex-direction: column; page-break-after: always; overflow: hidden;
+    background: radial-gradient(circle at 92% 6%, rgba(196,170,255,0.45), rgba(196,170,255,0) 32%),
+                radial-gradient(circle at 4% 96%, rgba(255,200,160,0.40), rgba(255,200,160,0) 30%),
+                radial-gradient(circle at 0% 30%, rgba(186,236,214,0.35), rgba(186,236,214,0) 26%),
+                linear-gradient(180deg, #FCFAFF 0%, #F7F2FF 100%); }
+  .page > * { position: relative; z-index: 1; }
+
+  /* header */
+  .head { display: grid; grid-template-columns: 1.55in 1fr 1.25in; align-items: start; gap: 8px; }
+  .brand { font-family: 'Fredoka'; font-weight: 700; font-size: 34px; color: var(--navy); line-height: 1; letter-spacing: 0.5px; position: relative; }
+  .brand::after { content: "✦"; position: absolute; left: 94px; top: -4px; font-size: 16px; color: var(--sun); }
+  .tag { font-family: 'Caveat'; font-size: 15px; color: var(--navy); line-height: 1.1; margin-top: 6px; }
+  .titlebox { text-align: center; }
+  h1 { font-family: 'Fredoka'; font-weight: 700; font-size: 40px; line-height: 0.98; color: var(--navy); letter-spacing: -0.3px; }
+  h1 .pp { display: block; font-size: 46px; background: linear-gradient(90deg, #7C3AED, #A855F7); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .swoosh { display: block; margin: 2px auto 0; width: 1.9in; height: 12px; }
+  .lede { font-family: 'Caveat'; font-size: 19px; color: var(--navy); line-height: 1.1; margin-top: 4px; }
+  .sticky { justify-self: end; width: 1.18in; height: 1.05in; background: linear-gradient(160deg, #E6DAFF, #D8C6FF); border-radius: 4px 4px 14px 4px; transform: rotate(5deg); box-shadow: 0 8px 18px rgba(91,33,182,0.18);
+    font-family: 'Caveat'; font-weight: 700; font-size: 15px; color: #4C2A9E; text-transform: uppercase; letter-spacing: 1px; line-height: 1.12; display: flex; align-items: center; justify-content: center; text-align: center; padding: 8px; margin-top: 2px; }
+
+  /* cards */
+  .card { background: rgba(255,255,255,0.82); border-radius: 22px; box-shadow: 0 10px 28px rgba(91,33,182,0.10), inset 0 0 0 1.5px rgba(167,139,250,0.20); position: relative; }
+  .sec { display: flex; align-items: baseline; gap: 8px; font-family: 'Fredoka'; }
+  .sec b { font-weight: 700; font-size: 19px; color: var(--navy); letter-spacing: 0.5px; text-transform: uppercase; }
+  .sec i { font-style: normal; font-weight: 500; font-size: 11px; color: var(--navy); letter-spacing: 1.2px; text-transform: uppercase; }
+  .sec i::before { content: "✦ "; color: var(--purple-2); }
+  .spark { color: var(--sun); font-size: 16px; }
+  .sub { font-family: 'Caveat'; font-size: 16px; color: var(--ink); margin-top: 1px; }
+
+  /* meta */
+  .meta { display: grid; grid-template-columns: 1.2fr 2fr 1.25fr; gap: 10px; margin: 12px 0 10px; }
+  .meta .card { padding: 9px 13px; }
+  .lbl { font-family: 'Fredoka'; font-size: 10.5px; font-weight: 600; text-transform: uppercase; letter-spacing: 1.2px; color: var(--muted); }
+  .must { background: linear-gradient(135deg, #7C3AED, #9F67FF); box-shadow: 0 12px 26px rgba(124,58,237,0.32); }
+  .must .lbl { color: #EDE3FF; }
+  .write { font-family: 'Caveat'; font-size: 22px; line-height: 26px; min-height: 26px; border-bottom: 1.5px dashed #CDBDF0; color: var(--navy); margin-top: 2px; }
+  .must .write { color: #fff; border-bottom-color: rgba(255,255,255,0.6); }
+  .energy { display: flex; gap: 7px; margin-top: 6px; }
+  .dot { width: 21px; height: 21px; border-radius: 50%; border: 2px solid #C9B8E8; background: #fff; }
+  .dot.on { background: #FB923C; border-color: #FB923C; }
+
+  /* timeline */
+  .timeline { flex: 1; display: flex; flex-direction: column; gap: 8px; }
+  .band { flex: 1; display: grid; grid-template-columns: 0.95in 1fr; gap: 10px; }
+  .bname { border-radius: 20px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; font-family: 'Fredoka'; font-weight: 700; font-size: 13.5px; color: var(--navy); text-transform: uppercase; letter-spacing: 0.6px; box-shadow: 0 8px 20px rgba(91,33,182,0.08); }
+  .bname .emo { font-size: 26px; }
+  .m .bname { background: linear-gradient(160deg, #FFF3CC, #FFE7A8); } .d .bname { background: linear-gradient(160deg, #FFE3D3, #FFD0B8); }
+  .af .bname { background: linear-gradient(160deg, #DDEEFF, #C9E2FF); } .ev .bname { background: linear-gradient(160deg, #ECE2FF, #DCCBFF); }
+  .rows { display: flex; flex-direction: column; gap: 5px; height: 100%; }
+  .row { flex: 1; display: grid; grid-template-columns: 0.7in 34px 1fr 22px; align-items: center; gap: 9px; background: rgba(255,255,255,0.88); border-radius: 14px; padding: 4px 11px; box-shadow: inset 0 0 0 1.5px rgba(167,139,250,0.22); }
+  .t { font-family: 'Caveat'; font-size: 20px; color: var(--purple); border-right: 1.5px dashed #DCCFF5; height: 100%; display: flex; align-items: center; }
+  .t.e { font-family: 'Fredoka'; font-size: 10px; color: #C3B3E6; letter-spacing: 1px; text-transform: uppercase; }
+  .ico { width: 30px; height: 30px; border-radius: 10px; background: #F3EDFF; display: flex; align-items: center; justify-content: center; font-size: 17px; }
+  .act { font-family: 'Caveat'; font-size: 21px; color: var(--navy); line-height: 1; }
+  .act small { display: block; font-family: 'Montserrat'; font-size: 9.5px; color: var(--muted); margin-top: 2px; }
+  .ck { width: 19px; height: 19px; border-radius: 50%; border: 2px solid #BFA8EE; display: flex; align-items: center; justify-content: center; font-size: 11px; color: #fff; font-weight: 700; }
+  .ck.done { background: var(--purple); border-color: var(--purple); }
+  .buffer { margin-left: calc(0.95in + 10px); border-radius: 12px; padding: 4px 12px; font-family: 'Fredoka'; font-size: 11px; font-weight: 600; color: #9A5B16; letter-spacing: 0.5px;
+    background: repeating-linear-gradient(135deg, #FFF1E2, #FFF1E2 8px, #FFE2C4 8px, #FFE2C4 16px); display: flex; justify-content: space-between; }
+  .buffer span:last-child { font-family: 'Caveat'; font-size: 15px; font-weight: 400; }
+
+  /* bottom */
+  .bottom { margin-top: 10px; display: grid; grid-template-columns: 1.35in 1fr 1.35in; align-items: center; gap: 10px; }
+  .note { font-family: 'Caveat'; font-size: 15.5px; color: var(--navy); line-height: 1.05; text-transform: uppercase; letter-spacing: 0.8px; }
+  .note.r { text-align: right; }
+  .note .h { color: var(--purple); }
+  .cta { justify-self: center; display: flex; align-items: center; gap: 12px; background: linear-gradient(90deg, #6D28D9, #8B5CF6); color: #fff; border-radius: 999px; padding: 9px 9px 9px 22px; box-shadow: 0 10px 22px rgba(109,40,217,0.32); }
+  .cta b { font-family: 'Fredoka'; font-weight: 600; font-size: 15px; letter-spacing: 0.2px; }
+  .cta .arr { width: 30px; height: 30px; border-radius: 50%; background: #fff; color: #6D28D9; display: flex; align-items: center; justify-content: center; font-family: 'Fredoka'; font-weight: 700; font-size: 17px; }
+  .fine { text-align: center; font-family: 'Fredoka'; font-weight: 600; font-size: 12px; color: var(--navy); margin-top: 5px; letter-spacing: 0.4px; }
+
+  .mbox { display: flex; justify-content: flex-end; margin-top: -0.18in; } .mbox img { width: 0.72in; filter: drop-shadow(0 8px 12px rgba(60,20,140,0.25)); } .mascot { position: absolute; z-index: 3; filter: drop-shadow(0 10px 14px rgba(60,20,140,0.25)); }
+  .heart { position: absolute; z-index: 2; width: 18px; height: 18px; }
+  .fspark { position: absolute; z-index: 2; color: var(--sun); font-size: 20px; }
+
+  /* kids */
+  .name { display: flex; align-items: flex-end; justify-content: center; gap: 8px; margin: 6px 0 12px; font-family: 'Fredoka'; font-weight: 600; font-size: 15px; color: var(--navy); }
+  .name .line { flex: 0 0 2.6in; border-bottom: 2px dashed #CDBDF0; height: 22px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); grid-auto-rows: 1fr; gap: 13px; flex: 1; }
+  .kc { border-radius: 24px; display: flex; flex-direction: column; align-items: center; justify-content: space-between; text-align: center; padding: 12px 10px 11px; position: relative; box-shadow: 0 10px 24px rgba(91,33,182,0.10); }
+  .kc .n { position: absolute; top: 10px; left: 12px; width: 25px; height: 25px; border-radius: 50%; background: #fff; font-family: 'Fredoka'; font-weight: 700; font-size: 13px; color: var(--purple); display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 6px rgba(91,33,182,0.15); }
+  .kc .big { font-size: 64px; line-height: 1; margin-top: 18px; }
+  .kc .cap { font-family: 'Fredoka'; font-weight: 700; font-size: 17px; color: var(--navy); }
+  .kc .star { width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; font-size: 26px; color: rgba(124,58,237,0.28); }
+  .p1 { background: linear-gradient(160deg, #FFF6D6, #FFEDB5); } .p2 { background: linear-gradient(160deg, #E4F8EE, #CDEFDF); } .p3 { background: linear-gradient(160deg, #E4F0FF, #D0E4FF); }
+  .p4 { background: linear-gradient(160deg, #FFEADF, #FFD9C6); } .p5 { background: linear-gradient(160deg, #F0E8FF, #E1D2FF); } .p6 { background: linear-gradient(160deg, #FFE6EF, #FFD3E2); }
+  .kc.blank { background: rgba(255,255,255,0.85); box-shadow: inset 0 0 0 2px rgba(167,139,250,0.35), 0 8px 20px rgba(91,33,182,0.06); }
+  .kc.blank .draw { flex: 1; width: 100%; margin-top: 30px; border-radius: 16px; background: repeating-linear-gradient(135deg, #FBF8FF, #FBF8FF 10px, #F5EFFF 10px, #F5EFFF 20px); display: flex; align-items: center; justify-content: center; font-family: 'Caveat'; font-size: 17px; color: #B9A6E6; }
+  .kc.blank .capline { width: 80%; border-bottom: 2px dashed #CDBDF0; height: 22px; margin-top: 6px; }
+
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; flex: 1; }
+  .col { display: flex; flex-direction: column; padding: 14px 14px 12px; }
+  .col .sec { margin-bottom: 8px; }
+  .strip { flex: 1; display: flex; flex-direction: column; gap: 7px; }
+  .sc { flex: 1; display: grid; grid-template-columns: 25px 50px 1fr 28px; align-items: center; gap: 9px; border-radius: 18px; padding: 6px 11px; }
+  .sc .n { width: 24px; height: 24px; border-radius: 50%; background: #fff; font-family: 'Fredoka'; font-weight: 700; font-size: 12px; color: var(--purple); display: flex; align-items: center; justify-content: center; }
+  .sc .big { font-size: 38px; line-height: 1; text-align: center; }
+  .sc .cap { font-family: 'Fredoka'; font-weight: 600; font-size: 16px; color: var(--navy); line-height: 1.1; }
+  .sc .star { font-size: 22px; color: rgba(124,58,237,0.28); }
+  .reward { margin-top: 11px; border-radius: 20px; padding: 10px 16px; background: linear-gradient(90deg, #6D28D9, #8B5CF6); color: #fff; display: flex; align-items: center; gap: 12px; box-shadow: 0 10px 22px rgba(109,40,217,0.28); }
+  .reward .big { font-size: 30px; }
+  .reward b { font-family: 'Fredoka'; font-size: 16px; font-weight: 600; display: block; }
+  .reward span { font-family: 'Caveat'; font-size: 16px; color: #EDE3FF; }
+  .reward .write { flex: 1; color: #fff; border-bottom-color: rgba(255,255,255,0.6); }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <symbol id="sw" viewBox="0 0 200 14"><path d="M4 10 C 50 2, 120 2, 196 7" stroke="#F5B800" stroke-width="5" fill="none" stroke-linecap="round"/></symbol>
+    <symbol id="hrt" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="#2A1F66" stroke-width="2" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<!-- ============ PAGE 1: ADULT BLANK ============ -->
+<div class="page">
+  <div class="head">
+    <div><div class="brand">FOCO</div><div class="tag">Small steps.<br>A calmer, brighter you.</div></div>
+    <div class="titlebox"><h1>The ADHD<span class="pp">Visual Day</span></h1><svg class="swoosh"><use href="#sw"/></svg><div class="lede">A schedule you can see, with breathing room built in.</div></div>
+    <div class="sticky">See your day,<br>start the<br>next step ♡</div>
+  </div>
+  <svg class="heart" style="top:1.38in;left:6.9in"><use href="#hrt"/></svg>
+  <span class="fspark" style="top:0.95in;left:2.05in">✦</span>
+
+  <div class="meta">
+    <div class="card"><div class="lbl">Date</div><div class="write"></div></div>
+    <div class="card must"><div class="lbl">Today's one must-do</div><div class="write"></div></div>
+    <div class="card"><div class="lbl">Energy today</div><div class="energy"><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div></div></div>
+  </div>
+
+  <div class="timeline">
+    <div class="band m"><div class="bname"><span class="emo">🌅</span>Morning</div><div class="rows">
+      <div class="row"><div class="t e">time</div><div class="ico"></div><div class="act"></div><div class="ck"></div></div>
+      <div class="row"><div class="t e">time</div><div class="ico"></div><div class="act"></div><div class="ck"></div></div>
+      <div class="row"><div class="t e">time</div><div class="ico"></div><div class="act"></div><div class="ck"></div></div>
+    </div></div>
+    <div class="buffer"><span>BUFFER · 15 MIN</span><span>nothing planned here, on purpose</span></div>
+    <div class="band d"><div class="bname"><span class="emo">☀️</span>Midday</div><div class="rows">
+      <div class="row"><div class="t e">time</div><div class="ico"></div><div class="act"></div><div class="ck"></div></div>
+      <div class="row"><div class="t e">time</div><div class="ico"></div><div class="act"></div><div class="ck"></div></div>
+      <div class="row"><div class="t e">time</div><div class="ico"></div><div class="act"></div><div class="ck"></div></div>
+    </div></div>
+    <div class="buffer"><span>BUFFER · 15 MIN</span><span>nothing planned here, on purpose</span></div>
+    <div class="band af"><div class="bname"><span class="emo">🌤️</span>Afternoon</div><div class="rows">
+      <div class="row"><div class="t e">time</div><div class="ico"></div><div class="act"></div><div class="ck"></div></div>
+      <div class="row"><div class="t e">time</div><div class="ico"></div><div class="act"></div><div class="ck"></div></div>
+      <div class="row"><div class="t e">time</div><div class="ico"></div><div class="act"></div><div class="ck"></div></div>
+    </div></div>
+    <div class="band ev"><div class="bname"><span class="emo">🌙</span>Evening</div><div class="rows">
+      <div class="row"><div class="t e">time</div><div class="ico"></div><div class="act"></div><div class="ck"></div></div>
+      <div class="row"><div class="t e">time</div><div class="ico"></div><div class="act"></div><div class="ck"></div></div>
+    </div></div>
+  </div>
+  
+
+  <div class="bottom">
+    <div class="note">Draw a tiny<br>icon in each<br><span class="h">box ↗</span></div>
+    <div class="cta"><b>Plan 70% of the day. Leave the rest empty.</b><span class="arr">→</span></div>
+    <div class="mbox"><img src="mascot-clean/foco_state_1_presence.png"></div>
+  </div>
+  <div class="fine">tryfoco.com/adhd-visual-schedule</div>
+</div>
+
+<!-- ============ PAGE 2: ADULT EXAMPLE ============ -->
+<div class="page">
+  <div class="head">
+    <div><div class="brand">FOCO</div><div class="tag">Small steps.<br>A calmer, brighter you.</div></div>
+    <div class="titlebox"><h1>A Real<span class="pp">Visual Day</span></h1><svg class="swoosh"><use href="#sw"/></svg><div class="lede">A work-from-home day, filled in. Steal anything.</div></div>
+    <div class="sticky">One must-do,<br>not<br>ten ♡</div>
+  </div>
+  <span class="fspark" style="top:0.95in;left:2.05in">✦</span>
+
+  <div class="meta">
+    <div class="card"><div class="lbl">Date</div><div class="write">Tue, Oct 21</div></div>
+    <div class="card must"><div class="lbl">Today's one must-do</div><div class="write">Send the client proposal</div></div>
+    <div class="card"><div class="lbl">Energy today</div><div class="energy"><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div><div class="dot"></div></div></div>
+  </div>
+
+  <div class="timeline">
+    <div class="band m"><div class="bname"><span class="emo">🌅</span>Morning</div><div class="rows">
+      <div class="row"><div class="t">8:00</div><div class="ico emo">💊</div><div class="act">Meds, water, breakfast</div><div class="ck done">✓</div></div>
+      <div class="row"><div class="t">8:45</div><div class="ico emo">🚶</div><div class="act">10-min walk outside</div><div class="ck done">✓</div></div>
+      <div class="row"><div class="t">9:15</div><div class="ico emo">📝</div><div class="act">Proposal: deep work<small>First tiny step: open the doc, write the title</small></div><div class="ck done">✓</div></div>
+    </div></div>
+    <div class="buffer"><span>BUFFER · 15 MIN</span><span>nothing planned here, on purpose</span></div>
+    <div class="band d"><div class="bname"><span class="emo">☀️</span>Midday</div><div class="rows">
+      <div class="row"><div class="t">11:30</div><div class="ico emo">💬</div><div class="act">Team call</div><div class="ck done">✓</div></div>
+      <div class="row"><div class="t">12:30</div><div class="ico emo">🥗</div><div class="act">Lunch away from desk</div><div class="ck done">✓</div></div>
+      <div class="row"><div class="t">1:15</div><div class="ico emo">📧</div><div class="act">Email batch (30 min)</div><div class="ck"></div></div>
+    </div></div>
+    <div class="buffer"><span>BUFFER · 15 MIN</span><span>nothing planned here, on purpose</span></div>
+    <div class="band af"><div class="bname"><span class="emo">🌤️</span>Afternoon</div><div class="rows">
+      <div class="row"><div class="t">2:00</div><div class="ico emo">📤</div><div class="act">Finish + send proposal<small>First tiny step: re-read page 1 only</small></div><div class="ck"></div></div>
+      <div class="row"><div class="t">3:30</div><div class="ico emo">🎧</div><div class="act">Admin with a podcast</div><div class="ck"></div></div>
+      <div class="row"><div class="t">4:30</div><div class="ico emo">🗒️</div><div class="act">Shut-down: plan tomorrow</div><div class="ck"></div></div>
+    </div></div>
+    <div class="band ev"><div class="bname"><span class="emo">🌙</span>Evening</div><div class="rows">
+      <div class="row"><div class="t">6:30</div><div class="ico emo">🍝</div><div class="act">Cook dinner, music on</div><div class="ck"></div></div>
+      <div class="row"><div class="t">9:30</div><div class="ico emo">📵</div><div class="act">Phone on charger, wind down</div><div class="ck"></div></div>
+    </div></div>
+  </div>
+  
+
+  <div class="bottom">
+    <div class="note">Hard task =<br>tiny first<br><span class="h">step ↗</span></div>
+    <div class="cta"><b>FOCO breaks the stuck task into tiny steps</b><span class="arr">→</span></div>
+    <div class="mbox"><img src="mascot-clean/foco_state_5_completion.png"></div>
+  </div>
+  <div class="fine">tryfoco.com</div>
+</div>
+
+<!-- ============ PAGE 3: KIDS MORNING ============ -->
+<div class="page">
+  <div class="head">
+    <div><div class="brand">FOCO</div><div class="tag">Small steps.<br>A calmer, brighter you.</div></div>
+    <div class="titlebox"><h1>My Morning<span class="pp">Routine</span></h1><svg class="swoosh"><use href="#sw"/></svg></div>
+    <div class="sticky">One step,<br>one star,<br>go! ♡</div>
+  </div>
+  <div class="name">Name:<div class="line"></div></div>
+  <div class="grid">
+    <div class="kc p1"><div class="n">1</div><div class="big emo">⏰</div><div class="cap">Wake up</div><div class="star">☆</div></div>
+    <div class="kc p2"><div class="n">2</div><div class="big emo">🚽</div><div class="cap">Bathroom</div><div class="star">☆</div></div>
+    <div class="kc p3"><div class="n">3</div><div class="big emo">👕</div><div class="cap">Get dressed</div><div class="star">☆</div></div>
+    <div class="kc p4"><div class="n">4</div><div class="big emo">🥣</div><div class="cap">Breakfast</div><div class="star">☆</div></div>
+    <div class="kc p5"><div class="n">5</div><div class="big emo">🪥</div><div class="cap">Brush teeth</div><div class="star">☆</div></div>
+    <div class="kc p6"><div class="n">6</div><div class="big emo">🎒</div><div class="cap">Pack my bag</div><div class="star">☆</div></div>
+    <div class="kc p3"><div class="n">7</div><div class="big emo">👟</div><div class="cap">Shoes &amp; coat</div><div class="star">☆</div></div>
+    <div class="kc p2"><div class="n">8</div><div class="big emo">💧</div><div class="cap">Water bottle</div><div class="star">☆</div></div>
+    <div class="kc p1"><div class="n">9</div><div class="big emo">🚌</div><div class="cap">Off I go!</div><div class="star">☆</div></div>
+  </div>
+  <img class="mascot" src="mascot-clean/foco_state_5_completion.png" style="width:1.05in;right:0.28in;bottom:0.62in">
+  <div class="reward" style="margin-right:1.0in"><div class="big emo">🏆</div><div><b>All stars filled?</b><span>My reward:</span></div><div class="write"></div></div>
+  <div class="fine">Color a star after each step · tryfoco.com</div>
+</div>
+
+<!-- ============ PAGE 4: KIDS AFTER SCHOOL + BEDTIME ============ -->
+<div class="page">
+  <div class="head">
+    <div><div class="brand">FOCO</div><div class="tag">Small steps.<br>A calmer, brighter you.</div></div>
+    <div class="titlebox"><h1>After School<span class="pp">&amp; Bedtime</span></h1><svg class="swoosh"><use href="#sw"/></svg></div>
+    <div class="sticky">Same steps,<br>every<br>day ♡</div>
+  </div>
+  <div class="name">Name:<div class="line"></div></div>
+  <div class="two">
+    <div class="card col"><div class="sec"><b>After school</b><i>by the door</i><span class="spark">✦</span></div><div class="strip">
+      <div class="sc p1"><div class="n">1</div><div class="big emo">🍎</div><div class="cap">Snack + water</div><div class="star">☆</div></div>
+      <div class="sc p2"><div class="n">2</div><div class="big emo">🤸</div><div class="cap">Move my body</div><div class="star">☆</div></div>
+      <div class="sc p3"><div class="n">3</div><div class="big emo">📚</div><div class="cap">Homework</div><div class="star">☆</div></div>
+      <div class="sc p4"><div class="n">4</div><div class="big emo">🧸</div><div class="cap">Free play</div><div class="star">☆</div></div>
+      <div class="sc p5"><div class="n">5</div><div class="big emo">🍽️</div><div class="cap">Help set the table</div><div class="star">☆</div></div>
+      <div class="sc p6"><div class="n">6</div><div class="big emo">🎒</div><div class="cap">Bag ready for tomorrow</div><div class="star">☆</div></div>
+    </div></div>
+    <div class="card col"><div class="sec"><b>Bedtime</b><i>in the bathroom</i><span class="spark">✦</span></div><div class="strip">
+      <div class="sc p5"><div class="n">1</div><div class="big emo">🛁</div><div class="cap">Bath or shower</div><div class="star">☆</div></div>
+      <div class="sc p3"><div class="n">2</div><div class="big emo">🩳</div><div class="cap">Pajamas on</div><div class="star">☆</div></div>
+      <div class="sc p2"><div class="n">3</div><div class="big emo">🪥</div><div class="cap">Brush teeth</div><div class="star">☆</div></div>
+      <div class="sc p1"><div class="n">4</div><div class="big emo">👕</div><div class="cap">Clothes out for tomorrow</div><div class="star">☆</div></div>
+      <div class="sc p6"><div class="n">5</div><div class="big emo">📖</div><div class="cap">Story time</div><div class="star">☆</div></div>
+      <div class="sc p4"><div class="n">6</div><div class="big emo">😴</div><div class="cap">Lights out</div><div class="star">☆</div></div>
+    </div></div>
+  </div>
+  <img class="mascot" src="mascot-clean/foco_state_6_pause.png" style="width:1.05in;right:0.28in;bottom:0.6in">
+  <div class="reward" style="margin-right:1.0in"><div class="big emo">🌟</div><div><b>Every star filled?</b><span>Tomorrow's treat:</span></div><div class="write"></div></div>
+  <div class="fine">Hang each routine where it happens · tryfoco.com</div>
+</div>
+
+<!-- ============ PAGE 5: KIDS BLANK ============ -->
+<div class="page">
+  <div class="head">
+    <div><div class="brand">FOCO</div><div class="tag">Small steps.<br>A calmer, brighter you.</div></div>
+    <div class="titlebox"><h1>My Own<span class="pp">Routine</span></h1><svg class="swoosh"><use href="#sw"/></svg><div class="lede">My ____________ routine</div></div>
+    <div class="sticky">Draw it<br>yourself,<br>own it ♡</div>
+  </div>
+  <div class="name">Name:<div class="line"></div></div>
+  <div class="grid">
+    <div class="kc blank"><div class="n">1</div><div class="draw">draw it here</div><div class="capline"></div></div>
+    <div class="kc blank"><div class="n">2</div><div class="draw">draw it here</div><div class="capline"></div></div>
+    <div class="kc blank"><div class="n">3</div><div class="draw">draw it here</div><div class="capline"></div></div>
+    <div class="kc blank"><div class="n">4</div><div class="draw">draw it here</div><div class="capline"></div></div>
+    <div class="kc blank"><div class="n">5</div><div class="draw">draw it here</div><div class="capline"></div></div>
+    <div class="kc blank"><div class="n">6</div><div class="draw">draw it here</div><div class="capline"></div></div>
+    <div class="kc blank"><div class="n">7</div><div class="draw">draw it here</div><div class="capline"></div></div>
+    <div class="kc blank"><div class="n">8</div><div class="draw">draw it here</div><div class="capline"></div></div>
+    <div class="kc blank"><div class="n">9</div><div class="draw">draw it here</div><div class="capline"></div></div>
+  </div>
+  <img class="mascot" src="mascot-clean/foco_state_3_focus.png" style="width:0.95in;right:0.3in;bottom:0.62in">
+  <div class="reward" style="margin-right:1.0in"><div class="big emo">🏆</div><div><b>All done?</b><span>My reward:</span></div><div class="write"></div></div>
+  <div class="fine">Kids follow a routine they helped make · tryfoco.com</div>
+</div>
+
+</body>
+</html>

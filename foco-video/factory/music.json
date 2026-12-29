@@ -1,0 +1,170 @@
+[
+ {
+  "key": "carefree",
+  "file": "factory/musiclib/carefree.mp3",
+  "title": "Carefree",
+  "mood": "upbeat",
+  "credit": "\"Carefree\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+ },
+ {
+  "key": "wallpaper",
+  "file": "factory/musiclib/wallpaper.mp3",
+  "title": "Wallpaper",
+  "mood": "upbeat",
+  "credit": "\"Wallpaper\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+ },
+ {
+  "key": "easy_lemon",
+  "file": "factory/musiclib/easy_lemon.mp3",
+  "title": "Easy Lemon",
+  "mood": "calm",
+  "credit": "\"Easy Lemon\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+ },
+ {
+  "key": "inspired",
+  "file": "factory/musiclib/inspired.mp3",
+  "title": "Inspired",
+  "mood": "piano",
+  "credit": "\"Inspired\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+ },
+ {
+  "key": "lobby_time",
+  "file": "factory/musiclib/lobby_time.mp3",
+  "title": "Lobby Time",
+  "mood": "lofi",
+  "credit": "\"Lobby Time\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+ },
+ {
+  "key": "daily_beetle",
+  "file": "factory/musiclib/daily_beetle.mp3",
+  "title": "Daily Beetle",
+  "mood": "upbeat",
+  "credit": "\"Daily Beetle\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+ },
+ {
+  "key": "dreamer",
+  "file": "factory/musiclib/dreamer.mp3",
+  "title": "Dreamer",
+  "mood": "calm",
+  "credit": "\"Dreamer\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+ },
+ {
+  "key": "airport_lounge",
+  "file": "factory/musiclib/airport_lounge.mp3",
+  "title": "Airport Lounge",
+  "mood": "lofi",
+  "credit": "\"Airport Lounge\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+ },
+ {
+  "key": "bossa_antigua",
+  "file": "factory/musiclib/bossa_antigua.mp3",
+  "title": "Bossa Antigua",
+  "mood": "lofi",
+  "credit": "\"Bossa Antigua\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+ },
+ {
+  "key": "wholesome",
+  "file": "factory/musiclib/wholesome.mp3",
+  "title": "Wholesome",
+  "mood": "warm",
+  "credit": "\"Wholesome\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+ },
+ {
+  "key": "somewhere_sunny",
+  "file": "factory/musiclib/somewhere_sunny.mp3",
+  "title": "Somewhere Sunny",
+  "mood": "calm",
+  "credit": "\"Somewhere Sunny\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+ },
+ {
+  "key": "perspectives",
+  "file": "factory/musiclib/perspectives.mp3",
+  "title": "Perspectives",
+  "mood": "piano",
+  "credit": "\"Perspectives\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+ },
+ {
+  "key": "life_of_riley",
+  "file": "factory/musiclib/life_of_riley.mp3",
+  "title": "Life of Riley",
+  "mood": "quirky",
+  "credit": "\"Life of Riley\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+ },
+ {
+  "key": "fluffing_a_duck",
+  "file": "factory/musiclib/fluffing_a_duck.mp3",
+  "title": "Fluffing a Duck",
+  "mood": "quirky",
+  "credit": "\"Fluffing a Duck\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+ },
+ {
+  "key": "local_forecast__elevator",
+  "file": "factory/musiclib/local_forecast__elevator.mp3",
+  "title": "Local Forecast - Elevator",
+  "mood": "quirky",
+  "credit": "\"Local Forecast - Elevator\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+ },
+ {
+  "key": "meditation_impromptu_01",
+  "file": "factory/musiclib/meditation_impromptu_01.mp3",
+  "title": "Meditation Impromptu 01",
+  "mood": "calm",
+  "credit": "\"Meditation Impromptu 01\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+ },
+ {
+  "key": "peaceful_desolation",
+  "file": "factory/musiclib/peaceful_desolation.mp3",
+  "title": "Peaceful Desolation",
+  "mood": "calm",
+  "credit": "\"Peaceful Desolation\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+ },
+ {
+  "key": "fretless",
+  "file": "factory/musiclib/fretless.mp3",
+  "title": "Fretless",
+  "mood": "lofi",
+  "credit": "\"Fretless\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+ },
+ {
+  "key": "backbay_lounge",
+  "file": "factory/musiclib/backbay_lounge.mp3",
+  "title": "Backbay Lounge",
+  "mood": "lofi",
+  "credit": "\"Backbay Lounge\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+ },
+ {
+  "key": "cool_vibes",
+  "file": "factory/musiclib/cool_vibes.mp3",
+  "title": "Cool Vibes",
+  "mood": "upbeat",
+  "credit": "\"Cool Vibes\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+ },
+ {
+  "key": "chill_wave",
+  "file": "factory/musiclib/chill_wave.mp3",
+  "title": "Chill Wave",
+  "mood": "lofi",
+  "credit": "\"Chill Wave\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+ },
+ {
+  "key": "sovereign_quarter",
+  "file": "factory/musiclib/sovereign_quarter.mp3",
+  "title": "Sovereign Quarter",
+  "mood": "warm",
+  "credit": "\"Sovereign Quarter\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+ },
+ {
+  "key": "healing",
+  "file": "factory/musiclib/healing.mp3",
+  "title": "Healing",
+  "mood": "calm",
+  "credit": "\"Healing\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+ },
+ {
+  "key": "floating_cities",
+  "file": "factory/musiclib/floating_cities.mp3",
+  "title": "Floating Cities",
+  "mood": "piano",
+  "credit": "\"Floating Cities\" Kevin MacLeod (incompetech.com), licensed under CC BY 4.0"
+ }
+]

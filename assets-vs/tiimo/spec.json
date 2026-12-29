@@ -1,0 +1,3 @@
+[{ "name": "tiimo-app-review-showcase", "app": "Tiimo", "icon": "app-icon-tiimo.png", "line": "A visual day planner with an AI co-planner and a focus timer", "accent": "#8B7CF6",
+   "chips": ["Morning, day and evening timeline", "AI turns a brain dump into tasks", "Visual countdown timer"],
+   "shots": [{ "img": "tiimo-3.jpg", "box": {"l":0.135,"t":0.205,"r":0.865,"b":0.94} }, { "img": "tiimo-5.jpg", "box": {"l":0.135,"t":0.2,"r":0.865,"b":0.94} }, { "img": "tiimo-6.jpg", "box": {"l":0.135,"t":0.48,"r":0.865,"b":1.0} }] }]

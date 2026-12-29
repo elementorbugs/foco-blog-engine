@@ -1,0 +1,3 @@
+[{ "name": "focus-friend-app-review-showcase", "app": "Focus Friend", "icon": "icon.png", "line": "A cozy focus timer where a Bean knits while you work", "accent": "#C0573E",
+   "chips": ["Bean focuses with you", "Earn decorations for its room", "Deep Focus locks apps"],
+   "shots": [{ "img": "ff-5.jpg", "top": 0.03, "bottom": 1, "x": 0.5 }, { "img": "ff-6.jpg", "top": 0.03, "bottom": 1, "x": 0.5 }, { "img": "ff-8.jpg", "top": 0.03, "bottom": 1, "x": 0.5 }] }]

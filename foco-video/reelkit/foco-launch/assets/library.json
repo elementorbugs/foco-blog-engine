@@ -1,0 +1,114 @@
+{
+  "music-product-film-glide": {
+    "path": "assets/lib/music-product-film-glide/track.mp3",
+    "kind": "music",
+    "title": "Product Film Glide",
+    "meta": {
+      "bpm": 112,
+      "mood": "sleek",
+      "source": "ElevenLabs Music",
+      "licence": "Generated for Reelkit with ElevenLabs Music",
+      "durationSec": 29.99,
+      "instrumental": true
+    },
+    "gainDb": 1
+  },
+  "quantum-motion-whooshes-flow-whoosh-reverse": {
+    "path": "assets/lib/quantum-motion-whooshes-flow-whoosh-reverse/clip.mp3",
+    "kind": "sfx",
+    "title": "FLOW WHOOSH REVERSE",
+    "meta": {
+      "pack": "Quantum Motion",
+      "length": "phrase",
+      "source": "Four Editors - All Sound Effects In One Download",
+      "licence": "Four Editors License Agreement: own-work use; no redistribution or incorporation in a product",
+      "category": "Whooshes",
+      "durationSec": 2.324898
+    },
+    "gainDb": -2
+  },
+  "sfx-ui-soft-impact": {
+    "path": "assets/lib/sfx-ui-soft-impact/clip.mp3",
+    "kind": "sfx",
+    "title": "Soft Impact",
+    "meta": {
+      "pack": "Reelkit UI",
+      "length": "hit",
+      "source": "ElevenLabs Sound Effects",
+      "licence": "Generated for Reelkit with ElevenLabs Sound Effects",
+      "category": "Impacts",
+      "durationSec": 0.73
+    },
+    "gainDb": -2.5
+  },
+  "sfx-ui-bubble-pop": {
+    "path": "assets/lib/sfx-ui-bubble-pop/clip.mp3",
+    "kind": "sfx",
+    "title": "Bubble Pop",
+    "meta": {
+      "pack": "Reelkit UI",
+      "length": "hit",
+      "source": "ElevenLabs Sound Effects",
+      "licence": "Generated for Reelkit with ElevenLabs Sound Effects",
+      "category": "Interface",
+      "durationSec": 0.52
+    },
+    "gainDb": -2.6
+  },
+  "sfx-ui-glass-tap": {
+    "path": "assets/lib/sfx-ui-glass-tap/clip.mp3",
+    "kind": "sfx",
+    "title": "Glass Tap",
+    "meta": {
+      "pack": "Reelkit UI",
+      "length": "hit",
+      "source": "ElevenLabs Sound Effects",
+      "licence": "Generated for Reelkit with ElevenLabs Sound Effects",
+      "category": "Interface",
+      "durationSec": 0.52
+    },
+    "gainDb": -2.9
+  },
+  "sfx-ui-sparkle-shimmer": {
+    "path": "assets/lib/sfx-ui-sparkle-shimmer/clip.mp3",
+    "kind": "sfx",
+    "title": "Sparkle Shimmer",
+    "meta": {
+      "pack": "Reelkit UI",
+      "length": "hit",
+      "source": "ElevenLabs Sound Effects",
+      "licence": "Generated for Reelkit with ElevenLabs Sound Effects",
+      "category": "Interface",
+      "durationSec": 1.23
+    },
+    "gainDb": 3.2
+  },
+  "sfx-ui-success-chime": {
+    "path": "assets/lib/sfx-ui-success-chime/clip.mp3",
+    "kind": "sfx",
+    "title": "Success Chime",
+    "meta": {
+      "pack": "Reelkit UI",
+      "length": "hit",
+      "source": "ElevenLabs Sound Effects",
+      "licence": "Generated for Reelkit with ElevenLabs Sound Effects",
+      "category": "Interface",
+      "durationSec": 1.04
+    },
+    "gainDb": 3.1
+  },
+  "cinematic-whooshes-whoosh-rise": {
+    "path": "assets/lib/cinematic-whooshes-whoosh-rise/clip.mp3",
+    "kind": "sfx",
+    "title": "Whoosh Rise",
+    "meta": {
+      "pack": "Cinematic",
+      "length": "phrase",
+      "source": "Four Editors - All Sound Effects In One Download",
+      "licence": "Four Editors License Agreement: own-work use; no redistribution or incorporation in a product",
+      "category": "Whooshes",
+      "durationSec": 2.168163
+    },
+    "gainDb": -2.5
+  }
+}

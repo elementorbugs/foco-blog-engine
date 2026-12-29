@@ -37,3 +37,22 @@ The deploy script reads local media from `.tmp/hp/livepv/` only when a cached UR
 **If you rebuild the page with build-page.js, run deploy-home-injections.js right after or all of this disappears.**
 /get-foco/ (page 1152) is rebuilt by `homepage-preview/get-foco-full.js` (`--force` rebuilds from the saved pre-redesign source; icons cached in `get-foco-icons.json`).
 Backups before every push: `homepage-backup/page-4760-2026-11-19-*.html`, `get-foco-1152-2026-11-19-*.html`.
+
+## Full homepage backup + restore (2026-11-30)
+Before any change to the live homepage: `node homepage-backup/backup-home.js <label>` saves page 4760 (raw content + fields), RankMath-visible rendered HTML, front-page settings, every snippet's code, and media URLs into `homepage-backup/<date>-<label>/`.
+Restore: `node homepage-backup/restore-home.js <folder>` (dry run: says what differs) then `--live` to write page 4760 + snippet #5 back. Purge Varnish after.
+Baseline before the Nov-30 changes: `homepage-backup/2026-11-30-20-47-before-changes/` (verified identical to live).
+
+## Planet-of-focus hero background (live 2026-11-30)
+- Block `<!-- fh-planet:start --> … <!-- fh-planet:end -->` (style id `fh-planet`) inserted right after `<header class="hero">` in page 4760.
+- Concept: FOCO comes from a calm planet of focus where time runs differently. Stars, slow time rings, a horizon with FOCO standing on it; the freelancer video becomes a faint figure in the background (`--centered` mode). The site's H1, text, badges and logo are NOT changed.
+- Re-apply / update: `node homepage-dusk/live/push-planet.js` (dry run) then `--live`. Source: `homepage-dusk/live/planet-bg-inject.py`.
+- Undo just this layer: delete the fh-planet block. Full undo: `node homepage-backup/restore-home.js homepage-backup/2026-11-30-20-57-pre-planet-bg --live`.
+- If `homepage-preview/deploy-home-injections.js` ever rebuilds the page from scratch, re-run push-planet.js afterwards.
+
+## Ground section under the hero (live 2026-11-30)
+- Block `<!-- fh-ground:start --> … <!-- fh-ground:end -->` right after the hero's `</header>`: sliding feature cards standing on a light line (the planet's ground), then the hero paragraph ("FOCO is an ADHD planner app built for task paralysis at work…") lit word by word on scroll, then "How FOCO works" (jumps to the three-taps demo).
+- That paragraph was MOVED out of the hero (Adi: less text up top), so it appears once. Source: `homepage-dusk/live/ground-section-inject.py`; `push-planet.js` applies planet + ground together.
+- Full undo: `node homepage-backup/restore-home.js homepage-backup/2026-11-30-21-03-pre-ground-section --live` (or 2026-11-30-20-57-pre-planet-bg for before both).
+- 2026-11-30 later: ground section got clean cards (photo + title + one line), a light segment on the ground line as the slide indicator, "Focus sounds" circles (no play, breathing + sound ripples) under the paragraph, and a page-wide override of `.fh::before` to a clean dark night sky (inside the fh-ground style). Backup before this: homepage-backup/2026-11-30-21-10-pre-sounds-night.
+- One tiny step scene (glow grows on scroll, FOCO on a small horizon) added between cards and paragraph. Backup before: homepage-backup/2026-11-30-*-pre-tiny-step.

@@ -38,7 +38,7 @@ const chapters = [
 
 const embed = `<!-- wp:html -->
 <figure style="margin:28px 0">
-<iframe width="100%" height="360" style="border-radius:14px;border:1px solid rgba(167,139,250,0.18);aspect-ratio:16/9" src="https://www.youtube.com/embed/${VID}" title="5 Best Apps for ADHD Task Paralysis, Ranked" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+<iframe width="100%" height="360" style="border-radius:14px;border:1px solid rgba(167,139,250,0.18);aspect-ratio:16/9;height:auto" src="https://www.youtube.com/embed/${VID}" title="5 Best Apps for ADHD Task Paralysis, Ranked" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
 <figcaption style="font-size:13px;color:#B8B0CC;text-align:center;margin-top:8px;font-style:italic;opacity:0.75">Video: the top 5 apps for ADHD task paralysis, ranked in under 5 minutes</figcaption>
 </figure>
 <!-- /wp:html -->`;

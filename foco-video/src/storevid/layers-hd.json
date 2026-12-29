@@ -1,0 +1,765 @@
+[
+ {
+  "id": "stuck",
+  "bg": "storevid-hd/s0-bg.png",
+  "layers": [
+   {
+    "src": "storevid-hd/s0-2.png",
+    "kind": "glow",
+    "z": 2,
+    "box": [
+     -153,
+     700,
+     1200,
+     1100
+    ]
+   },
+   {
+    "src": "storevid-hd/s0-3.png",
+    "kind": "line",
+    "z": 2,
+    "box": [
+     147,
+     0,
+     1320,
+     2868
+    ]
+   },
+   {
+    "src": "storevid-hd/s0-4.png",
+    "kind": "person",
+    "z": 3,
+    "box": [
+     -13,
+     700,
+     1080,
+     1340
+    ]
+   },
+   {
+    "src": "storevid-hd/s0-8.png",
+    "kind": "phone",
+    "z": 4,
+    "box": [
+     617,
+     1180,
+     780,
+     1644
+    ]
+   },
+   {
+    "src": "storevid-hd/s0-5.png",
+    "kind": "chip",
+    "z": 6,
+    "box": [
+     247,
+     765,
+     394,
+     132
+    ]
+   },
+   {
+    "src": "storevid-hd/s0-6.png",
+    "kind": "chip",
+    "z": 6,
+    "box": [
+     595,
+     659,
+     314,
+     89
+    ]
+   },
+   {
+    "src": "storevid-hd/s0-7.png",
+    "kind": "chip",
+    "z": 6,
+    "box": [
+     926,
+     750,
+     430,
+     147
+    ]
+   },
+   {
+    "src": "storevid-hd/s0-9.png",
+    "kind": "card",
+    "z": 7,
+    "box": [
+     267,
+     2432,
+     1170,
+     141
+    ]
+   },
+   {
+    "src": "storevid-hd/s0-0.png",
+    "kind": "title",
+    "z": 8,
+    "box": [
+     207,
+     170,
+     1200,
+     265
+    ]
+   },
+   {
+    "src": "storevid-hd/s0-1.png",
+    "kind": "sub",
+    "z": 8,
+    "box": [
+     207,
+     465,
+     1200,
+     146
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dump",
+  "bg": "storevid-hd/s1-bg.png",
+  "layers": [
+   {
+    "src": "storevid-hd/s1-3.png",
+    "kind": "glow",
+    "z": 2,
+    "box": [
+     -153,
+     760,
+     1200,
+     1100
+    ]
+   },
+   {
+    "src": "storevid-hd/s1-4.png",
+    "kind": "person",
+    "z": 3,
+    "box": [
+     -13,
+     760,
+     1080,
+     1500
+    ]
+   },
+   {
+    "src": "storevid-hd/s1-5.png",
+    "kind": "phone",
+    "z": 4,
+    "box": [
+     617,
+     1000,
+     780,
+     1644
+    ]
+   },
+   {
+    "src": "storevid-hd/s1-6.png",
+    "kind": "card",
+    "z": 7,
+    "box": [
+     547,
+     1438,
+     880,
+     265
+    ]
+   },
+   {
+    "src": "storevid-hd/s1-0.png",
+    "kind": "title",
+    "z": 8,
+    "box": [
+     207,
+     170,
+     1200,
+     265
+    ]
+   },
+   {
+    "src": "storevid-hd/s1-1.png",
+    "kind": "sub",
+    "z": 8,
+    "box": [
+     207,
+     465,
+     1200,
+     146
+    ]
+   },
+   {
+    "src": "storevid-hd/s1-2.png",
+    "kind": "chip",
+    "z": 8,
+    "box": [
+     147,
+     720,
+     1320,
+     82
+    ]
+   }
+  ]
+ },
+ {
+  "id": "scan",
+  "bg": "storevid-hd/s2-bg.png",
+  "layers": [
+   {
+    "src": "storevid-hd/s2-2.png",
+    "kind": "phone",
+    "z": 4,
+    "box": [
+     417,
+     1000,
+     780,
+     1644
+    ]
+   },
+   {
+    "src": "storevid-hd/s2-3.png",
+    "kind": "line",
+    "z": 6,
+    "box": [
+     485,
+     1302,
+     642,
+     791
+    ]
+   },
+   {
+    "src": "storevid-hd/s2-0.png",
+    "kind": "title",
+    "z": 8,
+    "box": [
+     207,
+     170,
+     1200,
+     265
+    ]
+   },
+   {
+    "src": "storevid-hd/s2-1.png",
+    "kind": "sub",
+    "z": 8,
+    "box": [
+     207,
+     465,
+     1200,
+     146
+    ]
+   },
+   {
+    "src": "storevid-hd/s2-4.png",
+    "kind": "chip",
+    "z": 8,
+    "box": [
+     635,
+     2123,
+     344,
+     80
+    ]
+   },
+   {
+    "src": "storevid-hd/s2-5.png",
+    "kind": "chip",
+    "z": 9,
+    "box": [
+     173,
+     851,
+     456,
+     137
+    ]
+   },
+   {
+    "src": "storevid-hd/s2-6.png",
+    "kind": "chip",
+    "z": 9,
+    "box": [
+     1036,
+     1156,
+     403,
+     125
+    ]
+   },
+   {
+    "src": "storevid-hd/s2-7.png",
+    "kind": "chip",
+    "z": 9,
+    "box": [
+     174,
+     2286,
+     555,
+     127
+    ]
+   },
+   {
+    "src": "storevid-hd/s2-8.png",
+    "kind": "chip",
+    "z": 9,
+    "box": [
+     1031,
+     2410,
+     408,
+     119
+    ]
+   }
+  ]
+ },
+ {
+  "id": "say",
+  "bg": "storevid-hd/s3-bg.png",
+  "layers": [
+   {
+    "src": "storevid-hd/s3-2.png",
+    "kind": "phone",
+    "z": 4,
+    "box": [
+     617,
+     1000,
+     780,
+     1644
+    ]
+   },
+   {
+    "src": "storevid-hd/s3-3.png",
+    "kind": "glow",
+    "z": 5,
+    "box": [
+     -153,
+     900,
+     1400,
+     1600
+    ]
+   },
+   {
+    "src": "storevid-hd/s3-4.png",
+    "kind": "person",
+    "z": 6,
+    "box": [
+     87,
+     900,
+     1100,
+     1968
+    ]
+   },
+   {
+    "src": "storevid-hd/s3-5.png",
+    "kind": "line",
+    "z": 7,
+    "box": [
+     147,
+     0,
+     1320,
+     2868
+    ]
+   },
+   {
+    "src": "storevid-hd/s3-6.png",
+    "kind": "card",
+    "z": 7,
+    "box": [
+     707,
+     1080,
+     720,
+     511
+    ]
+   },
+   {
+    "src": "storevid-hd/s3-7.png",
+    "kind": "card",
+    "z": 7,
+    "box": [
+     187,
+     2330,
+     760,
+     262
+    ]
+   },
+   {
+    "src": "storevid-hd/s3-0.png",
+    "kind": "title",
+    "z": 8,
+    "box": [
+     207,
+     170,
+     1200,
+     265
+    ]
+   },
+   {
+    "src": "storevid-hd/s3-1.png",
+    "kind": "sub",
+    "z": 8,
+    "box": [
+     207,
+     465,
+     1200,
+     146
+    ]
+   }
+  ]
+ },
+ {
+  "id": "day",
+  "bg": "storevid-hd/s4-bg.png",
+  "layers": [
+   {
+    "src": "storevid-hd/s4-7.png",
+    "kind": "line",
+    "z": 3,
+    "box": [
+     147,
+     0,
+     1320,
+     2868
+    ]
+   },
+   {
+    "src": "storevid-hd/s4-2.png",
+    "kind": "phone",
+    "z": 4,
+    "box": [
+     617,
+     1000,
+     780,
+     1644
+    ]
+   },
+   {
+    "src": "storevid-hd/s4-3.png",
+    "kind": "chip",
+    "z": 6,
+    "box": [
+     454,
+     1561,
+     202,
+     82
+    ]
+   },
+   {
+    "src": "storevid-hd/s4-4.png",
+    "kind": "chip",
+    "z": 6,
+    "box": [
+     420,
+     1806,
+     237,
+     82
+    ]
+   },
+   {
+    "src": "storevid-hd/s4-5.png",
+    "kind": "chip",
+    "z": 6,
+    "box": [
+     371,
+     1940,
+     285,
+     82
+    ]
+   },
+   {
+    "src": "storevid-hd/s4-6.png",
+    "kind": "chip",
+    "z": 6,
+    "box": [
+     371,
+     2074,
+     285,
+     82
+    ]
+   },
+   {
+    "src": "storevid-hd/s4-8.png",
+    "kind": "glow",
+    "z": 6,
+    "box": [
+     187,
+     1537,
+     140,
+     140
+    ]
+   },
+   {
+    "src": "storevid-hd/s4-9.png",
+    "kind": "glow",
+    "z": 6,
+    "box": [
+     187,
+     1782,
+     140,
+     140
+    ]
+   },
+   {
+    "src": "storevid-hd/s4-10.png",
+    "kind": "glow",
+    "z": 6,
+    "box": [
+     187,
+     1983,
+     140,
+     140
+    ]
+   },
+   {
+    "src": "storevid-hd/s4-0.png",
+    "kind": "title",
+    "z": 8,
+    "box": [
+     207,
+     170,
+     1200,
+     265
+    ]
+   },
+   {
+    "src": "storevid-hd/s4-1.png",
+    "kind": "sub",
+    "z": 8,
+    "box": [
+     207,
+     465,
+     1200,
+     146
+    ]
+   }
+  ]
+ },
+ {
+  "id": "steps",
+  "bg": "storevid-hd/s5-bg.png",
+  "layers": [
+   {
+    "src": "storevid-hd/s5-3.png",
+    "kind": "phone",
+    "z": 4,
+    "box": [
+     617,
+     1000,
+     780,
+     1644
+    ]
+   },
+   {
+    "src": "storevid-hd/s5-4.png",
+    "kind": "line",
+    "z": 5,
+    "box": [
+     147,
+     0,
+     1320,
+     2868
+    ]
+   },
+   {
+    "src": "storevid-hd/s5-2.png",
+    "kind": "card",
+    "z": 7,
+    "box": [
+     199,
+     679,
+     615,
+     283
+    ]
+   },
+   {
+    "src": "storevid-hd/s5-5.png",
+    "kind": "card",
+    "z": 7,
+    "box": [
+     187,
+     1330,
+     1240,
+     826
+    ]
+   },
+   {
+    "src": "storevid-hd/s5-0.png",
+    "kind": "title",
+    "z": 8,
+    "box": [
+     207,
+     170,
+     1200,
+     265
+    ]
+   },
+   {
+    "src": "storevid-hd/s5-1.png",
+    "kind": "sub",
+    "z": 8,
+    "box": [
+     207,
+     465,
+     1200,
+     146
+    ]
+   }
+  ]
+ },
+ {
+  "id": "focus",
+  "bg": "storevid-hd/s6-bg.png",
+  "layers": [
+   {
+    "src": "storevid-hd/s6-2.png",
+    "kind": "glow",
+    "z": 2,
+    "box": [
+     -153,
+     760,
+     1200,
+     1100
+    ]
+   },
+   {
+    "src": "storevid-hd/s6-3.png",
+    "kind": "person",
+    "z": 3,
+    "box": [
+     -13,
+     760,
+     1080,
+     1250
+    ]
+   },
+   {
+    "src": "storevid-hd/s6-4.png",
+    "kind": "phone",
+    "z": 4,
+    "box": [
+     617,
+     1000,
+     780,
+     1644
+    ]
+   },
+   {
+    "src": "storevid-hd/s6-5.png",
+    "kind": "card",
+    "z": 7,
+    "box": [
+     187,
+     2120,
+     1240,
+     288
+    ]
+   },
+   {
+    "src": "storevid-hd/s6-0.png",
+    "kind": "title",
+    "z": 8,
+    "box": [
+     207,
+     170,
+     1200,
+     265
+    ]
+   },
+   {
+    "src": "storevid-hd/s6-1.png",
+    "kind": "sub",
+    "z": 8,
+    "box": [
+     207,
+     465,
+     1200,
+     146
+    ]
+   },
+   {
+    "src": "storevid-hd/s6-6.png",
+    "kind": "chip",
+    "z": 8,
+    "box": [
+     227,
+     2070,
+     430,
+     60
+    ]
+   }
+  ]
+ },
+ {
+  "id": "momentum",
+  "bg": "storevid-hd/s7-bg.png",
+  "layers": [
+   {
+    "src": "storevid-hd/s7-2.png",
+    "kind": "glow",
+    "z": 2,
+    "box": [
+     -153,
+     760,
+     1200,
+     1100
+    ]
+   },
+   {
+    "src": "storevid-hd/s7-3.png",
+    "kind": "person",
+    "z": 3,
+    "box": [
+     -13,
+     760,
+     1080,
+     1500
+    ]
+   },
+   {
+    "src": "storevid-hd/s7-4.png",
+    "kind": "phone",
+    "z": 4,
+    "box": [
+     617,
+     1000,
+     780,
+     1644
+    ]
+   },
+   {
+    "src": "storevid-hd/s7-5.png",
+    "kind": "card",
+    "z": 7,
+    "box": [
+     587,
+     1211,
+     840,
+     190
+    ]
+   },
+   {
+    "src": "storevid-hd/s7-6.png",
+    "kind": "card",
+    "z": 7,
+    "box": [
+     180,
+     2236,
+     573,
+     287
+    ]
+   },
+   {
+    "src": "storevid-hd/s7-0.png",
+    "kind": "title",
+    "z": 8,
+    "box": [
+     207,
+     170,
+     1200,
+     265
+    ]
+   },
+   {
+    "src": "storevid-hd/s7-1.png",
+    "kind": "sub",
+    "z": 8,
+    "box": [
+     207,
+     465,
+     1200,
+     146
+    ]
+   }
+  ]
+ }
+]

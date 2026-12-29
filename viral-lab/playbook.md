@@ -112,3 +112,11 @@ Two IG reels, same engine: **one identity line + a list of roles that piles up o
 - Faceless or face half-hidden, phone-shot, zero brand look. Fits our no-founder rule and Jess.
 - FOCO version: "ADHD moms be like:" + list -> she stares (= paralysis). Or "I HAVE ADHD / but I'm also the family's" + role flood. Product, if any, is one quiet final frame, never a CTA voice.
 First FOCO remake: `story-jess-be-like-real` (2026-11-18), real Pexels footage (Ron Lach shoot): close-up -> couch chaos while the list stacks one line per ~0.9s -> tasks land in FOCO's day -> steps + start. An AI-still version was rejected ("she sits there and doesn't move"). Waiting for numbers.
+
+## Talking-head + live board (Adi's reference, 2026-11-24: instagram-1548401148-Dcp3yUCoWZc, tier list, 145 s)
+- One locked talking-head shot in a real room; the edit lives in OVERLAYS, not cuts (11 cuts in 145 s).
+- A dark purple board covers the lower half and fills up as she talks (tier list rows getting icons). Her face stays above it.
+- App icons float beside her head and drop into the board when ranked. Small native captions sit just above the board.
+- Why it works: the board is a progress bar the viewer wants to see completed ("where will X land?"), so they stay to the end.
+- FOCO use (first: ugc-arcads-1124, Arcads actor ad): actor on top, a FOCO panel slides over the lower half with REAL app
+  recordings + one short label per feature; capture icons (type / say / snap) pop beside her head; end card inside the panel.

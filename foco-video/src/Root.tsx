@@ -59,6 +59,12 @@ import { WINS_TOTAL, WinsReel } from "./listreels/wins/Wins";
 import { ReelThumb } from "./listreels/ReelThumb";
 import { WEIRDLY_TOTAL, WeirdlyGoodA, WeirdlyGoodB } from "./listreels/weirdlygood/WeirdlyGood";
 import { CARE_TOTAL, CareMoreA } from "./listreels/caremore/CareMore";
+import { ArcadsUgc, UGC_TOTAL } from "./ugc/ArcadsUgc";
+import { ArcadsUgc2, UGC2_TOTAL } from "./ugc/ArcadsUgc2";
+import { ArcadsUgc3, UGC3_TOTAL } from "./ugc/ArcadsUgc3";
+import { ArcadsUgc4, UGC4_TOTAL } from "./ugc/ArcadsUgc4";
+import { MeitalPexels, MEITAL_PEXELS_TOTAL } from "./ugc/MeitalPexels";
+import { HARDEASY_B_TOTAL, HARDEASY_TOTAL, HardEasyA, HardEasyB } from "./listreels/hardeasy/HardEasy";
 import { SMART_FLOW_TOTAL, SMART_TOTAL, SmartAdhdA, SmartAdhdB, SmartFlowA, SmartFlowB } from "./listreels/smartadhd/SmartAdhd";
 import { RIG_TEST_TOTAL, RigTest } from "./foco/RigTest";
 import { TR_TOTAL, TodoReview } from "./todolists/TodoReview";
@@ -81,6 +87,8 @@ import { CafeVlog, VLOG_TOTAL } from "./vlog/CafeVlog";
 import { FocoScreen, SCREEN_H, SCREEN_W } from "./vlog/FocoScreen";
 import { DESK_TOTAL, DeskVlog } from "./vlog/DeskVlog";
 import { STUDY_TOTAL, StudyVlog } from "./vlog/StudyVlog";
+import { DEMO_WORK, ImAMother, MOTHER_FPS, MOTHER_TOTAL, roleTiming } from "./mother/ImAMother";
+import { TodoVs, TODO_TOTAL } from "./mother/TodoVs";
 
 // Placeholder; carousel/build.js always passes a real spec via inputProps
 const SAMPLE_SPEC: Spec = { slug: "sample", slides: [{ layout: "final-phone", id: "x", photo: "../hook", lines: ["sample"], ask: "sample" }] };
@@ -88,6 +96,10 @@ const SAMPLE_SPEC: Spec = { slug: "sample", slides: [{ layout: "final-phone", id
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition id="ImAMother" component={ImAMother} durationInFrames={MOTHER_TOTAL} fps={MOTHER_FPS} width={1080} height={1920} />
+      <Composition id="ImAMotherLoft" component={ImAMother} defaultProps={{ clip: "4109345", from: 3 }} durationInFrames={MOTHER_TOTAL} fps={MOTHER_FPS} width={1080} height={1920} />
+      <Composition id="ImAFreelancerMom" component={ImAMother} defaultProps={{demo: "work", clip: "8489424",from: 0,rate: 0.95,native: true,title: ["i'm a freelancer","and a mom"],titleSize: 70,titleBox: {x: 90,y: 282,w: 800,h: 300},sub: "so i'm also the...",roles: ["CEO","Chef","Accountant","Snack Bar","Invoice Chaser","Nurse","Marketing Team","Taxi","IT Department","Art Critic","Homework Help","My Own Boss","Customer Support","Laundry Service","Project Manager","Referee","Copywriter","Bedtime Negotiator","Alarm Clock","Legal Team","Lost & Found","Designer","Bookkeeper","Storyteller","Sales Team","HR","Intern","Mind Reader"]}} durationInFrames={roleTiming(28, DEMO_WORK).TOTAL} fps={30} width={1080} height={1920} />
+      <Composition id="TodoVs" component={TodoVs} durationInFrames={TODO_TOTAL} fps={30} width={1080} height={1920} />
       <Composition
         id="BestAdhdPlannerApps"
         component={BestPlannerApps}
@@ -159,6 +171,13 @@ export const RemotionRoot: React.FC = () => {
       <Still id="WeirdlyThumbB" component={ReelThumb} width={1080} height={1920} defaultProps={{ img: "listreels/weirdlygood/B/b03", bg: "#436c80", dy: 330, kicker: "PEOPLE WITH ADHD ARE", big: "WEIRDLY", sub: "productive", tag: "be honest" }} />
       <Composition id="WeirdlyGoodA" component={WeirdlyGoodA} durationInFrames={WEIRDLY_TOTAL} fps={30} width={1080} height={1920} />
       <Composition id="WeirdlyGoodB" component={WeirdlyGoodB} durationInFrames={WEIRDLY_TOTAL} fps={30} width={1080} height={1920} />
+      <Composition id="HardEasyA" component={HardEasyA} durationInFrames={HARDEASY_TOTAL} fps={30} width={1080} height={1920} />
+      <Composition id="ArcadsUgc4" component={ArcadsUgc4} durationInFrames={UGC4_TOTAL} fps={30} width={1080} height={1920} />
+      <Composition id="MeitalPexels" component={MeitalPexels} durationInFrames={MEITAL_PEXELS_TOTAL} fps={30} width={1080} height={1920} />
+      <Composition id="ArcadsUgc3" component={ArcadsUgc3} durationInFrames={UGC3_TOTAL} fps={30} width={1080} height={1920} />
+      <Composition id="ArcadsUgc2" component={ArcadsUgc2} durationInFrames={UGC2_TOTAL} fps={30} width={1080} height={1920} />
+      <Composition id="ArcadsUgc" component={ArcadsUgc} durationInFrames={UGC_TOTAL} fps={30} width={1080} height={1920} />
+      <Composition id="HardEasyB" component={HardEasyB} durationInFrames={HARDEASY_B_TOTAL} fps={30} width={1080} height={1920} />
       <Composition id="CareMoreA" component={CareMoreA} durationInFrames={CARE_TOTAL} fps={30} width={1080} height={1920} />
       <Still id="CareThumbA" component={ReelThumb} width={1080} height={1920} defaultProps={{ img: "listreels/caremore/A/a02", bg: "#2b2147", dy: 120, kicker: "THE MORE YOU", big: "CARE", sub: "the harder it is to start" }} />
       <Composition id="SmartFlowA" component={SmartFlowA} durationInFrames={SMART_FLOW_TOTAL} fps={30} width={1080} height={1920} />

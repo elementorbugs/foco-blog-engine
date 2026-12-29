@@ -1,0 +1,6 @@
+[{ "name": "liven-app-review-showcase", "app": "Liven", "icon": "app-icon-liven.jpg", "line": "An AI coach for emotions and stress, sold through a quiz that often mentions ADHD", "accent": "#4E9A1E",
+   "chips": ["Livie, the AI coach", "Role-play practice", "Daily sessions and streaks"],
+   "shots": [{ "img": "liven-4.jpg", "box": {"l":0.13,"t":0.225,"r":0.87,"b":0.93} }, { "img": "liven-6.jpg", "box": {"l":0.0,"t":0.225,"r":1.0,"b":0.93} }, { "img": "liven-5.jpg", "box": {"l":0.0,"t":0.225,"r":1.0,"b":0.93} }] },
+ { "name": "liven-ai-coach-livie", "app": "Liven", "icon": "app-icon-liven.jpg", "line": "Livie answers by voice or text, then gives you a line to say", "accent": "#3B7BE0",
+   "chips": ["Talk anytime", "Practice a hard conversation"],
+   "shots": [{ "img": "liven-2.jpg", "box": {"l":0.0,"t":0.2,"r":1.0,"b":0.93} }, { "img": "liven-3.jpg", "box": {"l":0.0,"t":0.17,"r":1.0,"b":0.93} }] }]

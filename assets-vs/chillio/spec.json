@@ -1,0 +1,3 @@
+[{ "name": "chillio-app-review-showcase", "app": "Chillio", "icon": "chillio-icon.png", "line": "A gamified habit and cleaning planner with a cat called Chi", "accent": "#6B7BE0",
+   "chips": ["Daily goals that earn coins and XP", "Streaks and levels", "Premium from $19.99 a month"],
+   "shots": [{ "img": "chillio-1.jpg", "box": {"l":0.05,"t":0.215,"r":0.95,"b":0.98} }, { "img": "chillio-3.jpg", "box": {"l":0.05,"t":0.215,"r":0.95,"b":0.98} }, { "img": "chillio-4.jpg", "box": {"l":0.05,"t":0.215,"r":0.95,"b":0.98} }] }]

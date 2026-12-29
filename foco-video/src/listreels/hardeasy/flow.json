@@ -1,0 +1,79 @@
+{
+ "text": "Nobody wants to admit this, but freelancers with ADHD can do the hard stuff. It's the easy stuff they can't start. A client needs a whole website rebuilt by Monday? They'll stay up all night and nail it. Their own portfolio? Hasn't been touched in two years. A client texts at 11pm? They reply in thirty seconds. Their own invoice? Still sitting in drafts. It's not laziness. Client work has someone waiting for it. Their own work has nobody waiting. No deadline, nobody checking, so it never gets a start time. The fix? Give it one. Put it on the calendar and make the first step tiny. Send this to the freelancer who does everything for everyone, except themselves.",
+ "scenes": [
+  [
+   "Nobody wants to",
+   "01"
+  ],
+  [
+   "freelancers with ADHD",
+   "02"
+  ],
+  [
+   "It's the easy",
+   "03"
+  ],
+  [
+   "A client needs",
+   "04"
+  ],
+  [
+   "They'll stay up",
+   "05"
+  ],
+  [
+   "and nail it",
+   "06"
+  ],
+  [
+   "Their own portfolio",
+   "07"
+  ],
+  [
+   "A client texts",
+   "08"
+  ],
+  [
+   "They reply in",
+   "09"
+  ],
+  [
+   "Their own invoice",
+   "10"
+  ],
+  [
+   "It's not laziness",
+   "11"
+  ],
+  [
+   "Client work has",
+   "12"
+  ],
+  [
+   "Their own work",
+   "13"
+  ],
+  [
+   "No deadline, nobody",
+   "14"
+  ],
+  [
+   "The fix?",
+   "15"
+  ],
+  [
+   "Put it on",
+   "16"
+  ],
+  [
+   "and make the",
+   "17"
+  ],
+  [
+   "Send this to",
+   "18"
+  ]
+ ],
+ "geminiVoice": "Puck",
+ "geminiDirection": "Read this like a warm, cheeky TikTok creator letting a friend in on a secret: open a little lowered and conspiratorial on 'Nobody wants to admit this, but', then bright energy, talking FAST, around 210 words per minute, smiling, punchy on the contrasts (hard stuff / easy stuff, nail it, two years, thirty seconds, still sitting in drafts), soften warmly on 'It's not laziness', almost no pause between sentences, end on a playful high."
+}

@@ -1,6 +1,6 @@
 // Voiceover for the ClipDemo cuts: ../src/demo/demo-vo-lines.json -> ../public/demo-vo/<key>.wav
 // and writes each clip's length (seconds) to ../src/demo/demo-vo.json so the edit can fit around it.
-// Usage: node demo-vo.mjs [key]
+// Usage: node demo-vo.mjs [key or key1,key2,...]
 import fs from "fs";
 import { KokoroTTS } from "kokoro-js";
 
@@ -13,7 +13,7 @@ fs.mkdirSync(outDir, { recursive: true });
 
 const tts = await KokoroTTS.from_pretrained("onnx-community/Kokoro-82M-v1.0-ONNX", { dtype: "q8", device: "cpu" });
 for (const [key, text] of Object.entries(lines.lines)) {
-  if (only && key !== only) continue;
+  if (only && !only.split(",").includes(key)) continue; // one key or a comma list
   const audio = await tts.generate(text, { voice: lines.voice, speed: 1.0 });
   await audio.save(`${outDir}/${key}.wav`);
   durations[key] = Math.round((audio.audio.length / audio.sampling_rate) * 100) / 100;

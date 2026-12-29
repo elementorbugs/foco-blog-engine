@@ -34,6 +34,7 @@ export const EMOJI = "Noto Color Emoji";
 export const BODY_STACK = `${BODY}, "${EMOJI}"`;
 // Handwriting (Caveat, OFL) for paper to-do lists drawn in carousels
 export const HAND = "Caveat";
+export const CAP = "Montserrat"; // VSL-style word-by-word captions (variable font, used at 900)
 
 // Load local brand fonts before the first frame renders
 const fontHandle = delayRender("fonts");
@@ -43,6 +44,7 @@ Promise.all([
   new FontFace(BODY, `url(${staticFile("fonts/Poppins-ExtraBold.ttf")})`, { weight: "800" }).load(),
   new FontFace(EMOJI, `url(${staticFile("fonts/NotoColorEmoji.woff2")})`).load(),
   new FontFace(HAND, `url(${staticFile("fonts/Caveat.ttf")})`, { weight: "400 700" }).load(),
+  new FontFace(CAP, `url(${staticFile("fonts/Montserrat.ttf")})`, { weight: "100 900" }).load(),
 ]).then((faces) => {
   faces.forEach((f) => document.fonts.add(f));
   continueRender(fontHandle);

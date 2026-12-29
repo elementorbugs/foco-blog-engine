@@ -1,0 +1,55 @@
+{
+  "voice": "af_bella",
+  "speed": 1.1,
+  "text": "Smart ADHD. They don't just learn something new, they fall into it. They'll explain quantum physics at two in the morning like it's the most exciting thing in the world, and then that same brain can't reply to one email. They can pick up a whole new skill in a weekend, but booking the dentist? That's been tomorrow for three months. They'll fix a stranger's problem in ten minutes, while their own five minute task collects dust. And here's the part nobody sees. It's not that they can't do it. It's that starting feels like pushing a wall. So if you know someone like this, send them this. They're not lazy. They just need a smaller first step.",
+  "scenes": [
+    [
+      "Smart ADHD.",
+      "01"
+    ],
+    [
+      "They don't just learn",
+      "08"
+    ],
+    [
+      "They'll explain quantum",
+      "02"
+    ],
+    [
+      "and then that same brain",
+      "03"
+    ],
+    [
+      "They can pick up",
+      "04"
+    ],
+    [
+      "but booking the dentist",
+      "05"
+    ],
+    [
+      "They'll fix a stranger's",
+      "06"
+    ],
+    [
+      "while their own five",
+      "07"
+    ],
+    [
+      "And here's the part",
+      "10"
+    ],
+    [
+      "It's that starting",
+      "09"
+    ],
+    [
+      "So if you know",
+      "12"
+    ],
+    [
+      "They're not lazy",
+      "11"
+    ]
+  ]
+}

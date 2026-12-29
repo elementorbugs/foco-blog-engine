@@ -1,0 +1,192 @@
+[
+  {
+    "q": "calm warm lofi focus, soft beat",
+    "kind": "music",
+    "at": "2026-11-17T07:19:47.042Z",
+    "top": [
+      {
+        "id": "music-lofi-study-loop",
+        "match": 0.92
+      },
+      {
+        "id": "music-memory-lane-piano",
+        "match": 0.48
+      },
+      {
+        "id": "music-tutorial-pulse",
+        "match": 0.4
+      }
+    ]
+  },
+  {
+    "q": "soft impact",
+    "kind": "sfx",
+    "at": "2026-11-17T07:21:06.112Z",
+    "top": [
+      {
+        "id": "sfx-ui-soft-impact",
+        "match": 0.89
+      },
+      {
+        "id": "sfx-foz2up4t5o1z",
+        "match": 0.89
+      },
+      {
+        "id": "hollywood-essentials-short-foley-short-foley-hit-soft",
+        "match": 0.81
+      }
+    ]
+  },
+  {
+    "q": "bubble pop",
+    "kind": "sfx",
+    "at": "2026-11-17T07:21:09.345Z",
+    "top": [
+      {
+        "id": "sfx-vfojfbefnhqz",
+        "match": 0.91
+      },
+      {
+        "id": "sfx-ui-bubble-pop",
+        "match": 0.9
+      },
+      {
+        "id": "sfx-h0avxtjl0kfr",
+        "match": 0.5
+      }
+    ]
+  },
+  {
+    "q": "glass tap",
+    "kind": "sfx",
+    "at": "2026-11-17T07:21:13.165Z",
+    "top": [
+      {
+        "id": "sfx-ui-glass-tap",
+        "match": 0.91
+      },
+      {
+        "id": "life-on-planet-earth-materials-and-elements-materials-objects-tick-on-glass",
+        "match": 0.57
+      },
+      {
+        "id": "sfx-t2oarvpm2gof",
+        "match": 0.55
+      }
+    ]
+  },
+  {
+    "q": "success chime",
+    "kind": "sfx",
+    "at": "2026-11-17T07:21:16.417Z",
+    "top": [
+      {
+        "id": "sfx-ui-success-chime",
+        "match": 0.94
+      },
+      {
+        "id": "sfx-q97vm3tmvw7z",
+        "match": 0.89
+      },
+      {
+        "id": "ultimate-social-content-foley-ding",
+        "match": 0.34
+      }
+    ]
+  },
+  {
+    "q": "soft ui whoosh",
+    "kind": "sfx",
+    "at": "2026-11-17T07:21:19.435Z",
+    "top": [
+      {
+        "id": "sfx-ui-soft-whoosh",
+        "match": 0.92
+      },
+      {
+        "id": "sfx-rp6gluf8g6f6",
+        "match": 0.86
+      },
+      {
+        "id": "quantum-motion-whooshes-flow-whoosh-soft-swipe",
+        "match": 0.75
+      }
+    ]
+  },
+  {
+    "q": "pencil writing on paper",
+    "kind": "sfx",
+    "at": "2026-11-17T10:20:58.246Z",
+    "top": [
+      {
+        "id": "cinematic-glitches-glitch-scribble",
+        "match": 0.31
+      },
+      {
+        "id": "cinematic-glitches-glitch-scribble-high",
+        "match": 0.29
+      },
+      {
+        "id": "ultimate-social-content-foley-click-paper",
+        "match": 0.18
+      }
+    ]
+  },
+  {
+    "q": "room tone quiet",
+    "kind": "sfx",
+    "at": "2026-11-17T10:21:02.133Z",
+    "top": [
+      {
+        "id": "invention-ambience-ambience-tone",
+        "match": 0.66
+      },
+      {
+        "id": "cinematic-tones-tones-ambience",
+        "match": 0.59
+      },
+      {
+        "id": "cinematic-tones-tones-tick-ambience",
+        "match": 0.34
+      }
+    ]
+  },
+  {
+    "q": "finger tap phone screen",
+    "kind": "sfx",
+    "at": "2026-11-17T10:21:05.838Z",
+    "top": [
+      {
+        "id": "sfx-ui-glass-tap",
+        "match": 0.92
+      },
+      {
+        "id": "cinematic-short-foley-short-foley-short-tap",
+        "match": 0.5
+      },
+      {
+        "id": "cinematic-glitches-glitch-tapping",
+        "match": 0.29
+      }
+    ]
+  },
+  {
+    "q": "camera shutter click",
+    "kind": "sfx",
+    "at": "2026-11-17T10:21:09.069Z",
+    "top": [
+      {
+        "id": "sfx-ui-camera-shutter",
+        "match": 0.91
+      },
+      {
+        "id": "sfx-4dmvg9i895v9",
+        "match": 0.88
+      },
+      {
+        "id": "synths-of-the-past-camera-digital-digital-cam-click",
+        "match": 0.67
+      }
+    ]
+  }
+]

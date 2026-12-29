@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+  @font-face { font-family: 'Fredoka'; src: url('Fredoka.ttf'); font-weight: 300 700; }
+  @font-face { font-family: 'Montserrat'; src: url('Montserrat.ttf'); font-weight: 100 900; }
+  @font-face { font-family: 'Caveat'; src: url('Caveat.ttf'); font-weight: 400 700; }
+  @font-face { font-family: 'Emoji'; src: url('NotoColorEmoji.woff2'); }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --navy: #1E1650; --purple: #7C3AED; --sun: #F5B800; }
+  body { width: 1000px; height: 1500px; overflow: hidden; font-family: 'Montserrat', sans-serif; color: var(--navy);
+    background: radial-gradient(circle at 88% 8%, rgba(196,170,255,0.55), rgba(196,170,255,0) 30%),
+                radial-gradient(circle at 6% 92%, rgba(255,200,160,0.5), rgba(255,200,160,0) 30%),
+                radial-gradient(circle at 0% 35%, rgba(186,236,214,0.45), rgba(186,236,214,0) 25%),
+                linear-gradient(180deg, #FCFAFF, #F4EDFF); position: relative; }
+  .emo { font-family: 'Emoji'; }
+  .brand { position: absolute; left: 56px; top: 50px; font-family: 'Fredoka'; font-weight: 700; font-size: 52px; letter-spacing: 1px; }
+  .brand::after { content: "✦"; color: var(--sun); font-size: 26px; position: absolute; top: -6px; right: -30px; }
+  .tag { position: absolute; left: 58px; top: 116px; font-family: 'Caveat'; font-size: 24px; line-height: 1.05; }
+  .sticky { position: absolute; right: 52px; top: 44px; width: 190px; height: 170px; background: linear-gradient(160deg, #E6DAFF, #D8C6FF); transform: rotate(6deg); border-radius: 6px 6px 22px 6px; box-shadow: 0 14px 28px rgba(91,33,182,0.2);
+    font-family: 'Caveat'; font-weight: 700; font-size: 25px; color: #4C2A9E; text-transform: uppercase; letter-spacing: 1.5px; line-height: 1.1; display: flex; align-items: center; justify-content: center; text-align: center; padding: 14px; }
+  h1 { position: absolute; left: 0; right: 0; top: 200px; text-align: center; font-family: 'Fredoka'; font-weight: 700; line-height: 0.95; }
+  h1 .a { display: block; font-size: 92px; }
+  h1 .b { display: block; font-size: 112px; background: linear-gradient(90deg, #7C3AED, #A855F7); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .swoosh { position: absolute; left: 50%; transform: translateX(-50%); top: 420px; width: 440px; height: 26px; }
+  .lede { position: absolute; left: 0; right: 0; top: 452px; text-align: center; font-family: 'Caveat'; font-size: 38px; line-height: 1.05; }
+  .heart { position: absolute; width: 34px; height: 34px; }
+
+  .stack { position: absolute; left: 0; right: 0; top: 560px; height: 560px; }
+  .sheet { position: absolute; width: 330px; border-radius: 16px; box-shadow: 0 24px 50px rgba(60,20,140,0.28); border: 4px solid #fff; background: #fff; }
+  .s1 { left: 70px; top: 50px; transform: rotate(-8deg); }
+  .s2 { left: 335px; top: 0; transform: rotate(0deg); z-index: 2; width: 340px; }
+  .s3 { left: 600px; top: 50px; transform: rotate(8deg); }
+  .badge { position: absolute; z-index: 4; font-family: 'Fredoka'; font-weight: 700; font-size: 22px; color: #fff; padding: 10px 20px; border-radius: 999px; box-shadow: 0 10px 22px rgba(0,0,0,0.15); }
+  .b1 { left: 70px; top: -18px; background: #7C3AED; transform: rotate(-6deg); }
+  .b2 { right: 70px; top: -18px; background: #EA7A2E; transform: rotate(5deg); }
+
+  .chips { position: absolute; left: 60px; right: 60px; top: 1170px; display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+  .chip { background: rgba(255,255,255,0.9); border-radius: 999px; padding: 11px 20px; font-family: 'Fredoka'; font-weight: 600; font-size: 23px; box-shadow: 0 8px 20px rgba(91,33,182,0.10), inset 0 0 0 2px rgba(167,139,250,0.25); display: flex; align-items: center; gap: 8px; }
+  .cta { position: absolute; left: 50%; transform: translateX(-50%); top: 1290px; display: flex; align-items: center; gap: 22px; background: linear-gradient(90deg, #6D28D9, #8B5CF6); color: #fff; border-radius: 999px; padding: 18px 18px 18px 42px; box-shadow: 0 18px 36px rgba(109,40,217,0.38); white-space: nowrap; }
+  .cta b { font-family: 'Fredoka'; font-weight: 600; font-size: 34px; line-height: 1.05; text-align: center; }
+  .cta .arr { width: 58px; height: 58px; border-radius: 50%; background: #fff; color: #6D28D9; display: flex; align-items: center; justify-content: center; font-family: 'Fredoka'; font-weight: 700; font-size: 34px; }
+  .url { position: absolute; left: 0; right: 0; top: 1410px; text-align: center; font-family: 'Fredoka'; font-weight: 700; font-size: 30px; letter-spacing: 0.5px; }
+  .note { position: absolute; font-family: 'Caveat'; font-size: 26px; text-transform: uppercase; letter-spacing: 1.5px; line-height: 1.05; }
+  .mascot { position: absolute; z-index: 5; filter: drop-shadow(0 14px 18px rgba(60,20,140,0.3)); }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+  <symbol id="sw" viewBox="0 0 200 14"><path d="M4 10 C 50 2, 120 2, 196 7" stroke="#F5B800" stroke-width="5" fill="none" stroke-linecap="round"/></symbol>
+  <symbol id="hrt" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="#2A1F66" stroke-width="2" stroke-linejoin="round"/></symbol>
+</defs></svg>
+
+<div class="brand">FOCO</div>
+<div class="tag">Small steps.<br>A calmer, brighter you.</div>
+<div class="sticky">See your day.<br>Start the<br>next step ♡</div>
+
+<h1><span class="a">The ADHD</span><span class="b">Visual Schedule</span></h1>
+<svg class="swoosh"><use href="#sw"/></svg>
+<div class="lede">Free printables for grown-ups &amp; kids</div>
+<svg class="heart" style="left:820px;top:470px"><use href="#hrt"/></svg>
+<svg class="heart" style="left:150px;top:470px;transform:rotate(-12deg)"><use href="#hrt"/></svg>
+
+<div class="stack">
+  <img class="sheet s1" src="visual-schedule-page-2.png">
+  <img class="sheet s2" src="visual-schedule-page-3.png">
+  <img class="sheet s3" src="visual-schedule-page-4.png">
+  <div class="badge b1">For adults</div>
+  <div class="badge b2">For kids</div>
+</div>
+<img class="mascot" src="mascot-clean/foco_state_5_completion.png" style="width:150px;left:812px;top:1040px">
+
+<div class="chips">
+  <div class="chip"><span class="emo">🗓️</span>Daily time blocks</div>
+  <div class="chip"><span class="emo">⏳</span>Built-in buffers</div>
+  <div class="chip"><span class="emo">⭐</span>Picture routines</div>
+  <div class="chip"><span class="emo">✍️</span>Real examples</div>
+</div>
+
+<div class="cta"><b>Get the Free Printable</b><span class="arr">→</span></div>
+<div class="url">tryfoco.com</div>
+<div class="note" style="left:50px;top:1300px">5 pages<br>Letter + A4</div>
+<div class="note" style="right:50px;top:1300px;text-align:right">Same day,<br>calmer you ♡</div>
+</body>
+</html>

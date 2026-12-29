@@ -1,0 +1,6 @@
+[{ "name": "wisey-app-review-showcase", "app": "Wisey", "icon": "app-icon-wisey.png", "line": "Short self-improvement courses plus focus tools, sold through an ADHD quiz", "accent": "#5B3FE0",
+   "chips": ["100+ bite-sized courses", "Focus timer and app blocker", "Web plans renew every 28 days"],
+   "shots": [{ "img": "wisey-2.jpg", "box": {"l":0.13,"t":0.225,"r":0.87,"b":0.905} }, { "img": "wisey-3.jpg", "box": {"l":0.13,"t":0.225,"r":0.87,"b":0.905} }, { "img": "wisey-4.jpg", "box": {"l":0.13,"t":0.225,"r":0.87,"b":0.905} }] },
+ { "name": "wisey-soundscapes-habits", "app": "Wisey", "icon": "app-icon-wisey.png", "line": "Soundscapes and a habit tracker round out the toolkit", "accent": "#C0447A",
+   "chips": ["Music, rain and thunder sounds", "Habit tracker with a yearly grid"],
+   "shots": [{ "img": "wisey-5.jpg", "box": {"l":0.13,"t":0.225,"r":0.87,"b":0.905} }, { "img": "wisey-6.jpg", "box": {"l":0.13,"t":0.225,"r":0.87,"b":0.905} }] }]

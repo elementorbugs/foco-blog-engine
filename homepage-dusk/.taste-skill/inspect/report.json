@@ -1,0 +1,4489 @@
+{
+ "url": "http://localhost:8787/",
+ "at": "2026-11-30T14:42:48.806Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    0.96,
+    0.96,
+    0.34,
+    0.95,
+    0.94,
+    0.96,
+    0.96,
+    0.96,
+    0.98,
+    0.98,
+    0.96,
+    0.98
+   ],
+   "motion": {
+    "elements": 56,
+    "css": 21,
+    "transitions": 31,
+    "scripted": 4,
+    "videos": 8,
+    "playingVideos": 8
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 13596,
+     "screens": 15.1,
+     "words": 1096,
+     "img": 54,
+     "video": 8,
+     "canvas": 0,
+     "svg": 1,
+     "sections": 9,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 20,
+     "videoCount": 5,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "m-cheer.png",
+      "p-desk.jpg",
+      "p-stars.jpg",
+      "p-stretch.jpg",
+      "p-dusk.jpg",
+      "m-presence.png",
+      "shot-chat.jpg",
+      "shot-plan.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [
+      "❚",
+      "★",
+      "✦"
+     ],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "From stuck. To done.",
+     "words": 4,
+     "chars": 20,
+     "lines": 2,
+     "size": 161.3,
+     "vw": 11.2,
+     "font": "Geist",
+     "weight": 400,
+     "tracking": -0.055,
+     "leading": 0.95,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "center",
+     "position": "center",
+     "widthRatio": 1,
+     "top": 140,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "From stuck. To done.",
+     "words": 4,
+     "lines": 2,
+     "size": 161.3,
+     "font": "Geist"
+    },
+    "headings": [
+     {
+      "text": "From stuck. To done.",
+      "words": 4,
+      "chars": 20,
+      "lines": 2,
+      "size": 161.3,
+      "vw": 11.2,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.055,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 1,
+      "top": 140,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "+26 min",
+      "words": 2,
+      "chars": 7,
+      "lines": 1,
+      "size": 34,
+      "vw": 2.4,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.04,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.08,
+      "top": 677,
+      "tag": "b",
+      "kind": "heading"
+     },
+     {
+      "text": "09:23",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 34,
+      "vw": 2.4,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.04,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.06,
+      "top": 726,
+      "tag": "b",
+      "kind": "heading"
+     },
+     {
+      "text": "76 min",
+      "words": 2,
+      "chars": 6,
+      "lines": 1,
+      "size": 34,
+      "vw": 2.4,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.04,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.15,
+      "top": 875,
+      "tag": "b",
+      "kind": "heading"
+     },
+     {
+      "text": "FOCO is an ADHD planner for your phone that turns one stuck task into five tiny steps",
+      "words": 17,
+      "chars": 85,
+      "lines": 3,
+      "size": 51.8,
+      "vw": 3.6,
+      "font": "Geist",
+      "weight": 500,
+      "tracking": -0.035,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.69,
+      "top": 1241,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "One tiny step.",
+      "words": 3,
+      "chars": 14,
+      "lines": 1,
+      "size": 144,
+      "vw": 10,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.56,
+      "top": 2496,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "One morning with FOCO",
+      "words": 4,
+      "chars": 21,
+      "lines": 2,
+      "size": 77.8,
+      "vw": 5.4,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.36,
+      "top": 3783,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "09:00",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 216,
+      "vw": 15,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.06,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.36,
+      "top": 3961,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Start the task you dread",
+      "words": 5,
+      "chars": 24,
+      "lines": 1,
+      "size": 72,
+      "vw": 5,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 7772,
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "Stop staring at the screen",
+      "words": 5,
+      "chars": 26,
+      "lines": 1,
+      "size": 72,
+      "vw": 5,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 7852,
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "Finish one thing today",
+      "words": 4,
+      "chars": 22,
+      "lines": 1,
+      "size": 72,
+      "vw": 5,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 7933,
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "Stay off your phone",
+      "words": 4,
+      "chars": 19,
+      "lines": 1,
+      "size": 72,
+      "vw": 5,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 8014,
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "End the day without guilt",
+      "words": 5,
+      "chars": 25,
+      "lines": 1,
+      "size": 72,
+      "vw": 5,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 8094,
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "3",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 144,
+      "vw": 10,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.06,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.05,
+      "top": 8576,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "5",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 144,
+      "vw": 10,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.06,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.29,
+      "top": 8605,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "0",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 144,
+      "vw": 10,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.06,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.26,
+      "top": 8605,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Work somewhere calmer",
+      "words": 3,
+      "chars": 21,
+      "lines": 2,
+      "size": 72,
+      "vw": 5,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.36,
+      "top": 9133,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "It talks to you like a friend, not a boss.",
+      "words": 10,
+      "chars": 42,
+      "lines": 2,
+      "size": 72,
+      "vw": 5,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.53,
+      "top": 9829,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "4.8",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.06,
+      "top": 9870,
+      "tag": "b",
+      "kind": "heading"
+     },
+     {
+      "text": "Pick your pace",
+      "words": 3,
+      "chars": 14,
+      "lines": 1,
+      "size": 72,
+      "vw": 5,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 10597,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "$0",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 84,
+      "vw": 5.8,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.06,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.27,
+      "top": 10958,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "$59 / year",
+      "words": 3,
+      "chars": 10,
+      "lines": 1,
+      "size": 84,
+      "vw": 5.8,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.06,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.27,
+      "top": 10958,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "$9 / month",
+      "words": 3,
+      "chars": 10,
+      "lines": 1,
+      "size": 84,
+      "vw": 5.8,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.06,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.27,
+      "top": 10958,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Questions, before you start",
+      "words": 4,
+      "chars": 27,
+      "lines": 2,
+      "size": 72,
+      "vw": 5,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.4,
+      "top": 11517,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "You don't need more discipline. You just need a starting point.",
+      "words": 11,
+      "chars": 63,
+      "lines": 3,
+      "size": 80.6,
+      "vw": 5.6,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.52,
+      "top": 12648,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "foco",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 432,
+      "vw": 30,
+      "font": "Fredoka",
+      "weight": 600,
+      "tracking": -0.02,
+      "leading": 0.8,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 1,
+      "top": 13010,
+      "gradientText": true,
+      "tag": "div",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 26,
+     "maxLines": 3,
+     "over2Lines": 2,
+     "statements": 5,
+     "centered": 8,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Geist",
+       "share": 1,
+       "mono": false
+      },
+      {
+       "family": "Fredoka",
+       "share": 0,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      19,
+      20,
+      21,
+      22,
+      24,
+      26,
+      34,
+      52,
+      55,
+      64,
+      72,
+      78,
+      81,
+      84,
+      144,
+      161,
+      216,
+      432
+     ],
+     "sizeCount": 23,
+     "notLoaded": [],
+     "body": {
+      "font": "Geist",
+      "size": 17,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 9.4
+     },
+     "measureChars": 75,
+     "max": {
+      "size": 432,
+      "vw": 30,
+      "font": "Fredoka",
+      "text": "foco"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.02,
+     "centerShare": 0.09,
+     "smallText": 0
+    },
+    "eyebrows": [
+     {
+      "text": "Focused",
+      "above": "+26 min",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 657
+     },
+     {
+      "text": "Started at",
+      "above": "09:23",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 707
+     },
+     {
+      "text": "Focused this week",
+      "above": "76 min",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 856
+     },
+     {
+      "text": "What do you want from your day?",
+      "above": "Start the task you dread",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 15,
+      "top": 7723
+     },
+     {
+      "text": "The first step",
+      "above": "3",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 8473
+     },
+     {
+      "text": "How FOCO plans",
+      "above": "5",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 8473
+     },
+     {
+      "text": "Before you begin",
+      "above": "0",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 8473
+     },
+     {
+      "text": "On your phone",
+      "above": "$0",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": true,
+      "size": 13,
+      "top": 10889
+     },
+     {
+      "text": "Save 45%",
+      "above": "$59 / year",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": true,
+      "size": 13,
+      "top": 10889
+     },
+     {
+      "text": "No commitment",
+      "above": "$9 / month",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": true,
+      "size": 13,
+      "top": 10889
+     }
+    ],
+    "numbered": [
+     {
+      "text": "01 / 05",
+      "size": 13,
+      "top": 3767
+     }
+    ],
+    "color": {
+     "bodyBg": "#040208",
+     "bodyBgHsl": {
+      "h": 260,
+      "s": 0.6,
+      "l": 0.02
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#0a0410",
+       "top": 1111,
+       "hsl": {
+        "h": 270,
+        "s": 0.6,
+        "l": 0.04
+       }
+      },
+      {
+       "color": "#040208",
+       "top": 2074,
+       "hsl": {
+        "h": 260,
+        "s": 0.6,
+        "l": 0.02
+       }
+      },
+      {
+       "color": "#05030d",
+       "top": 13446,
+       "hsl": {
+        "h": 252,
+        "s": 0.63,
+        "l": 0.03
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#ffffff",
+       "share": 0.54
+      },
+      {
+       "color": "#b8b0cc",
+       "share": 0.29
+      },
+      {
+       "color": "#a78bfa",
+       "share": 0.08
+      },
+      {
+       "color": "#e9e3ff",
+       "share": 0.04
+      },
+      {
+       "color": "#0a0410",
+       "share": 0.02
+      }
+     ],
+     "button": {
+      "bg": "#ffffff",
+      "hsl": {
+       "h": 0,
+       "s": 0,
+       "l": 1
+      },
+      "fg": "#ffffff"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 16,
+     "inHero": 4,
+     "radius": "pill",
+     "height": 44,
+     "withShadow": 14,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "FOCO",
+      "Home",
+      "See plans",
+      "Get the app"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 26,
+     "shadowOverlay": 3,
+     "shadowSamples": [
+      "div.in.glass → rgba(167, 139, 250, 0.4) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.45) 0px 24px 60p",
+      "div.in.glass → rgba(167, 139, 250, 0.4) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.45) 0px 24px 60p",
+      "div.in.glass → rgba(167, 139, 250, 0.4) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.45) 0px 24px 60p",
+      "div.in.glass → rgba(167, 139, 250, 0.4) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.45) 0px 24px 60p"
+     ],
+     "gradients": 6,
+     "scrims": 3,
+     "gradientSamples": [
+      "section.hero → radial-gradient(70% 55% at 50% 105%, rgba(124, 58, 237, 0.75), rgba(0, 0, 0, 0) 70%), radial-gradient(40% 30% ",
+      "div.orb → radial-gradient(circle at 50% 55%, rgb(26, 10, 46) 0%, rgb(76, 29, 149) 28%, rgb(124, 58, 237) 50%, rgba(167, ",
+      "section#morning.night → radial-gradient(60% 30% at 50% 100%, rgba(124, 58, 237, 0.55), rgba(0, 0, 0, 0) 70%), linear-gradient(rgb(4, 2",
+      "div.mpanel.film → linear-gradient(160deg, rgba(167, 139, 250, 0.1), rgba(255, 255, 255, 0.02))"
+     ],
+     "gradientText": 1,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 14,
+     "roundedBoxes": 54,
+     "boxRadius": 24,
+     "squareMedia": 1,
+     "roundedMedia": 17,
+     "mediaRadius": 42,
+     "textShadow": 2,
+     "cardRows": [
+      {
+       "count": 16,
+       "iconTopped": true,
+       "rounded": true,
+       "top": 10022
+      },
+      {
+       "count": 16,
+       "iconTopped": true,
+       "rounded": true,
+       "top": 10240
+      },
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 10855
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 8,
+     "fixed": true,
+     "height": 47,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "geist",
+     "fredoka"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 13596,
+    "margins": {
+     "left": 37,
+     "right": 37
+    },
+    "sections": [
+     {
+      "sel": "section.hero",
+      "tag": "section",
+      "top": 0,
+      "height": 1151,
+      "words": 44,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "From stuck.",
+       "size": 161,
+       "tag": "h1"
+      },
+      "left": 250,
+      "right": 310,
+      "textLeft": 250,
+      "textRight": 310,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "div#how.sheet",
+      "tag": "div",
+      "top": 1111,
+      "height": 1003,
+      "words": 85,
+      "media": 6,
+      "middle": 16,
+      "heading": {
+       "text": "FOCO is an",
+       "size": 52,
+       "tag": "h2"
+      },
+      "left": 37,
+      "right": 37,
+      "textLeft": 37,
+      "textRight": 81,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#haze.haze",
+      "tag": "section",
+      "top": 2074,
+      "height": 1530,
+      "words": 0,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": true
+     },
+     {
+      "sel": "div.stars",
+      "tag": "div",
+      "top": 3603,
+      "height": 5440,
+      "words": 0,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div#mgrid.mgrid",
+      "tag": "div",
+      "top": 3743,
+      "height": 3780,
+      "words": 53,
+      "media": 1,
+      "middle": 166,
+      "heading": {
+       "text": "One morning",
+       "size": 78,
+       "tag": "h2"
+      },
+      "left": 37,
+      "right": 37,
+      "textLeft": 37,
+      "textRight": 752,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": true
+     },
+     {
+      "sel": "div.goals",
+      "tag": "div",
+      "top": 7523,
+      "height": 800,
+      "words": 45,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Start the task you dread",
+       "size": 72,
+       "tag": "li"
+      },
+      "left": 337,
+      "right": 337,
+      "textLeft": 337,
+      "textRight": 337,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.facts",
+      "tag": "div",
+      "top": 8443,
+      "height": 380,
+      "words": 45,
+      "media": 0,
+      "middle": 224,
+      "heading": {
+       "text": "min",
+       "size": 55,
+       "tag": "small"
+      },
+      "left": 67,
+      "right": 53,
+      "textLeft": 67,
+      "textRight": 161,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sounds.sounds.wrap",
+      "tag": "section",
+      "top": 9003,
+      "height": 707,
+      "words": 40,
+      "media": 5,
+      "middle": 16,
+      "heading": {
+       "text": "Work somewhere",
+       "size": 72,
+       "tag": "h2"
+      },
+      "left": 37,
+      "right": 37,
+      "textLeft": 37,
+      "textRight": 81,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.voice",
+      "tag": "section",
+      "top": 9709,
+      "height": 758,
+      "words": 146,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "It talks to you like a friend, not a boss.",
+       "size": 72,
+       "tag": "h2"
+      },
+      "left": 0,
+      "right": 0,
+      "textLeft": 0,
+      "textRight": 0,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#plans.pricing.wrap",
+      "tag": "section",
+      "top": 10467,
+      "height": 919,
+      "words": 15,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Pick your pace",
+       "size": 72,
+       "tag": "h2"
+      },
+      "left": 502,
+      "right": 502,
+      "textLeft": 502,
+      "textRight": 502,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#faq.faq",
+      "tag": "section",
+      "top": 11387,
+      "height": 1192,
+      "words": 312,
+      "media": 0,
+      "middle": 151,
+      "heading": {
+       "text": "Questions, before you start",
+       "size": 72,
+       "tag": "h2"
+      },
+      "left": 37,
+      "right": 142,
+      "textLeft": 37,
+      "textRight": 142,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.final",
+      "tag": "footer",
+      "top": 12538,
+      "height": 1058,
+      "words": 46,
+      "media": 1,
+      "middle": 39,
+      "heading": {
+       "text": "foco",
+       "size": 432,
+       "tag": "span"
+      },
+      "left": 37,
+      "right": 37,
+      "textLeft": 37,
+      "textRight": 37,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 8808,
+      "height": 308
+     },
+     {
+      "top": 10776,
+      "height": 740
+     }
+    ],
+    "h1s": [
+     {
+      "text": "From stuck. To done.",
+      "size": 161,
+      "top": 140,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [
+     {
+      "text": "“Pick your soundscape, then start your first focus",
+      "side": "left",
+      "px": 0
+     },
+     {
+      "text": "Focus mode",
+      "side": "left",
+      "px": 0
+     },
+     {
+      "text": "“Pick your soundscape, then start your first focus",
+      "side": "right",
+      "px": 0
+     },
+     {
+      "text": "Focus mode",
+      "side": "right",
+      "px": 12
+     }
+    ],
+    "edges": [
+     {
+      "x": 37,
+      "n": 9
+     },
+     {
+      "x": 701,
+      "n": 8
+     },
+     {
+      "x": 59,
+      "n": 2
+     },
+     {
+      "x": 594,
+      "n": 2
+     },
+     {
+      "x": 115,
+      "n": 1
+     },
+     {
+      "x": 379,
+      "n": 1
+     },
+     {
+      "x": 405,
+      "n": 1
+     },
+     {
+      "x": 556,
+      "n": 1
+     },
+     {
+      "x": 750,
+      "n": 1
+     },
+     {
+      "x": 782,
+      "n": 1
+     },
+     {
+      "x": 857,
+      "n": 1
+     },
+     {
+      "x": 1095,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 29,
+    "bodySize": 17,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0.18,
+    "voidBox": {
+     "x": 1140,
+     "y": 120,
+     "w": 300,
+     "h": 780
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    0.96,
+    0.83,
+    0.26,
+    0.99,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.96,
+    0.96,
+    0.98,
+    0.96
+   ],
+   "motion": {
+    "elements": 52,
+    "css": 21,
+    "transitions": 27,
+    "scripted": 4,
+    "videos": 8,
+    "playingVideos": 8
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 15969,
+     "screens": 15.6,
+     "words": 1091,
+     "img": 54,
+     "video": 8,
+     "canvas": 0,
+     "svg": 1,
+     "sections": 9,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 19,
+     "videoCount": 5,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "m-cheer.png",
+      "p-desk.jpg",
+      "p-stars.jpg",
+      "p-stretch.jpg",
+      "p-dusk.jpg",
+      "m-presence.png",
+      "shot-chat.jpg",
+      "shot-plan.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 1,
+     "brokenImages": [],
+     "emoji": [
+      "❚",
+      "★",
+      "✦"
+     ],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "From stuck. To done.",
+     "words": 4,
+     "chars": 20,
+     "lines": 2,
+     "size": 86,
+     "vw": 11.2,
+     "font": "Geist",
+     "weight": 400,
+     "tracking": -0.055,
+     "leading": 0.95,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "center",
+     "position": "center",
+     "widthRatio": 1,
+     "top": 140,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "From stuck. To done.",
+     "words": 4,
+     "lines": 2,
+     "size": 86,
+     "font": "Geist"
+    },
+    "headings": [
+     {
+      "text": "From stuck. To done.",
+      "words": 4,
+      "chars": 20,
+      "lines": 2,
+      "size": 86,
+      "vw": 11.2,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.055,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 1,
+      "top": 140,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "+26 min",
+      "words": 2,
+      "chars": 7,
+      "lines": 1,
+      "size": 34,
+      "vw": 4.4,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.04,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.15,
+      "top": 534,
+      "tag": "b",
+      "kind": "heading"
+     },
+     {
+      "text": "09:23",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 34,
+      "vw": 4.4,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.04,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.11,
+      "top": 583,
+      "tag": "b",
+      "kind": "heading"
+     },
+     {
+      "text": "76 min",
+      "words": 2,
+      "chars": 6,
+      "lines": 1,
+      "size": 34,
+      "vw": 4.4,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.04,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.27,
+      "top": 732,
+      "tag": "b",
+      "kind": "heading"
+     },
+     {
+      "text": "FOCO is an ADHD planner for your phone that turns one stuck task into five tiny steps",
+      "words": 17,
+      "chars": 85,
+      "lines": 3,
+      "size": 34,
+      "vw": 4.4,
+      "font": "Geist",
+      "weight": 500,
+      "tracking": -0.035,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 1114,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "One tiny step.",
+      "words": 3,
+      "chars": 14,
+      "lines": 1,
+      "size": 76.8,
+      "vw": 10,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.56,
+      "top": 2398,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "One morning with FOCO",
+      "words": 4,
+      "chars": 21,
+      "lines": 2,
+      "size": 52,
+      "vw": 6.8,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.44,
+      "top": 3802,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "09:00",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 140,
+      "vw": 18.2,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.06,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.44,
+      "top": 4099,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Start the task you dread",
+      "words": 5,
+      "chars": 24,
+      "lines": 1,
+      "size": 38.4,
+      "vw": 5,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 8311,
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "Stop staring at the screen",
+      "words": 5,
+      "chars": 26,
+      "lines": 1,
+      "size": 38.4,
+      "vw": 5,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 8354,
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "Finish one thing today",
+      "words": 4,
+      "chars": 22,
+      "lines": 1,
+      "size": 38.4,
+      "vw": 5,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 8397,
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "Stay off your phone",
+      "words": 4,
+      "chars": 19,
+      "lines": 1,
+      "size": 38.4,
+      "vw": 5,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 8440,
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "End the day without guilt",
+      "words": 5,
+      "chars": 25,
+      "lines": 1,
+      "size": 38.4,
+      "vw": 5,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 8483,
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "5",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 96,
+      "vw": 12.5,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.06,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.87,
+      "top": 9000,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "3",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 96,
+      "vw": 12.5,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.06,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.07,
+      "top": 9377,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "0",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 96,
+      "vw": 12.5,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.06,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.87,
+      "top": 9792,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Work somewhere calmer",
+      "words": 3,
+      "chars": 21,
+      "lines": 2,
+      "size": 48,
+      "vw": 6.3,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.45,
+      "top": 10276,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "It talks to you like a friend, not a boss.",
+      "words": 10,
+      "chars": 42,
+      "lines": 1,
+      "size": 48,
+      "vw": 6.3,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 11216,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "4.8",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 64,
+      "vw": 8.3,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.11,
+      "top": 11292,
+      "tag": "b",
+      "kind": "heading"
+     },
+     {
+      "text": "Pick your pace",
+      "words": 3,
+      "chars": 14,
+      "lines": 1,
+      "size": 48,
+      "vw": 6.3,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 12019,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Free On your phone",
+      "words": 4,
+      "chars": 18,
+      "lines": 1,
+      "size": 26,
+      "vw": 3.4,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.03,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.87,
+      "top": 12284,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "$0",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 84,
+      "vw": 10.9,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.06,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.87,
+      "top": 12357,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Yearly Save 45%",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 26,
+      "vw": 3.4,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.03,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.87,
+      "top": 12820,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "$59 / year",
+      "words": 3,
+      "chars": 10,
+      "lines": 1,
+      "size": 84,
+      "vw": 10.9,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.06,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.87,
+      "top": 12893,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Monthly No commitment",
+      "words": 3,
+      "chars": 21,
+      "lines": 1,
+      "size": 26,
+      "vw": 3.4,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.03,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.87,
+      "top": 13356,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "$9 / month",
+      "words": 3,
+      "chars": 10,
+      "lines": 1,
+      "size": 84,
+      "vw": 10.9,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.06,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.87,
+      "top": 13429,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Questions, before you start",
+      "words": 4,
+      "chars": 27,
+      "lines": 1,
+      "size": 48,
+      "vw": 6.3,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 13988,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "You don't need more discipline. You just need a starting point.",
+      "words": 11,
+      "chars": 63,
+      "lines": 2,
+      "size": 48,
+      "vw": 6.3,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 15225,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "foco",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 230.4,
+      "vw": 30,
+      "font": "Fredoka",
+      "weight": 600,
+      "tracking": -0.02,
+      "leading": 0.8,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 1,
+      "top": 15602,
+      "gradientText": true,
+      "tag": "div",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 29,
+     "maxLines": 3,
+     "over2Lines": 1,
+     "statements": 5,
+     "centered": 8,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Geist",
+       "share": 1,
+       "mono": false
+      },
+      {
+       "family": "Fredoka",
+       "share": 0,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      19,
+      20,
+      21,
+      22,
+      24,
+      26,
+      34,
+      37,
+      38,
+      48,
+      52,
+      64,
+      77,
+      84,
+      86,
+      96,
+      140,
+      230
+     ],
+     "sizeCount": 23,
+     "notLoaded": [],
+     "body": {
+      "font": "Geist",
+      "size": 17,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 9.4
+     },
+     "measureChars": 75,
+     "max": {
+      "size": 230.4,
+      "vw": 30,
+      "font": "Fredoka",
+      "text": "foco"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.02,
+     "centerShare": 0.09,
+     "smallText": 0
+    },
+    "eyebrows": [
+     {
+      "text": "Focused",
+      "above": "+26 min",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 515
+     },
+     {
+      "text": "Started at",
+      "above": "09:23",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 564
+     },
+     {
+      "text": "Focused this week",
+      "above": "76 min",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 713
+     },
+     {
+      "text": "What do you want from your day?",
+      "above": "Start the task you dread",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 15,
+      "top": 8263
+     },
+     {
+      "text": "What do you want from your day?",
+      "above": "Stop staring at the screen",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 15,
+      "top": 8263
+     },
+     {
+      "text": "On your phone",
+      "above": "$0",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": true,
+      "size": 13,
+      "top": 12289
+     },
+     {
+      "text": "Save 45%",
+      "above": "$59 / year",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": true,
+      "size": 13,
+      "top": 12825
+     },
+     {
+      "text": "No commitment",
+      "above": "$9 / month",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": true,
+      "size": 13,
+      "top": 13361
+     }
+    ],
+    "numbered": [
+     {
+      "text": "01 / 05",
+      "size": 13,
+      "top": 3786
+     }
+    ],
+    "color": {
+     "bodyBg": "#040208",
+     "bodyBgHsl": {
+      "h": 260,
+      "s": 0.6,
+      "l": 0.02
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#0a0410",
+       "top": 984,
+       "hsl": {
+        "h": 270,
+        "s": 0.6,
+        "l": 0.04
+       }
+      },
+      {
+       "color": "#040208",
+       "top": 1882,
+       "hsl": {
+        "h": 260,
+        "s": 0.6,
+        "l": 0.02
+       }
+      },
+      {
+       "color": "#100822",
+       "top": 8794,
+       "hsl": {
+        "h": 258,
+        "s": 0.62,
+        "l": 0.08
+       }
+      },
+      {
+       "color": "#05030d",
+       "top": 15854,
+       "hsl": {
+        "h": 252,
+        "s": 0.63,
+        "l": 0.03
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#ffffff",
+       "share": 0.53
+      },
+      {
+       "color": "#b8b0cc",
+       "share": 0.3
+      },
+      {
+       "color": "#a78bfa",
+       "share": 0.08
+      },
+      {
+       "color": "#e9e3ff",
+       "share": 0.04
+      },
+      {
+       "color": "#0a0410",
+       "share": 0.02
+      }
+     ],
+     "button": {
+      "bg": "#ffffff",
+      "hsl": {
+       "h": 0,
+       "s": 0,
+       "l": 1
+      },
+      "fg": "#0a0410"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 15,
+     "inHero": 5,
+     "radius": "pill",
+     "height": 44,
+     "withShadow": 13,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "FOCO",
+      "See plans",
+      "Get the app",
+      "Download for iPhone",
+      "Download for Android"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 26,
+     "shadowOverlay": 2,
+     "shadowSamples": [
+      "div.in.glass → rgba(167, 139, 250, 0.4) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.45) 0px 24px 60p",
+      "div.in.glass → rgba(167, 139, 250, 0.4) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.45) 0px 24px 60p",
+      "div.in.glass → rgba(167, 139, 250, 0.4) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.45) 0px 24px 60p",
+      "div.in.glass → rgba(167, 139, 250, 0.4) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.45) 0px 24px 60p"
+     ],
+     "gradients": 6,
+     "scrims": 3,
+     "gradientSamples": [
+      "section.hero → radial-gradient(70% 55% at 50% 105%, rgba(124, 58, 237, 0.75), rgba(0, 0, 0, 0) 70%), radial-gradient(40% 30% ",
+      "div.orb → radial-gradient(circle at 50% 55%, rgb(26, 10, 46) 0%, rgb(76, 29, 149) 28%, rgb(124, 58, 237) 50%, rgba(167, ",
+      "section#morning.night → radial-gradient(60% 30% at 50% 100%, rgba(124, 58, 237, 0.55), rgba(0, 0, 0, 0) 70%), linear-gradient(rgb(4, 2",
+      "div.mpanel.film → linear-gradient(160deg, rgba(167, 139, 250, 0.1), rgba(255, 255, 255, 0.02))"
+     ],
+     "gradientText": 1,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 13,
+     "roundedBoxes": 54,
+     "boxRadius": 24,
+     "squareMedia": 1,
+     "roundedMedia": 16,
+     "mediaRadius": 42,
+     "textShadow": 2,
+     "cardRows": [
+      {
+       "count": 16,
+       "iconTopped": true,
+       "rounded": true,
+       "top": 11444
+      },
+      {
+       "count": 16,
+       "iconTopped": true,
+       "rounded": true,
+       "top": 11662
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "video",
+      "ratio": 0.19
+     },
+     {
+      "type": "img",
+      "ratio": 0.09
+     }
+    ],
+    "nav": {
+     "links": 3,
+     "fixed": true,
+     "height": 44,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "geist",
+     "fredoka"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 15969,
+    "margins": {
+     "left": 20,
+     "right": 0
+    },
+    "sections": [
+     {
+      "sel": "section.hero",
+      "tag": "section",
+      "top": 0,
+      "height": 1024,
+      "words": 44,
+      "media": 2,
+      "middle": 0,
+      "heading": {
+       "text": "From stuck.",
+       "size": 86,
+       "tag": "h1"
+      },
+      "left": 28,
+      "right": 14,
+      "textLeft": 28,
+      "textRight": 70,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "div#how.sheet",
+      "tag": "div",
+      "top": 984,
+      "height": 848,
+      "words": 70,
+      "media": 4,
+      "middle": 0,
+      "heading": {
+       "text": "FOCO is an",
+       "size": 34,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 0,
+      "textLeft": 20,
+      "textRight": 0,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#haze.haze",
+      "tag": "section",
+      "top": 1882,
+      "height": 1741,
+      "words": 0,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": true
+     },
+     {
+      "sel": "div.stars",
+      "tag": "div",
+      "top": 3622,
+      "height": 6564,
+      "words": 0,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div#mgrid.mgrid",
+      "tag": "div",
+      "top": 3762,
+      "height": 4301,
+      "words": 53,
+      "media": 1,
+      "middle": 71,
+      "heading": {
+       "text": "One morning",
+       "size": 52,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 285,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": true
+     },
+     {
+      "sel": "div.goals",
+      "tag": "div",
+      "top": 8063,
+      "height": 612,
+      "words": 45,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Start the task you dread",
+       "size": 38,
+       "tag": "li"
+      },
+      "left": 180,
+      "right": 180,
+      "textLeft": 180,
+      "textRight": 180,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.facts",
+      "tag": "div",
+      "top": 8794,
+      "height": 1172,
+      "words": 45,
+      "media": 0,
+      "middle": 295,
+      "heading": null,
+      "left": 50,
+      "right": 36,
+      "textLeft": 50,
+      "textRight": 441,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sounds.sounds.wrap",
+      "tag": "section",
+      "top": 10146,
+      "height": 950,
+      "words": 40,
+      "media": 5,
+      "middle": 16,
+      "heading": {
+       "text": "Work somewhere",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 64,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.voice",
+      "tag": "section",
+      "top": 11096,
+      "height": 793,
+      "words": 82,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "4.8",
+       "size": 64,
+       "tag": "b"
+      },
+      "left": 0,
+      "right": 0,
+      "textLeft": 0,
+      "textRight": 0,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#plans.pricing.wrap",
+      "tag": "section",
+      "top": 11889,
+      "height": 1969,
+      "words": 15,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Pick your pace",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 239,
+      "right": 239,
+      "textLeft": 239,
+      "textRight": 239,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#faq.faq",
+      "tag": "section",
+      "top": 13858,
+      "height": 1297,
+      "words": 312,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Questions, before you start",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 128,
+      "textLeft": 20,
+      "textRight": 128,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.final",
+      "tag": "footer",
+      "top": 15115,
+      "height": 855,
+      "words": 46,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "You don't need more discipline.",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 20,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 9952,
+      "height": 312
+     },
+     {
+      "top": 12172,
+      "height": 1804
+     }
+    ],
+    "h1s": [
+     {
+      "text": "From stuck. To done.",
+      "size": 86,
+      "top": 140,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [
+     {
+      "text": "A day that doesn't judge",
+      "side": "right",
+      "px": 0
+     },
+     {
+      "text": "Moved to tomorrow",
+      "side": "right",
+      "px": 0
+     },
+     {
+      "text": "No red. No overdue wall.",
+      "side": "right",
+      "px": 0
+     },
+     {
+      "text": "“Pick your soundscape, then start your first focus",
+      "side": "left",
+      "px": 0
+     },
+     {
+      "text": "“Name the task you're procrastinating on. FOCO wil",
+      "side": "right",
+      "px": 0
+     }
+    ],
+    "edges": [
+     {
+      "x": 42,
+      "n": 11
+     },
+     {
+      "x": 20,
+      "n": 9
+     },
+     {
+      "x": 71,
+      "n": 1
+     },
+     {
+      "x": 244,
+      "n": 1
+     },
+     {
+      "x": 285,
+      "n": 1
+     },
+     {
+      "x": 328,
+      "n": 1
+     },
+     {
+      "x": 458,
+      "n": 1
+     },
+     {
+      "x": 595,
+      "n": 1
+     },
+     {
+      "x": 614,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 27,
+    "bodySize": 17,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    0.98,
+    0.99,
+    0.31,
+    0.84,
+    0.96,
+    0.97,
+    0.94,
+    0.98,
+    0.99,
+    0.98,
+    0.98,
+    0.98
+   ],
+   "motion": {
+    "elements": 35,
+    "css": 17,
+    "transitions": 16,
+    "scripted": 2,
+    "videos": 8,
+    "playingVideos": 8
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 14906,
+     "screens": 17.7,
+     "words": 1114,
+     "img": 54,
+     "video": 8,
+     "canvas": 0,
+     "svg": 1,
+     "sections": 9,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 18,
+     "videoCount": 5,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "m-cheer.png",
+      "p-desk.jpg",
+      "p-stars.jpg",
+      "p-stretch.jpg",
+      "p-dusk.jpg",
+      "m-presence.png",
+      "shot-plan.jpg",
+      "shot-focus.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 1,
+     "brokenImages": [],
+     "emoji": [
+      "❚",
+      "★",
+      "✦"
+     ],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "From stuck. To done.",
+     "words": 4,
+     "chars": 20,
+     "lines": 2,
+     "size": 68,
+     "vw": 17.4,
+     "font": "Geist",
+     "weight": 400,
+     "tracking": -0.055,
+     "leading": 0.95,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "center",
+     "position": "center",
+     "widthRatio": 1,
+     "top": 120,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "From stuck. To done.",
+     "words": 4,
+     "lines": 2,
+     "size": 68,
+     "font": "Geist"
+    },
+    "headings": [
+     {
+      "text": "FOCO",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 22,
+      "vw": 5.6,
+      "font": "Fredoka",
+      "weight": 600,
+      "tracking": 0.02,
+      "leading": 1.5,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.32,
+      "top": 16,
+      "tag": "a",
+      "kind": "heading"
+     },
+     {
+      "text": "From stuck. To done.",
+      "words": 4,
+      "chars": 20,
+      "lines": 2,
+      "size": 68,
+      "vw": 17.4,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.055,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 1,
+      "top": 120,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "+26 min",
+      "words": 2,
+      "chars": 7,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.04,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.23,
+      "top": 377,
+      "tag": "b",
+      "kind": "heading"
+     },
+     {
+      "text": "09:23",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.04,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.17,
+      "top": 393,
+      "tag": "b",
+      "kind": "heading"
+     },
+     {
+      "text": "FOCO is an ADHD planner for your phone that turns one stuck task into five tiny steps",
+      "words": 17,
+      "chars": 85,
+      "lines": 5,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Geist",
+      "weight": 500,
+      "tracking": -0.035,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 1018,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Task breakdown",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Geist",
+      "weight": 500,
+      "tracking": -0.03,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.6,
+      "top": 1403,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Voice and photo capture",
+      "words": 4,
+      "chars": 23,
+      "lines": 2,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Geist",
+      "weight": 500,
+      "tracking": -0.03,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.6,
+      "top": 1431,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "A day that doesn't judge",
+      "words": 5,
+      "chars": 24,
+      "lines": 2,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Geist",
+      "weight": 500,
+      "tracking": -0.03,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.6,
+      "top": 1431,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Focus with a companion",
+      "words": 4,
+      "chars": 22,
+      "lines": 2,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Geist",
+      "weight": 500,
+      "tracking": -0.03,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.6,
+      "top": 1431,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "One tiny step.",
+      "words": 3,
+      "chars": 14,
+      "lines": 1,
+      "size": 64,
+      "vw": 16.4,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 2297,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "One morning with FOCO",
+      "words": 4,
+      "chars": 21,
+      "lines": 2,
+      "size": 42,
+      "vw": 10.8,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 3142,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Start the task you dread",
+      "words": 5,
+      "chars": 24,
+      "lines": 2,
+      "size": 38,
+      "vw": 9.7,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 6639,
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "Stop staring at the screen",
+      "words": 5,
+      "chars": 26,
+      "lines": 2,
+      "size": 38,
+      "vw": 9.7,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 6725,
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "Finish one thing today",
+      "words": 4,
+      "chars": 22,
+      "lines": 1,
+      "size": 38,
+      "vw": 9.7,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 6810,
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "Stay off your phone",
+      "words": 4,
+      "chars": 19,
+      "lines": 1,
+      "size": 38,
+      "vw": 9.7,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 6852,
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "End the day without guilt",
+      "words": 5,
+      "chars": 25,
+      "lines": 2,
+      "size": 38,
+      "vw": 9.7,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 6895,
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "5",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 96,
+      "vw": 24.6,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.06,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.76,
+      "top": 7299,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "3",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 96,
+      "vw": 24.6,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.06,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.13,
+      "top": 7546,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "0",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 96,
+      "vw": 24.6,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.06,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.76,
+      "top": 7855,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Work somewhere calmer",
+      "words": 3,
+      "chars": 21,
+      "lines": 2,
+      "size": 48,
+      "vw": 12.3,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.89,
+      "top": 8340,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "It talks to you like a friend, not a boss.",
+      "words": 10,
+      "chars": 42,
+      "lines": 2,
+      "size": 42,
+      "vw": 10.8,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 9532,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "4.8",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 64,
+      "vw": 16.4,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.21,
+      "top": 9642,
+      "tag": "b",
+      "kind": "heading"
+     },
+     {
+      "text": "Pick your pace",
+      "words": 3,
+      "chars": 14,
+      "lines": 1,
+      "size": 48,
+      "vw": 12.3,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 10423,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Free On your phone",
+      "words": 4,
+      "chars": 18,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.03,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.76,
+      "top": 10659,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "$0",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 84,
+      "vw": 21.5,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.06,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.76,
+      "top": 10732,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Yearly Save 45%",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.03,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.76,
+      "top": 11195,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "$59 / year",
+      "words": 3,
+      "chars": 10,
+      "lines": 1,
+      "size": 84,
+      "vw": 21.5,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.06,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.76,
+      "top": 11268,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Monthly No commitment",
+      "words": 3,
+      "chars": 21,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.03,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.76,
+      "top": 11731,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "$9 / month",
+      "words": 3,
+      "chars": 10,
+      "lines": 1,
+      "size": 84,
+      "vw": 21.5,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.06,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.76,
+      "top": 11804,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Questions, before you start",
+      "words": 4,
+      "chars": 27,
+      "lines": 2,
+      "size": 48,
+      "vw": 12.3,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 12363,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "You don't need more discipline. You just need a starting point.",
+      "words": 11,
+      "chars": 63,
+      "lines": 4,
+      "size": 42,
+      "vw": 10.8,
+      "font": "Geist",
+      "weight": 400,
+      "tracking": -0.05,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 13857,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "foco",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 200,
+      "vw": 51.3,
+      "font": "Fredoka",
+      "weight": 600,
+      "tracking": -0.02,
+      "leading": 0.8,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 1,
+      "top": 14499,
+      "gradientText": true,
+      "tag": "div",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 32,
+     "maxLines": 5,
+     "over2Lines": 2,
+     "statements": 5,
+     "centered": 8,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Geist",
+       "share": 1,
+       "mono": false
+      },
+      {
+       "family": "Fredoka",
+       "share": 0,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      24,
+      26,
+      30,
+      37,
+      38,
+      42,
+      48,
+      64,
+      68,
+      84,
+      96,
+      200
+     ],
+     "sizeCount": 21,
+     "notLoaded": [],
+     "body": {
+      "font": "Geist",
+      "size": 16,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": null
+     },
+     "measureChars": 39,
+     "max": {
+      "size": 200,
+      "vw": 51.3,
+      "font": "Fredoka",
+      "text": "foco"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.02,
+     "centerShare": 0.06,
+     "smallText": 0
+    },
+    "eyebrows": [
+     {
+      "text": "Focused",
+      "above": "+26 min",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 357
+     },
+     {
+      "text": "Started at",
+      "above": "09:23",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 373
+     },
+     {
+      "text": "What do you want from your day?",
+      "above": "Start the task you dread",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 15,
+      "top": 6591
+     },
+     {
+      "text": "How FOCO plans",
+      "above": "5",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 7278
+     },
+     {
+      "text": "Before you begin",
+      "above": "0",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 7810
+     },
+     {
+      "text": "On your phone",
+      "above": "$0",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": true,
+      "size": 13,
+      "top": 10664
+     },
+     {
+      "text": "Save 45%",
+      "above": "$59 / year",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": true,
+      "size": 13,
+      "top": 11200
+     },
+     {
+      "text": "No commitment",
+      "above": "$9 / month",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": true,
+      "size": 13,
+      "top": 11736
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#040208",
+     "bodyBgHsl": {
+      "h": 260,
+      "s": 0.6,
+      "l": 0.02
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#a78bfa",
+       "top": 538,
+       "hsl": {
+        "h": 255,
+        "s": 0.92,
+        "l": 0.76
+       }
+      },
+      {
+       "color": "#0b0816",
+       "top": 428,
+       "hsl": {
+        "h": 253,
+        "s": 0.47,
+        "l": 0.06
+       }
+      },
+      {
+       "color": "#08060f",
+       "top": 438,
+       "hsl": {
+        "h": 253,
+        "s": 0.43,
+        "l": 0.04
+       }
+      },
+      {
+       "color": "#0a0410",
+       "top": 888,
+       "hsl": {
+        "h": 270,
+        "s": 0.6,
+        "l": 0.04
+       }
+      },
+      {
+       "color": "#040208",
+       "top": 1866,
+       "hsl": {
+        "h": 260,
+        "s": 0.6,
+        "l": 0.02
+       }
+      },
+      {
+       "color": "#100822",
+       "top": 10629,
+       "hsl": {
+        "h": 258,
+        "s": 0.62,
+        "l": 0.08
+       }
+      },
+      {
+       "color": "#05030d",
+       "top": 14751,
+       "hsl": {
+        "h": 252,
+        "s": 0.63,
+        "l": 0.03
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#ffffff",
+       "share": 0.55
+      },
+      {
+       "color": "#b8b0cc",
+       "share": 0.28
+      },
+      {
+       "color": "#a78bfa",
+       "share": 0.08
+      },
+      {
+       "color": "#e9e3ff",
+       "share": 0.04
+      },
+      {
+       "color": "#0a0410",
+       "share": 0.02
+      }
+     ],
+     "button": {
+      "bg": "#ffffff",
+      "hsl": {
+       "h": 0,
+       "s": 0,
+       "l": 1
+      },
+      "fg": "#0a0410"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 13,
+     "inHero": 2,
+     "radius": "pill",
+     "height": 44,
+     "withShadow": 12,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "FOCO",
+      "Get the app"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 28,
+     "shadowOverlay": 1,
+     "shadowSamples": [
+      "div.in.glass → rgba(167, 139, 250, 0.4) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.45) 0px 24px 60p",
+      "div.in.glass → rgba(167, 139, 250, 0.4) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.45) 0px 24px 60p",
+      "div.phone → rgb(44, 36, 66) 0px 0px 0px 2px inset, rgb(11, 8, 22) 0px 0px 0px 5px inset, rgb",
+      "div.dock → rgba(167, 139, 250, 0.18) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.45) 0px 20px 50"
+     ],
+     "gradients": 5,
+     "scrims": 3,
+     "gradientSamples": [
+      "section.hero → radial-gradient(70% 55% at 50% 105%, rgba(124, 58, 237, 0.75), rgba(0, 0, 0, 0) 70%), radial-gradient(40% 30% ",
+      "div.orb → radial-gradient(circle at 50% 55%, rgb(26, 10, 46) 0%, rgb(76, 29, 149) 28%, rgb(124, 58, 237) 50%, rgba(167, ",
+      "section#morning.night → radial-gradient(60% 30% at 50% 100%, rgba(124, 58, 237, 0.55), rgba(0, 0, 0, 0) 70%), linear-gradient(rgb(4, 2",
+      "div.plan.best → linear-gradient(rgb(26, 10, 46), rgb(10, 4, 16) 70%)"
+     ],
+     "gradientText": 1,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 10,
+     "roundedBoxes": 61,
+     "boxRadius": 24,
+     "squareMedia": 0,
+     "roundedMedia": 10,
+     "mediaRadius": 42,
+     "textShadow": 2,
+     "cardRows": [
+      {
+       "count": 16,
+       "iconTopped": true,
+       "rounded": true,
+       "top": 9794
+      },
+      {
+       "count": 16,
+       "iconTopped": true,
+       "rounded": true,
+       "top": 10037
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "video",
+      "ratio": 0.28
+     }
+    ],
+    "nav": {
+     "links": 2,
+     "fixed": true,
+     "height": 44,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "geist",
+     "fredoka"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 14906,
+    "margins": {
+     "left": 16,
+     "right": 16
+    },
+    "sections": [
+     {
+      "sel": "section.hero",
+      "tag": "section",
+      "top": 0,
+      "height": 928,
+      "words": 29,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "From stuck.",
+       "size": 68,
+       "tag": "h1"
+      },
+      "left": 18,
+      "right": 18,
+      "textLeft": 18,
+      "textRight": 18,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "div#how.sheet",
+      "tag": "div",
+      "top": 888,
+      "height": 1017,
+      "words": 39,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "FOCO is an",
+       "size": 30,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 23,
+      "textLeft": 16,
+      "textRight": 23,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#haze.haze",
+      "tag": "section",
+      "top": 1866,
+      "height": 1097,
+      "words": 0,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": true
+     },
+     {
+      "sel": "div.stars",
+      "tag": "div",
+      "top": 2962,
+      "height": 5288,
+      "words": 0,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div#mgrid.mgrid",
+      "tag": "div",
+      "top": 3102,
+      "height": 3289,
+      "words": 97,
+      "media": 5,
+      "middle": 0,
+      "heading": {
+       "text": "One morning",
+       "size": 42,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 28,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.goals",
+      "tag": "div",
+      "top": 6391,
+      "height": 737,
+      "words": 45,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Start the task you dread",
+       "size": 38,
+       "tag": "li"
+      },
+      "left": 22,
+      "right": 22,
+      "textLeft": 22,
+      "textRight": 22,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.facts",
+      "tag": "div",
+      "top": 7248,
+      "height": 782,
+      "words": 45,
+      "media": 0,
+      "middle": 33,
+      "heading": {
+       "text": "min",
+       "size": 36,
+       "tag": "small"
+      },
+      "left": 46,
+      "right": 28,
+      "textLeft": 46,
+      "textRight": 137,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#sounds.sounds.wrap",
+      "tag": "section",
+      "top": 8210,
+      "height": 1202,
+      "words": 40,
+      "media": 5,
+      "middle": 0,
+      "heading": {
+       "text": "Work somewhere",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 19,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.voice",
+      "tag": "section",
+      "top": 9412,
+      "height": 853,
+      "words": 61,
+      "media": 0,
+      "middle": 4,
+      "heading": {
+       "text": "4.8",
+       "size": 64,
+       "tag": "b"
+      },
+      "left": 0,
+      "right": 0,
+      "textLeft": 0,
+      "textRight": 0,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#plans.pricing.wrap",
+      "tag": "section",
+      "top": 10265,
+      "height": 1969,
+      "words": 4,
+      "media": 0,
+      "middle": 4,
+      "heading": null,
+      "left": 105,
+      "right": 105,
+      "textLeft": 121,
+      "textRight": 121,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#faq.faq",
+      "tag": "section",
+      "top": 12233,
+      "height": 1554,
+      "words": 312,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Questions, before you start",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 32,
+      "textLeft": 16,
+      "textRight": 32,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.final",
+      "tag": "footer",
+      "top": 13747,
+      "height": 1159,
+      "words": 46,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "You don't need more discipline.",
+       "size": 42,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 24,
+      "textLeft": 3,
+      "textRight": 3,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 8020,
+      "height": 308
+     },
+     {
+      "top": 10216,
+      "height": 292
+     },
+     {
+      "top": 10548,
+      "height": 1804
+     }
+    ],
+    "h1s": [
+     {
+      "text": "From stuck. To done.",
+      "size": 68,
+      "top": 120,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [
+     {
+      "text": "“Stay with it. Great things take focus.”",
+      "side": "right",
+      "px": 0
+     },
+     {
+      "text": "“Pick your soundscape, then start your first focus",
+      "side": "left",
+      "px": 0
+     },
+     {
+      "text": "Focus mode",
+      "side": "left",
+      "px": 0
+     },
+     {
+      "text": "“I'm listening… Release when you're done.”",
+      "side": "right",
+      "px": 14
+     }
+    ],
+    "edges": [
+     {
+      "x": 16,
+      "n": 13
+     },
+     {
+      "x": 38,
+      "n": 11
+     },
+     {
+      "x": 61,
+      "n": 3
+     },
+     {
+      "x": 213,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 28,
+    "bodySize": 16,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 1440,
+   "message": "2 headline(s) wrap past two lines at 1440px: \"FOCO is an ADHD planner for your phone that turn\" → 3 lines (17 words, 51.8px); \"You don't need more discipline. You just need a \" → 3 lines (11 words, 80.6px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 36px or less."
+  },
+  {
+   "level": "FAIL",
+   "id": "eyebrow",
+   "width": 1440,
+   "message": "10 eyebrow/kicker label(s) above headings: \"Focused\" above \"+26 min\"; \"Started at\" above \"09:23\"; \"Focused this week\" above \"76 min\"; \"What do you want from your day?\" above \"Start the task you dread\"; \"The first step\" above \"3\"",
+   "fix": "Delete them. If the label carried real information, fold it into the headline or the supporting sentence.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "numbering",
+   "width": 1440,
+   "message": "Decorative index numbers: \"01 / 05\"",
+   "fix": "Remove them. If order truly matters, write it into the words (\"First, …\") or use a real <ol>.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "emoji",
+   "width": 1440,
+   "message": "Emoji in the page: ❚ ★ ✦",
+   "fix": "Remove. Use words or real imagery.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "gradient",
+   "width": 1440,
+   "message": "6 gradient fill(s): section.hero → radial-gradient(70% 55% at 50% 105%, rgba(124, 58, 237, 0.75), rgba(0, 0, 0, 0) 70%), radial-gradient(40% 30%  | div.orb → radial-gradient(circle at 50% 55%, rgb(26, 10, 46) 0%, rgb(76, 29, 149) 28%, rgb(124, 58, 237) 50%, rgba(167,  | section#morning.night → radial-gradient(60% 30% at 50% 100%, rgba(124, 58, 237, 0.55), rgba(0, 0, 0, 0) 70%), linear-gradient(rgb(4, 2",
+   "fix": "Use a flat colour or a real image. The only gradient allowed by default is a neutral scrim over a photo for legibility.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "gradient-text",
+   "width": 1440,
+   "message": "1 gradient-filled text element(s).",
+   "fix": "Solid colour text.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "shadow",
+   "width": 1440,
+   "message": "26 box-shadow(s) on elements at rest: div.in.glass → rgba(167, 139, 250, 0.4) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.45) 0px 24px 60p | div.in.glass → rgba(167, 139, 250, 0.4) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.45) 0px 24px 60p | div.in.glass → rgba(167, 139, 250, 0.4) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.45) 0px 24px 60p",
+   "fix": "Remove. Separate surfaces with a tone step or space. Shadows are for things that really float (menus, dialogs, sticky bars).",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "text-shadow",
+   "width": 1440,
+   "message": "2 text-shadow(s).",
+   "fix": "Remove; fix legibility with a scrim or a different crop.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "button-fx",
+   "width": 1440,
+   "message": "Buttons with shadow/glow.",
+   "fix": "Flat fill, one colour.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "glass",
+   "width": 1440,
+   "message": "14 backdrop-blur surfaces.",
+   "fix": "One blurred sticky bar at most; glass cards are a tell.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "icon-cards",
+   "width": 1440,
+   "message": "2 row(s) of identical cards each topped with a small icon (16, 16 cards).",
+   "fix": "Replace with one composed section from the direction: a narrative split, a list set in large type, or real imagery per item.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "palette-purple",
+   "width": 1440,
+   "message": "Indigo / violet (text #a78bfa).",
+   "fix": "Use the accent from the drawn palette.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "size-count",
+   "width": 1440,
+   "message": "23 different font sizes (13, 14, 15, 16, 17, 19, 20, 21, 22, 24, 26, 34, 52, 55, 64, 72, 78, 81, 84, 144, 161, 216, 432).",
+   "fix": "A page needs about five: display, heading, lead, body, small.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "blank-gap",
+   "width": 1440,
+   "message": "1 stretch(es) of the page hold nothing at all: 740px at 10776px (the screen is 900px tall).",
+   "fix": "Close the gap: a section gap is 120–240px on desktop and 72–112px on a phone. Look for a min-height: 100vh on a short section, an empty grid row, a hidden element still holding its space, or a reveal that never fired. A deliberate rest is a placed picture or colour field, not nothing.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "edge-text",
+   "width": 1440,
+   "message": "4 text block(s) sit within 16px of the screen edge: \"“Pick your soundscape, then st\" (0px from the left); \"Focus mode\" (0px from the left); \"“Pick your soundscape, then st\" (0px from the right); \"Focus mode\" (12px from the right)",
+   "fix": "Keep text inside the page margin (16–32px or more). Only display type deliberately bled past the edge may touch it.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "covered-text",
+   "width": 1440,
+   "message": "Large text lies under another element at some scroll position: \"09:20\" (screen 6, 100% hidden); \"09:21\" (screen 7, 100% hidden); \"09:49\" (screen 9, 100% hidden)",
+   "fix": "Nothing may sit on top of a headline or statement. Move the picture, shorten the pinned run, or raise the text above it (z-index) and give it a ground.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "pinned-over-picture",
+   "width": 1440,
+   "message": "Pinned large text slides across pictures while the page scrolls: \"09:20\" (screen 6, 100% over a picture); \"09:21\" (screen 7, 100% over a picture); \"09:49\" (screen 9, 100% over a picture)",
+   "fix": "Jurors read a pinned title crossing drawings or photographs as a collision. Keep the pictures in the column the title does not occupy, or unpin it.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "long-pin",
+   "width": 1440,
+   "message": "The same large text stays on screen for 4 screens in a row: \"One morning with FOCO\"",
+   "fix": "A pinned element earns two screens, and something must change at each. Shorten the run or give every screen its own content."
+  },
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 768,
+   "message": "1 headline(s) wrap past two lines at 768px: \"FOCO is an ADHD planner for your phone that turn\" → 3 lines (17 words, 34px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 32px or less."
+  },
+  {
+   "level": "WARN",
+   "id": "side-scroll",
+   "width": 768,
+   "message": "1 row(s) scroll sideways with content past their edge.",
+   "fix": "Jurors and most visitors read a row cut at the edge as clipped, not as scrollable. Wrap it onto more lines, or end it inside the grid.",
+   "alsoAt": [
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "off-centre",
+   "width": 768,
+   "message": "The margins differ: 20px on the left, 0px on the right, at 768px.",
+   "fix": "Put the navigation and the content on one pair of margins; check for padding on one side only, a scrollbar gutter, or a header on another inset than the page."
+  },
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 390,
+   "message": "2 headline(s) wrap past two lines at 390px: \"FOCO is an ADHD planner for your phone that turn\" → 5 lines (17 words, 30px); \"You don't need more discipline. You just need a \" → 4 lines (11 words, 42px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 24px or less."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "C:\\Users\\USER\\foco website\\homepage-dusk\\.taste-skill\\inspect\\desktop-fold.jpg",
+   "pages": [
+    "C:\\Users\\USER\\foco website\\homepage-dusk\\.taste-skill\\inspect\\desktop-page-01.jpg",
+    "C:\\Users\\USER\\foco website\\homepage-dusk\\.taste-skill\\inspect\\desktop-page-02.jpg",
+    "C:\\Users\\USER\\foco website\\homepage-dusk\\.taste-skill\\inspect\\desktop-page-03.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "C:\\Users\\USER\\foco website\\homepage-dusk\\.taste-skill\\inspect\\tablet-fold.jpg",
+   "pages": [
+    "C:\\Users\\USER\\foco website\\homepage-dusk\\.taste-skill\\inspect\\tablet-page-01.jpg",
+    "C:\\Users\\USER\\foco website\\homepage-dusk\\.taste-skill\\inspect\\tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "C:\\Users\\USER\\foco website\\homepage-dusk\\.taste-skill\\inspect\\mobile-fold.jpg",
+   "pages": [
+    "C:\\Users\\USER\\foco website\\homepage-dusk\\.taste-skill\\inspect\\mobile-page-01.jpg",
+    "C:\\Users\\USER\\foco website\\homepage-dusk\\.taste-skill\\inspect\\mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

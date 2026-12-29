@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FOCO hero: the planet of focus</title>
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:Geist;src:url(assets/geist.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Fredoka;src:url(assets/fredoka-logo.woff) format("woff");font-weight:600;font-display:swap}
+:root{--violet:#7C3AED;--lilac:#A78BFA;--muted:#C9C1DC;--orange:#FF9A3C;--ease:cubic-bezier(.22,1,.36,1);--hz:17vh}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#040208;color:#fff;font-family:Geist,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.hero{position:relative;min-height:max(100svh,820px);overflow:hidden;isolation:isolate;display:flex;flex-direction:column;align-items:center;
+  background:radial-gradient(70% 60% at 50% 100%,#1a0b3d 0,#0b0520 45%,#040208 100%)}
+.hero>[aria-hidden]{pointer-events:none}
+
+/* deep sky: three layers of stars at three speeds (time runs slower the further out) */
+.sky{position:absolute;inset:0;z-index:-5}
+.sky i{position:absolute;inset:-10%;background-repeat:repeat}
+.sky i:nth-child(1){background-image:radial-gradient(1px 1px at 71px 124px,#fff,transparent),radial-gradient(1px 1px at 313px 228px,#fff,transparent),radial-gradient(1px 1px at 359px 61px,#cfc2ff,transparent),radial-gradient(1px 1px at 333px 176px,#fff,transparent),radial-gradient(1px 1px at 118px 137px,#fff,transparent),radial-gradient(1px 1px at 163px 307px,#fff,transparent),radial-gradient(1px 1px at 282px 350px,#cfc2ff,transparent),radial-gradient(1px 1px at 220px 24px,#cfc2ff,transparent),radial-gradient(1px 1px at 10px 301px,#e6ddff,transparent),radial-gradient(1px 1px at 159px 215px,#fff,transparent),radial-gradient(1px 1px at 92px 57px,#cfc2ff,transparent),radial-gradient(1px 1px at 271px 289px,#fff,transparent),radial-gradient(1px 1px at 357px 167px,#cfc2ff,transparent),radial-gradient(1px 1px at 171px 132px,#fff,transparent),radial-gradient(1px 1px at 201px 159px,#cfc2ff,transparent),radial-gradient(1px 1px at 263px 72px,#e6ddff,transparent),radial-gradient(1px 1px at 138px 341px,#cfc2ff,transparent),radial-gradient(1px 1px at 94px 221px,#fff,transparent),radial-gradient(1px 1px at 175px 272px,#fff,transparent),radial-gradient(1px 1px at 214px 128px,#cfc2ff,transparent),radial-gradient(1px 1px at 145px 264px,#e6ddff,transparent),radial-gradient(1px 1px at 203px 338px,#fff,transparent);background-size:400px 360px;opacity:0.7;animation:drift 240s linear infinite}.sky i:nth-child(2){background-image:radial-gradient(1.5px 1.5px at 109px 252px,#efe9ff,transparent),radial-gradient(1.5px 1.5px at 261px 298px,#fff,transparent),radial-gradient(1.5px 1.5px at 460px 310px,#efe9ff,transparent),radial-gradient(1.5px 1.5px at 406px 403px,#fff,transparent),radial-gradient(1.5px 1.5px at 269px 228px,#efe9ff,transparent),radial-gradient(1.5px 1.5px at 366px 266px,#efe9ff,transparent),radial-gradient(1.5px 1.5px at 528px 153px,#fff,transparent),radial-gradient(1.5px 1.5px at 564px 281px,#fff,transparent),radial-gradient(1.5px 1.5px at 10px 71px,#fff,transparent),radial-gradient(1.5px 1.5px at 609px 345px,#fff,transparent),radial-gradient(1.5px 1.5px at 85px 280px,#fff,transparent),radial-gradient(1.5px 1.5px at 391px 413px,#efe9ff,transparent),radial-gradient(1.5px 1.5px at 622px 96px,#fff,transparent),radial-gradient(1.5px 1.5px at 592px 372px,#fff,transparent);background-size:640px 520px;opacity:0.85;animation:drift 160s linear infinite reverse}.sky i:nth-child(3){background-image:radial-gradient(2.2px 2.2px at 232px 379px,#f2edff,transparent),radial-gradient(2.2px 2.2px at 129px 197px,#ffe3c7,transparent),radial-gradient(2.2px 2.2px at 44px 87px,#fff,transparent),radial-gradient(2.2px 2.2px at 253px 518px,#fff,transparent),radial-gradient(2.2px 2.2px at 410px 657px,#fff,transparent),radial-gradient(2.2px 2.2px at 470px 499px,#f2edff,transparent),radial-gradient(2.2px 2.2px at 399px 506px,#ffe3c7,transparent),radial-gradient(2.2px 2.2px at 196px 412px,#fff,transparent);background-size:980px 700px;opacity:1;animation:twinkle 6s ease-in-out infinite}.sky i:nth-child(4){inset:0;background:none}
+
+/* a few bright stars with a soft four-point glint */
+.sky b{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;scale:var(--s,1);box-shadow:0 0 8px 2px rgba(214,200,255,.85),0 0 22px 6px rgba(167,139,250,.35);animation:twinkle 5s ease-in-out infinite}
+.sky b::before,.sky b::after{content:"";position:absolute;left:50%;top:50%;width:34px;height:1px;translate:-50% -50%;background:linear-gradient(90deg,transparent,rgba(236,229,255,.8),transparent)}
+.sky b::after{rotate:90deg}
+.sky b:nth-child(2n){animation-delay:-2s}.sky b:nth-child(3n){animation-delay:-3.5s}
+@keyframes drift{to{transform:translate3d(-300px,-60px,0)}}
+@keyframes twinkle{50%{opacity:.35}}
+/* a nebula breath of colour behind the type */
+.neb{position:absolute;inset:0;z-index:-4;background:radial-gradient(40% 32% at 30% 30%,rgba(124,58,237,.22),transparent 70%),radial-gradient(36% 30% at 74% 46%,rgba(76,29,149,.32),transparent 70%),radial-gradient(30% 20% at 50% 78%,rgba(167,139,250,.18),transparent 70%);filter:blur(10px)}
+
+/* the man at his desk, seen through the planet's atmosphere: present, quiet, in the back */
+.man{position:absolute;inset:0;z-index:-3;mix-blend-mode:screen;opacity:.34;
+  -webkit-mask-image:radial-gradient(48% 58% at 66% 42%,#000 20%,transparent 78%);mask-image:radial-gradient(48% 58% at 66% 42%,#000 20%,transparent 78%)}
+.man video{width:100%;height:100%;object-fit:cover;object-position:60% 40%;filter:grayscale(1) contrast(1.15) brightness(.9) sepia(.35) hue-rotate(215deg) saturate(2.4)}
+
+/* a far planet with a ring, low in the left sky */
+.far{position:absolute;left:max(4vw,calc(50% - 700px));top:22%;width:clamp(70px,8vw,120px);aspect-ratio:1;z-index:-2;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#d9ccff 0,#8b6cf0 28%,#3b1d8f 62%,#12082c 100%);box-shadow:0 0 40px rgba(167,139,250,.35),inset -10px -12px 24px rgba(4,2,8,.75)}
+.far::before{content:"";position:absolute;left:-55%;top:38%;width:210%;height:24%;border-radius:50%;box-shadow:inset 0 0 0 1.5px rgba(216,203,255,.55),0 0 10px rgba(167,139,250,.25);transform:rotate(-16deg)}
+.far::after{content:"";position:absolute;inset:0;border-radius:50%;background:linear-gradient(180deg,transparent 52%,#12082c 52.5%,transparent 70%);opacity:0}
+
+/* the time dimension: an astrolabe of thin rings, each turning at its own unhurried speed */
+.time{position:absolute;left:50%;top:44%;width:min(1180px,150vw);aspect-ratio:1;translate:-50% -50%;z-index:-2;opacity:.9}
+.time svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.time .r1{animation:turn 120s linear infinite}
+.time .r2{animation:turn 300s linear infinite reverse}
+.time .r3{animation:turn 60s linear infinite}
+@keyframes turn{to{transform:rotate(360deg)}}
+
+/* FOCO's planet: a dark horizon with a thin rim of light, where FOCO stands */
+.planet{position:absolute;left:50%;top:calc(100% - var(--hz));width:360vw;height:360vw;translate:-50% 0;border-radius:50%;z-index:1;
+  background:radial-gradient(closest-side,#07040f 96%,#140a33 99.4%,#2a1766 100%);
+  box-shadow:0 -1px 0 rgba(226,216,255,.7),0 -3px 22px rgba(167,139,250,.5),0 -60px 160px rgba(124,58,237,.38)}
+.planet::after{content:"";position:absolute;left:50%;top:-2px;width:46vw;height:4px;translate:-50% 0;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.95),rgba(196,181,253,0));filter:blur(1px)}
+
+.nav{position:relative;z-index:5;width:min(1200px,calc(100% - 32px));margin-top:22px;display:flex;align-items:center;justify-content:space-between;padding:10px 10px 10px 22px;border-radius:99px;background:rgba(14,8,28,.5);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:inset 0 0 0 1px rgba(167,139,250,.16)}
+.brand{display:flex;align-items:center;gap:8px;font-family:Fredoka;font-weight:600;font-size:24px}
+.brand img{width:34px}
+.links{display:flex;gap:30px;font-size:15px;color:#e4def2}
+.try{background:#fff;color:#0a0410;font-weight:500;font-size:15px;padding:12px 22px;border-radius:99px}
+.copy{position:relative;z-index:3;text-align:center;margin-top:clamp(70px,13vh,140px);padding:0 20px}
+h1{font-weight:600;font-size:clamp(64px,9.6vw,156px);line-height:.92;letter-spacing:-.055em;text-shadow:0 8px 50px rgba(0,0,0,.6)}
+h1 span{display:block}
+h1 span+span{background:linear-gradient(180deg,#fff 30%,#cbbcff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{margin:26px auto 0;max-width:600px;font-size:clamp(17px,1.5vw,21px);line-height:1.5;color:var(--muted)}
+.badges{display:flex;gap:12px;justify-content:center;margin-top:34px;flex-wrap:wrap}
+.badges img{height:54px;display:block;transition:transform .4s var(--ease)}
+.badges a:hover img{transform:translateY(-3px)}
+.proof{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:22px;font-size:15px;color:var(--muted)}
+.proof b{color:#fff;font-size:20px;font-weight:500}
+.stars{color:var(--orange);letter-spacing:2px}
+
+/* FOCO, standing on the edge of its planet, lit by its own sky */
+.foco{position:absolute;z-index:3;right:max(7vw,calc(50% - 620px));bottom:calc(var(--hz) - 3.9vw - 20px);width:min(180px,30vw);filter:drop-shadow(0 0 36px rgba(167,139,250,.7)) drop-shadow(0 24px 50px rgba(124,58,237,.55))}
+.say{position:absolute;z-index:3;right:calc(max(7vw,calc(50% - 620px)) + min(140px,23vw));bottom:calc(var(--hz) - 3.9vw + 150px);padding:12px 16px;border-radius:18px 18px 4px 18px;background:rgba(16,8,34,.72);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:inset 0 0 0 1px rgba(167,139,250,.35);font-size:15px;line-height:1.35;max-width:240px}
+/* FOCO lights the ground it stands on */
+.pool{position:absolute;z-index:2;right:calc(max(7vw,calc(50% - 620px)) - 150px);width:min(480px,70vw);height:150px;bottom:calc(var(--hz) - 3.9vw - 110px);background:radial-gradient(50% 40% at 50% 50%,rgba(167,139,250,.55),rgba(124,58,237,.18) 55%,transparent 75%);filter:blur(8px);mix-blend-mode:screen;opacity:0;animation:in 1.6s 1s var(--ease) forwards}
+.say small{display:block;color:var(--lilac);font-size:12px;margin-bottom:4px;letter-spacing:.04em}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.copy>*,.foco,.say{opacity:0;animation:in 1.2s var(--ease) forwards}
+.copy>:nth-child(2){animation-delay:.12s}.copy>:nth-child(3){animation-delay:.24s}.copy>:nth-child(4){animation-delay:.36s}
+.foco{animation:in 1.4s .7s var(--ease) forwards}
+.say{animation-delay:1.4s}
+@keyframes in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media (max-width:860px){.links{display:none}}
+@media (max-width:600px){:root{--hz:13vh}.badges img{height:46px}.foco{right:14px;width:116px;bottom:calc(var(--hz) - 8.5vw - 12px)}.pool{right:-120px;width:360px;bottom:calc(var(--hz) - 8.5vw - 80px)}.say{right:104px;bottom:calc(var(--hz) - 8.5vw + 92px);font-size:14px;max-width:190px}
+  .man{-webkit-mask-image:radial-gradient(70% 45% at 62% 40%,#000 20%,transparent 80%);mask-image:radial-gradient(70% 45% at 62% 40%,#000 20%,transparent 80%)}.man video{object-position:65% 40%}.far{top:16%;left:6vw;width:54px}.time{top:40%;width:170vw}}
+@media (prefers-reduced-motion:reduce){.sky i,.sky b,.time g,.foco{animation:none!important}.copy>*,.foco,.say{opacity:1}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="sky" aria-hidden="true"><i></i><i></i><i></i><i><b style="left:18%;top:15%"></b><b style="left:83%;top:12%;--s:.7"></b><b style="left:41%;top:9%;--s:.55"></b><b style="left:9%;top:58%;--s:.6"></b><b style="left:93%;top:40%;--s:.8"></b><b style="left:60%;top:66%;--s:.5"></b></i></div>
+  <div class="neb" aria-hidden="true"></div>
+  <div class="man" aria-hidden="true"><video src="https://www.tryfoco.com/wp-content/uploads/2026/11/foco-home-hero-freelancer.mp4" poster="https://www.tryfoco.com/wp-content/uploads/2026/11/foco-home-hero-freelancer-poster.jpg" autoplay muted loop playsinline></video></div>
+  <div class="far" aria-hidden="true"></div>
+  <div class="time" aria-hidden="true">
+    <svg viewBox="-500 -500 1000 1000">
+      <defs>
+        <linearGradient id="fade" x1="0" y1="-1" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop offset="0" stop-color="#c4b5fd" stop-opacity=".5"/><stop offset=".55" stop-color="#a78bfa" stop-opacity=".18"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></linearGradient>
+      </defs>
+      <g class="r2" style="transform-origin:0 0">
+        <circle r="470" fill="none" stroke="url(#fade)" stroke-width=".8"/>
+        <circle r="470" fill="none" stroke="#c4b5fd" stroke-opacity=".28" stroke-width="7" stroke-dasharray="1 23.6"/>
+      </g>
+      <g class="r1" style="transform-origin:0 0">
+        <circle r="380" fill="none" stroke="url(#fade)" stroke-width=".8"/>
+        <circle r="380" fill="none" stroke="#c4b5fd" stroke-opacity=".32" stroke-width="10" stroke-dasharray="1.2 198"/>
+        <circle cx="0" cy="-380" r="3.5" fill="#efe9ff"/>
+        <circle cx="0" cy="-380" r="10" fill="#a78bfa" opacity=".25"/>
+      </g>
+      <g class="r3" style="transform-origin:0 0">
+        <ellipse rx="300" ry="300" fill="none" stroke="url(#fade)" stroke-width=".6" stroke-dasharray="2 6"/>
+        <circle cx="300" cy="0" r="2.4" fill="#ffd2a6"/>
+      </g>
+    </svg>
+  </div>
+  <div class="planet" aria-hidden="true"></div>
+  <nav class="nav">
+    <a class="brand" href="#"><img src="assets/m-presence.png" alt="">FOCO</a>
+    <div class="links"><a href="#">How it works</a><a href="#">Sounds</a><a href="#">Plans</a><a href="#">FAQ</a></div>
+    <a class="try" href="https://apps.apple.com/us/app/foco-adhd-task-planner/id6762489184">Try for free</a>
+  </nav>
+  <div class="copy">
+    <h1><span>From stuck.</span><span>To done.</span></h1>
+    <p class="sub">The ADHD task paralysis app that turns what you're avoiding into one tiny first step.</p>
+    <div class="badges">
+      <a href="https://apps.apple.com/us/app/foco-adhd-task-planner/id6762489184"><img src="assets/badge-app-store.svg" alt="Download on the App Store"></a>
+      <a href="https://play.google.com/store/apps/details?id=com.adiben.foco"><img src="assets/badge-google-play.png" alt="Get it on Google Play"></a>
+    </div>
+    <p class="proof"><b>4.8</b><span class="stars" aria-hidden="true">★★★★★</span><span>on the App Store</span></p>
+  </div>
+  <p class="say"><small>FOCO</small>Just open the email. That's the whole first step. 2 min.</p>
+  <div class="pool" aria-hidden="true"></div>
+  <img class="foco" src="assets/m-presence.png" alt="FOCO, the companion">
+</header>
+</body>
+</html>

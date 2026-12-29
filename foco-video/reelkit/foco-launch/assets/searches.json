@@ -1,0 +1,173 @@
+[
+  {
+    "q": "driving clean product launch electronic 120 BPM",
+    "kind": "music",
+    "at": "2026-11-16T13:20:33.458Z",
+    "top": [
+      {
+        "id": "music-product-film-glide",
+        "match": 0.8
+      },
+      {
+        "id": "music-glossy-showreel",
+        "match": 0.52
+      },
+      {
+        "id": "music-minimal-tech-pulse",
+        "match": 0.52
+      }
+    ]
+  },
+  {
+    "q": "reverse whoosh",
+    "kind": "sfx",
+    "at": "2026-11-16T13:20:49.086Z",
+    "top": [
+      {
+        "id": "quantum-motion-whooshes-flow-whoosh-reverse",
+        "match": 0.87
+      },
+      {
+        "id": "quantum-motion-whooshes-flow-whoosh-reverse-transition",
+        "match": 0.6
+      },
+      {
+        "id": "quantum-motion-whooshes-flow-whoosh-reverse-sky",
+        "match": 0.6
+      }
+    ]
+  },
+  {
+    "q": "soft impact",
+    "kind": "sfx",
+    "at": "2026-11-16T13:20:53.029Z",
+    "top": [
+      {
+        "id": "sfx-foz2up4t5o1z",
+        "match": 0.9
+      },
+      {
+        "id": "sfx-ui-soft-impact",
+        "match": 0.89
+      },
+      {
+        "id": "hollywood-essentials-short-foley-short-foley-hit-soft",
+        "match": 0.8
+      }
+    ]
+  },
+  {
+    "q": "bubble pop",
+    "kind": "sfx",
+    "at": "2026-11-16T13:20:56.423Z",
+    "top": [
+      {
+        "id": "sfx-ui-bubble-pop",
+        "match": 0.91
+      },
+      {
+        "id": "sfx-vfojfbefnhqz",
+        "match": 0.9
+      },
+      {
+        "id": "sfx-h0avxtjl0kfr",
+        "match": 0.5
+      }
+    ]
+  },
+  {
+    "q": "mouse click",
+    "kind": "sfx",
+    "at": "2026-11-16T13:20:59.812Z",
+    "top": [
+      {
+        "id": "youtube-picks-interface-mouse-click",
+        "match": 0.83
+      },
+      {
+        "id": "sfx-t2oarvpm2gof",
+        "match": 0.8
+      },
+      {
+        "id": "sfx-ui-glass-tap",
+        "match": 0.64
+      }
+    ]
+  },
+  {
+    "q": "sparkle shimmer",
+    "kind": "sfx",
+    "at": "2026-11-16T13:21:03.816Z",
+    "top": [
+      {
+        "id": "sfx-ui-sparkle-shimmer",
+        "match": 0.91
+      },
+      {
+        "id": "sfx-dsf7p12c34fx",
+        "match": 0.89
+      },
+      {
+        "id": "ultimate-social-content-transitions-long-shimmering-transition",
+        "match": 0.5
+      }
+    ]
+  },
+  {
+    "q": "whoosh buildup",
+    "kind": "sfx",
+    "at": "2026-11-16T13:21:07.571Z",
+    "top": [
+      {
+        "id": "cinematic-whooshes-whoosh-buildup",
+        "match": 0.92
+      },
+      {
+        "id": "cinematic-whooshes-whoosh-tension",
+        "match": 0.5
+      },
+      {
+        "id": "cinematic-whooshes-whoosh-rise",
+        "match": 0.5
+      }
+    ]
+  },
+  {
+    "q": "success chime",
+    "kind": "sfx",
+    "at": "2026-11-16T13:21:11.162Z",
+    "top": [
+      {
+        "id": "sfx-ui-success-chime",
+        "match": 0.94
+      },
+      {
+        "id": "sfx-q97vm3tmvw7z",
+        "match": 0.89
+      },
+      {
+        "id": "ultimate-social-content-foley-ding",
+        "match": 0.33
+      }
+    ]
+  },
+  {
+    "q": "glass tap",
+    "kind": "sfx",
+    "at": "2026-11-16T13:21:15.140Z",
+    "top": [
+      {
+        "id": "sfx-ui-glass-tap",
+        "match": 0.91
+      },
+      {
+        "id": "life-on-planet-earth-materials-and-elements-materials-objects-tick-on-glass",
+        "match": 0.58
+      },
+      {
+        "id": "sfx-t2oarvpm2gof",
+        "match": 0.57
+      }
+    ]
+  }
+]

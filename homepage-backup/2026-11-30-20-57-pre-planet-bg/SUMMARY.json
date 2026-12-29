@@ -1,0 +1,38 @@
+{
+ "when": "2026-11-30T20:57:10.561Z",
+ "page": {
+  "id": 4760,
+  "status": "publish",
+  "slug": "home-preview",
+  "title": "Home",
+  "modified": "2026-11-26T16:35:22",
+  "content_chars": 81423,
+  "template": ""
+ },
+ "front_page": {
+  "show_on_front": "page",
+  "page_on_front": 4760
+ },
+ "snippets_active": [
+  "5 FOCO homepage v2 (2026-10-08)",
+  "6 FOCO footer social links (2026-10-09)",
+  "7 FOCO header logo size fix (2026-10-09)",
+  "8 FOCO post layout + typography v3 (2026-10-09)",
+  "9 FOCO sitewide fonts (2026-10-09)",
+  "10 FOCO sitewide header + footer (2026-10-09)",
+  "11 FOCO light blog + archives (2026-10-09)",
+  "12 FOCO light pages (2026-10-09)",
+  "13 FOCO post app bar (2026-10-18)",
+  "14 FOCO sitemap: disable Rank Math sitemap cache (2026-10-19)",
+  "15 FOCO body doubling room",
+  "16 FOCO visual timer",
+  "17 FOCO cookie consent + accessibility (2026-10-28)",
+  "18 FOCO self-hosted fonts (2026-10-28)",
+  "19 FOCO tools page",
+  "20 FOCO Play referrer",
+  "21 FOCO homepage (Dusk)"
+ ],
+ "rendered_title": "FOCO: The ADHD App for Task Paralysis &amp; Body Doubling",
+ "rendered_chars": 163272,
+ "media_files": 26
+}

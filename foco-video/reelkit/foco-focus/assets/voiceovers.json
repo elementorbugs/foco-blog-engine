@@ -1,0 +1,690 @@
+{
+  "hook": {
+    "key": "assets/vo-hook.mp3",
+    "durationSec": 6.16,
+    "words": [
+      {
+        "word": "You",
+        "startSec": 0,
+        "endSec": 0.16
+      },
+      {
+        "word": "know",
+        "startSec": 0.24,
+        "endSec": 0.4
+      },
+      {
+        "word": "exactly",
+        "startSec": 0.48,
+        "endSec": 1.12
+      },
+      {
+        "word": "what",
+        "startSec": 1.2,
+        "endSec": 1.28
+      },
+      {
+        "word": "you",
+        "startSec": 1.36,
+        "endSec": 1.44
+      },
+      {
+        "word": "need",
+        "startSec": 1.52,
+        "endSec": 1.6
+      },
+      {
+        "word": "to",
+        "startSec": 1.68,
+        "endSec": 1.76
+      },
+      {
+        "word": "do.",
+        "startSec": 1.92,
+        "endSec": 2.36
+      },
+      {
+        "word": "You've",
+        "startSec": 2.64,
+        "endSec": 2.8
+      },
+      {
+        "word": "known",
+        "startSec": 2.88,
+        "endSec": 3.04
+      },
+      {
+        "word": "for",
+        "startSec": 3.16,
+        "endSec": 3.28
+      },
+      {
+        "word": "hours.",
+        "startSec": 3.36,
+        "endSec": 4.16
+      },
+      {
+        "word": "And",
+        "startSec": 4.4,
+        "endSec": 4.48
+      },
+      {
+        "word": "you",
+        "startSec": 4.56,
+        "endSec": 4.72
+      },
+      {
+        "word": "still",
+        "startSec": 4.8,
+        "endSec": 5.12
+      },
+      {
+        "word": "can't",
+        "startSec": 5.2,
+        "endSec": 5.36
+      },
+      {
+        "word": "start.",
+        "startSec": 5.44,
+        "endSec": 6.16
+      }
+    ],
+    "text": "You know exactly what you need to do. You've known for hours. And you still can't start.",
+    "voiceId": "bIHbv24MWmeRgasZH58o",
+    "speed": 1
+  },
+  "problem": {
+    "key": "assets/vo-problem.mp3",
+    "durationSec": 8.64,
+    "words": [
+      {
+        "word": "That's",
+        "startSec": 0,
+        "endSec": 0.32
+      },
+      {
+        "word": "not",
+        "startSec": 0.44,
+        "endSec": 0.56
+      },
+      {
+        "word": "laziness.",
+        "startSec": 0.64,
+        "endSec": 1.56
+      },
+      {
+        "word": "For",
+        "startSec": 1.76,
+        "endSec": 1.92
+      },
+      {
+        "word": "a",
+        "startSec": 1.96,
+        "endSec": 2
+      },
+      {
+        "word": "lot",
+        "startSec": 2.08,
+        "endSec": 2.16
+      },
+      {
+        "word": "of",
+        "startSec": 2.24,
+        "endSec": 2.32
+      },
+      {
+        "word": "people",
+        "startSec": 2.44,
+        "endSec": 2.56
+      },
+      {
+        "word": "with",
+        "startSec": 2.64,
+        "endSec": 2.72
+      },
+      {
+        "word": "ADHD,",
+        "startSec": 2.8,
+        "endSec": 3.84
+      },
+      {
+        "word": "starting",
+        "startSec": 3.92,
+        "endSec": 4.4
+      },
+      {
+        "word": "is",
+        "startSec": 4.48,
+        "endSec": 4.56
+      },
+      {
+        "word": "the",
+        "startSec": 4.64,
+        "endSec": 4.72
+      },
+      {
+        "word": "hardest",
+        "startSec": 4.8,
+        "endSec": 5.12
+      },
+      {
+        "word": "part.",
+        "startSec": 5.2,
+        "endSec": 5.84
+      },
+      {
+        "word": "And",
+        "startSec": 6.08,
+        "endSec": 6.16
+      },
+      {
+        "word": "a",
+        "startSec": 6.24,
+        "endSec": 6.28
+      },
+      {
+        "word": "longer",
+        "startSec": 6.32,
+        "endSec": 6.64
+      },
+      {
+        "word": "to-do",
+        "startSec": 6.72,
+        "endSec": 7.04
+      },
+      {
+        "word": "list",
+        "startSec": 7.12,
+        "endSec": 7.36
+      },
+      {
+        "word": "won't",
+        "startSec": 7.52,
+        "endSec": 7.76
+      },
+      {
+        "word": "fix",
+        "startSec": 7.84,
+        "endSec": 8.08
+      },
+      {
+        "word": "that.",
+        "startSec": 8.24,
+        "endSec": 8.64
+      }
+    ],
+    "text": "That's not laziness. For a lot of people with ADHD, starting is the hardest part. And a longer to-do list won't fix that.",
+    "voiceId": "bIHbv24MWmeRgasZH58o",
+    "speed": 1
+  },
+  "tell": {
+    "key": "assets/vo-tell.mp3",
+    "durationSec": 5.92,
+    "words": [
+      {
+        "word": "So",
+        "startSec": 0,
+        "endSec": 0.16
+      },
+      {
+        "word": "try",
+        "startSec": 0.28,
+        "endSec": 0.4
+      },
+      {
+        "word": "this.",
+        "startSec": 0.56,
+        "endSec": 0.8
+      },
+      {
+        "word": "Say",
+        "startSec": 1.28,
+        "endSec": 1.44
+      },
+      {
+        "word": "the",
+        "startSec": 1.48,
+        "endSec": 1.52
+      },
+      {
+        "word": "task",
+        "startSec": 1.6,
+        "endSec": 1.92
+      },
+      {
+        "word": "out",
+        "startSec": 2,
+        "endSec": 2.16
+      },
+      {
+        "word": "loud,",
+        "startSec": 2.24,
+        "endSec": 2.72
+      },
+      {
+        "word": "like",
+        "startSec": 2.8,
+        "endSec": 2.88
+      },
+      {
+        "word": "you'd",
+        "startSec": 2.96,
+        "endSec": 3.04
+      },
+      {
+        "word": "tell",
+        "startSec": 3.12,
+        "endSec": 3.2
+      },
+      {
+        "word": "a",
+        "startSec": 3.28,
+        "endSec": 3.32
+      },
+      {
+        "word": "friend,",
+        "startSec": 3.36,
+        "endSec": 4
+      },
+      {
+        "word": "and",
+        "startSec": 4.08,
+        "endSec": 4.16
+      },
+      {
+        "word": "Foco",
+        "startSec": 4.24,
+        "endSec": 4.64
+      },
+      {
+        "word": "puts",
+        "startSec": 4.72,
+        "endSec": 4.88
+      },
+      {
+        "word": "it",
+        "startSec": 4.96,
+        "endSec": 5.04
+      },
+      {
+        "word": "in",
+        "startSec": 5.08,
+        "endSec": 5.12
+      },
+      {
+        "word": "your",
+        "startSec": 5.2,
+        "endSec": 5.28
+      },
+      {
+        "word": "day.",
+        "startSec": 5.36,
+        "endSec": 5.92
+      }
+    ],
+    "text": "So try this. Say the task out loud, like you'd tell a friend, and Foco puts it in your day.",
+    "voiceId": "bIHbv24MWmeRgasZH58o",
+    "speed": 1
+  },
+  "split": {
+    "key": "assets/vo-split.mp3",
+    "durationSec": 8.48,
+    "words": [
+      {
+        "word": "If",
+        "startSec": 0,
+        "endSec": 0.16
+      },
+      {
+        "word": "it",
+        "startSec": 0.2,
+        "endSec": 0.24
+      },
+      {
+        "word": "feels",
+        "startSec": 0.32,
+        "endSec": 0.56
+      },
+      {
+        "word": "too",
+        "startSec": 0.64,
+        "endSec": 0.72
+      },
+      {
+        "word": "big,",
+        "startSec": 0.88,
+        "endSec": 1.6
+      },
+      {
+        "word": "one",
+        "startSec": 1.68,
+        "endSec": 1.84
+      },
+      {
+        "word": "tap",
+        "startSec": 1.92,
+        "endSec": 2.24
+      },
+      {
+        "word": "breaks",
+        "startSec": 2.32,
+        "endSec": 2.64
+      },
+      {
+        "word": "it",
+        "startSec": 2.68,
+        "endSec": 2.72
+      },
+      {
+        "word": "into",
+        "startSec": 2.84,
+        "endSec": 2.96
+      },
+      {
+        "word": "tiny",
+        "startSec": 3.04,
+        "endSec": 3.36
+      },
+      {
+        "word": "steps.",
+        "startSec": 3.44,
+        "endSec": 4.2
+      },
+      {
+        "word": "Pick",
+        "startSec": 4.48,
+        "endSec": 4.56
+      },
+      {
+        "word": "up",
+        "startSec": 4.64,
+        "endSec": 4.72
+      },
+      {
+        "word": "the",
+        "startSec": 4.8,
+        "endSec": 4.84
+      },
+      {
+        "word": "clothes.",
+        "startSec": 4.88,
+        "endSec": 5.64
+      },
+      {
+        "word": "Clear",
+        "startSec": 5.84,
+        "endSec": 6.08
+      },
+      {
+        "word": "the",
+        "startSec": 6.12,
+        "endSec": 6.16
+      },
+      {
+        "word": "counter.",
+        "startSec": 6.24,
+        "endSec": 6.72
+      },
+      {
+        "word": "Load",
+        "startSec": 7.12,
+        "endSec": 7.36
+      },
+      {
+        "word": "the",
+        "startSec": 7.4,
+        "endSec": 7.44
+      },
+      {
+        "word": "dishwasher.",
+        "startSec": 7.52,
+        "endSec": 8.48
+      }
+    ],
+    "text": "If it feels too big, one tap breaks it into tiny steps. Pick up the clothes. Clear the counter. Load the dishwasher.",
+    "voiceId": "bIHbv24MWmeRgasZH58o",
+    "speed": 1
+  },
+  "focus": {
+    "key": "assets/vo-focus.mp3",
+    "durationSec": 8.32,
+    "words": [
+      {
+        "word": "Then",
+        "startSec": 0,
+        "endSec": 0.32
+      },
+      {
+        "word": "pick",
+        "startSec": 0.48,
+        "endSec": 0.64
+      },
+      {
+        "word": "just",
+        "startSec": 0.72,
+        "endSec": 0.88
+      },
+      {
+        "word": "one,",
+        "startSec": 1.04,
+        "endSec": 1.52
+      },
+      {
+        "word": "and",
+        "startSec": 1.6,
+        "endSec": 1.68
+      },
+      {
+        "word": "press",
+        "startSec": 1.76,
+        "endSec": 1.92
+      },
+      {
+        "word": "start.",
+        "startSec": 2,
+        "endSec": 2.48
+      },
+      {
+        "word": "Foco",
+        "startSec": 2.96,
+        "endSec": 3.36
+      },
+      {
+        "word": "stays",
+        "startSec": 3.44,
+        "endSec": 3.76
+      },
+      {
+        "word": "with",
+        "startSec": 3.84,
+        "endSec": 3.92
+      },
+      {
+        "word": "you.",
+        "startSec": 4,
+        "endSec": 4.24
+      },
+      {
+        "word": "A",
+        "startSec": 4.64,
+        "endSec": 4.68
+      },
+      {
+        "word": "timer,",
+        "startSec": 4.72,
+        "endSec": 5.44
+      },
+      {
+        "word": "a",
+        "startSec": 5.48,
+        "endSec": 5.52
+      },
+      {
+        "word": "calm",
+        "startSec": 5.6,
+        "endSec": 5.84
+      },
+      {
+        "word": "sound,",
+        "startSec": 5.92,
+        "endSec": 6.56
+      },
+      {
+        "word": "and",
+        "startSec": 6.64,
+        "endSec": 6.72
+      },
+      {
+        "word": "one",
+        "startSec": 6.88,
+        "endSec": 7.04
+      },
+      {
+        "word": "thing",
+        "startSec": 7.12,
+        "endSec": 7.36
+      },
+      {
+        "word": "on",
+        "startSec": 7.4,
+        "endSec": 7.44
+      },
+      {
+        "word": "the",
+        "startSec": 7.52,
+        "endSec": 7.56
+      },
+      {
+        "word": "screen.",
+        "startSec": 7.6,
+        "endSec": 8.32
+      }
+    ],
+    "text": "Then pick just one, and press start. Foco stays with you. A timer, a calm sound, and one thing on the screen.",
+    "voiceId": "bIHbv24MWmeRgasZH58o",
+    "speed": 1
+  },
+  "done": {
+    "key": "assets/vo-done.mp3",
+    "durationSec": 3.84,
+    "words": [
+      {
+        "word": "Three",
+        "startSec": 0,
+        "endSec": 0.24
+      },
+      {
+        "word": "minutes",
+        "startSec": 0.32,
+        "endSec": 0.56
+      },
+      {
+        "word": "in,",
+        "startSec": 0.64,
+        "endSec": 1.12
+      },
+      {
+        "word": "you've",
+        "startSec": 1.2,
+        "endSec": 1.36
+      },
+      {
+        "word": "started.",
+        "startSec": 1.6,
+        "endSec": 2.04
+      },
+      {
+        "word": "And",
+        "startSec": 2.24,
+        "endSec": 2.48
+      },
+      {
+        "word": "that",
+        "startSec": 2.56,
+        "endSec": 2.64
+      },
+      {
+        "word": "was",
+        "startSec": 2.72,
+        "endSec": 2.8
+      },
+      {
+        "word": "the",
+        "startSec": 2.88,
+        "endSec": 2.96
+      },
+      {
+        "word": "hard",
+        "startSec": 3.08,
+        "endSec": 3.2
+      },
+      {
+        "word": "part.",
+        "startSec": 3.28,
+        "endSec": 3.84
+      }
+    ],
+    "text": "Three minutes in, you've started. And that was the hard part.",
+    "voiceId": "bIHbv24MWmeRgasZH58o",
+    "speed": 1
+  },
+  "end": {
+    "key": "assets/vo-end.mp3",
+    "durationSec": 4.16,
+    "words": [
+      {
+        "word": "Can't",
+        "startSec": 0,
+        "endSec": 0.24
+      },
+      {
+        "word": "start?",
+        "startSec": 0.32,
+        "endSec": 1.04
+      },
+      {
+        "word": "Start",
+        "startSec": 1.12,
+        "endSec": 1.36
+      },
+      {
+        "word": "with",
+        "startSec": 1.44,
+        "endSec": 1.52
+      },
+      {
+        "word": "Foco.",
+        "startSec": 1.6,
+        "endSec": 2.32
+      },
+      {
+        "word": "It's",
+        "startSec": 2.36,
+        "endSec": 2.48
+      },
+      {
+        "word": "on",
+        "startSec": 2.56,
+        "endSec": 2.64
+      },
+      {
+        "word": "iPhone",
+        "startSec": 2.72,
+        "endSec": 3.12
+      },
+      {
+        "word": "and",
+        "startSec": 3.2,
+        "endSec": 3.36
+      },
+      {
+        "word": "Android.",
+        "startSec": 3.44,
+        "endSec": 4.16
+      }
+    ],
+    "text": "Can't start? Start with Foco. It's on iPhone and Android.",
+    "voiceId": "bIHbv24MWmeRgasZH58o",
+    "speed": 1
+  }
+}

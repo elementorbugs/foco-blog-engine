@@ -1,0 +1,6 @@
+[{ "name": "screenzen-halo", "app": "ScreenZen Halo", "icon": "screenzen-icon.png", "line": "A $49 device that blocks your chosen apps while you're in the bedroom", "accent": "#5B5FEF", "accent2": "#A78BFA",
+   "chips": ["For your bedroom or desk", "Blocks apps when you walk in", "US shipping only"],
+   "web": { "img": "sz-halo-crop.png", "url": "screenzen.co/products/halo" } },
+ { "name": "screenzen-minimal-and-lock", "app": "ScreenZen", "icon": "screenzen-icon.png", "line": "Keep the apps, lose the feeds, and lock your own settings", "accent": "#6E6BF0", "accent2": "#FB923C",
+   "chips": ["Minimal: no Reels or Shorts", "Earn opens by breathing or reading", "Accountability partner unlock"],
+   "shots": [{ "img": "screenzen-3.jpg", "box": {"l":0.09,"t":0.27,"r":0.91,"b":1} }, { "img": "screenzen-5.jpg", "box": {"l":0.09,"t":0.27,"r":0.91,"b":1} }, { "img": "screenzen-8.jpg", "box": {"l":0.09,"t":0.27,"r":0.91,"b":1} }] }]

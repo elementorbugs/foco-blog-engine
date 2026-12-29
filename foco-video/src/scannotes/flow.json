@@ -1,0 +1,21 @@
+{
+  "edgeVoice": "en-US-AndrewNeural",
+  "edgeRate": "+8%",
+  "text": "My ADHD notes kept getting lost. So I made them do this. Here's the thing. Writing it all down feels so productive. But a notebook can't remind me of anything. So the list just sits there, and I forget it even exists. And when I finally open it? Nobody's there to help me actually start. So now I just snap a photo of my notes in FOCO. It reads every line, times each task, and puts them all straight into my day. Then it reminds me when it's time. And when a task feels too big, like cleaning the entire apartment, it breaks it into tiny three-minute steps. Then FOCO sits with me, with music, while I focus. Same notes. Except now, they actually get done.",
+  "scenes": [
+    ["My ADHD notes", "hook1"],
+    ["So I made", "hook2"],
+    ["Here's the thing", "rewind"],
+    ["But a notebook", "noremind"],
+    ["So the list", "sits"],
+    ["And when I", "nostart"],
+    ["So now I", "snap"],
+    ["It reads every", "reads"],
+    ["puts them all", "day"],
+    ["Then it reminds", "remind"],
+    ["And when a", "big"],
+    ["it breaks it", "steps"],
+    ["Then FOCO sits", "focus"],
+    ["Same notes.", "end"]
+  ]
+}

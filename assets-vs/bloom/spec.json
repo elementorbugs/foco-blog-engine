@@ -1,0 +1,6 @@
+[{ "name": "bloom-app-review-showcase", "app": "Bloom", "icon": "bl-icon.png", "line": "A steel NFC card you tap to lock and unlock distracting apps", "accent": "#111827", "accent2": "#A78BFA",
+   "chips": ["Tap the card to lock", "Schedules and 5-minute breaks", "Free app, no subscription"],
+   "shots": [{ "img": "bl-1.jpg", "box": {"l":0.1,"t":0.15,"r":0.88,"b":0.79} }, { "img": "bl-3.jpg", "box": {"l":0.16,"t":0.16,"r":0.86,"b":0.93} }, { "img": "bl-6.jpg", "box": {"l":0.16,"t":0.18,"r":0.85,"b":0.9} }] },
+ { "name": "bloom-card-pod-prices", "app": "Bloom Card", "icon": "bl-icon.png", "line": "Card $39, Pod $59 or both for $69, with a 30-day money-back guarantee", "accent": "#374151", "accent2": "#7C3AED",
+   "chips": ["Stainless steel, no battery", "iPhone and Android", "Seen on Shark Tank"],
+   "web": { "img": "pdp-crop.png", "url": "bloom.inc/pages/pdp" } }]

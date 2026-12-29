@@ -1,0 +1,666 @@
+{
+ "verified": "2026-11-15",
+ "note": "FOCO first; only apps that do not compete with FOCO. No prices. free=true only where store text says free download with a usable free tier; null = unclear. Icon paths are relative to foco-video/public.",
+ "apps": [
+  {
+   "key": "foco",
+   "name": "FOCO",
+   "iosId": 6762489184,
+   "android": "com.adiben.foco",
+   "seller": "Adi Ben Elyahu",
+   "category": "focus",
+   "jobs": [
+    "Start tasks",
+    "Tiny first steps",
+    "Beat task paralysis",
+    "Focus with a companion"
+   ],
+   "evidence": [
+    "Confirmed FOCO feature list from Adi (AI breaks a task into tiny steps; Focus Mode with the mascot sitting with you)"
+   ],
+   "free": false,
+   "icon": "factory/icons/foco.png",
+   "source": "https://apps.apple.com/app/id6762489184"
+  },
+  {
+   "key": "inflow",
+   "name": "Inflow",
+   "iosId": 1528183849,
+   "android": "inflow.adhd.productivity",
+   "seller": "Get Inflow Ltd",
+   "category": "understand",
+   "jobs": [
+    "Learn your ADHD",
+    "CBT-based lessons",
+    "Coping strategies"
+   ],
+   "evidence": [
+    "Modules: focus, time management, emotional regulation, RSD, impulsivity, phone distraction",
+    "CBT-based micro lessons, ~5 minutes a day",
+    "100+ CBT techniques / coping strategies",
+    "No (7-day trial, then subscription)"
+   ],
+   "free": false,
+   "icon": "factory/icons/inflow.png",
+   "source": "https://apps.apple.com/us/app/inflow-manage-your-adhd/id1528183849"
+  },
+  {
+   "key": "forest",
+   "name": "Forest",
+   "iosId": 866450515,
+   "android": "cc.forestapp",
+   "seller": "SEEKRTECH CO., LTD.",
+   "category": "phone",
+   "jobs": [
+    "Stay off your phone",
+    "Grow a focus tree",
+    "Block distracting apps"
+   ],
+   "evidence": [
+    "stay off the phone and a tree grows, leave early and it withers",
+    "Gamified focus timer",
+    "Block List / Allow List of distracting apps during focus"
+   ],
+   "free": true,
+   "icon": "factory/icons/forest.png",
+   "source": "https://apps.apple.com/us/app/forest-focus-for-productivity/id866450515"
+  },
+  {
+   "key": "finch",
+   "name": "Finch",
+   "iosId": 1528595748,
+   "android": "com.finch.finch",
+   "seller": "Finch Care Public Benefit Corporation",
+   "category": "self-care",
+   "jobs": [
+    "Self-care pet",
+    "Tiny daily goals",
+    "Mood check-ins"
+   ],
+   "evidence": [
+    "Self-care pet that grows and goes adventuring when you complete goals",
+    "Goal tracker with small daily goals (\"Get out of bed\", \"Brush teeth\")",
+    "Mood tracker, guided bullet journaling, breathing"
+   ],
+   "free": true,
+   "icon": "factory/icons/finch.png",
+   "source": "https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "key": "habitica",
+   "name": "Habitica",
+   "iosId": 994882113,
+   "android": "com.habitrpg.android.habitica",
+   "seller": "HabitRPG, Inc.",
+   "category": "habits",
+   "jobs": [
+    "Gamify chores",
+    "Build habits",
+    "Earn gold and XP"
+   ],
+   "evidence": [
+    "Household chores, ADHD named explicitly in description",
+    "Habits, Dailies (repeating), To-Dos",
+    "Avatar earns gold, XP and items for real-life completions",
+    "can be fully enjoyed for free"
+   ],
+   "free": true,
+   "icon": "factory/icons/habitica.png",
+   "source": "https://apps.apple.com/us/app/habitica-gamified-taskmanager/id994882113"
+  },
+  {
+   "key": "opal",
+   "name": "Opal",
+   "iosId": 1497465230,
+   "android": "com.withopal.opal",
+   "seller": "OPAL OS CORPORATION",
+   "category": "phone",
+   "jobs": [
+    "Block distracting apps",
+    "Screen time limits",
+    "Scheduled app blocks"
+   ],
+   "evidence": [
+    "#1 App Blocker: Instantly Block apps and websites you choose",
+    "App Limits: Set daily usage limits on apps and websites",
+    "Set daily working hours, sleep and routines, block apps automatically"
+   ],
+   "free": true,
+   "icon": "factory/icons/opal.png",
+   "source": "https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "key": "freedom",
+   "name": "Freedom",
+   "iosId": 1269788228,
+   "android": "to.freedom.android2",
+   "seller": "Eighty Percent Solutions Corporation",
+   "category": "phone",
+   "jobs": [
+    "Block apps and sites",
+    "Scheduled blocking",
+    "Works on every device"
+   ],
+   "evidence": [
+    "Block distracting apps and websites so you can focus",
+    "Schedule a Freedom app blocking session to start automatically",
+    "Freedom works across all your devices"
+   ],
+   "free": null,
+   "icon": "factory/icons/freedom.png",
+   "source": "https://apps.apple.com/us/app/freedom-screen-time-control/id1269788228"
+  },
+  {
+   "key": "onesec",
+   "name": "one sec",
+   "iosId": 1532875441,
+   "android": "wtf.riedel.onesec",
+   "seller": "riedel.wtf apps S.L.",
+   "category": "phone",
+   "jobs": [
+    "Pause before scrolling",
+    "Break autopilot opens",
+    "Doom-scroll brake"
+   ],
+   "evidence": [
+    "one sec adds a short pause before distracting apps",
+    "Stop opening social media on autopilot",
+    "Doom Scroll Emergency Brake"
+   ],
+   "free": true,
+   "icon": "factory/icons/onesec.png",
+   "source": "https://apps.apple.com/us/app/one-sec-screen-time-focus/id1532875441"
+  },
+  {
+   "key": "brick",
+   "name": "Brick",
+   "iosId": 6448794069,
+   "android": "com.brickllc.brick",
+   "seller": "Brick LLC (Wisconsin)",
+   "category": "phone",
+   "jobs": [
+    "Physical app lock",
+    "Phone-free bedroom",
+    "Hard to bypass"
+   ],
+   "evidence": [
+    "Brick is a physical device that helps you block distracting apps on your phone",
+    "Brick Night automatically blocks the apps you choose when you enter your bedroom",
+    "It's a physical barrier you can't swipe out of"
+   ],
+   "free": null,
+   "icon": "factory/icons/brick.png",
+   "source": "https://apps.apple.com/us/app/brick-ditch-distractions/id6448794069"
+  },
+  {
+   "key": "bloom",
+   "name": "Bloom",
+   "iosId": 6736728158,
+   "android": "com.findyourbloom",
+   "seller": "Find Your Bloom LLC",
+   "category": "phone",
+   "jobs": [
+    "Card-locked apps",
+    "Scheduled focus",
+    "Limited breaks"
+   ],
+   "evidence": [
+    "requiring you to scan an NFC keycard to your phone to access distracting apps",
+    "Set personalized schedules for your focus periods",
+    "setting limits on the frequency and duration of your breaks"
+   ],
+   "free": null,
+   "icon": "factory/icons/bloom.png",
+   "source": "https://apps.apple.com/us/app/bloom-conquer-screen-time/id6736728158"
+  },
+  {
+   "key": "brainfm",
+   "name": "Brain.fm",
+   "iosId": 1110684238,
+   "android": "com.brainfm.app",
+   "seller": "BrainFM, Inc.",
+   "category": "focus-sound",
+   "jobs": [
+    "Focus music",
+    "ADHD mode",
+    "Pomodoro sprints"
+   ],
+   "evidence": [
+    "science-backed music that enhances focus",
+    "Now with ADHD mode!",
+    "Pomodoro mode for productivity sprints"
+   ],
+   "free": false,
+   "icon": "factory/icons/brainfm.png",
+   "source": "https://apps.apple.com/us/app/brain-fm-focus-sleep-music/id1110684238"
+  },
+  {
+   "key": "endel",
+   "name": "Endel",
+   "iosId": 1346247457,
+   "android": "com.endel.endel",
+   "seller": "Endel Sound GmbH",
+   "category": "focus-sound",
+   "jobs": [
+    "Focus soundscapes",
+    "Sleep sounds",
+    "Calming sounds"
+   ],
+   "evidence": [
+    "Focus – boosts your productivity by helping you concentrate for longer",
+    "Sleep – soothes you into a deep sleep with soft, gentle sounds",
+    "Relax – calms your mind to create feelings of comfort and safety",
+    "The Free Edition of Endel will start automatically"
+   ],
+   "free": true,
+   "icon": "factory/icons/endel.png",
+   "source": "https://apps.apple.com/us/app/endel-focus-sleep-sounds/id1346247457"
+  },
+  {
+   "key": "calm",
+   "name": "Calm",
+   "iosId": 571800810,
+   "android": "com.calm.android",
+   "seller": "Calm.com, Inc.",
+   "category": "calm",
+   "jobs": [
+    "Sleep Stories",
+    "Guided meditation",
+    "Breathing exercises"
+   ],
+   "evidence": [
+    "Fall asleep faster with Sleep Stories",
+    "Beginner meditation to advanced practice",
+    "Breathing exercises and breathwork",
+    "some of the programs and features are free forever"
+   ],
+   "free": true,
+   "icon": "factory/icons/calm.png",
+   "source": "https://apps.apple.com/us/app/calm/id571800810"
+  },
+  {
+   "key": "headspace",
+   "name": "Headspace",
+   "iosId": 493145008,
+   "android": "com.getsomeheadspace.android",
+   "seller": "Headspace Inc.",
+   "category": "calm",
+   "jobs": [
+    "Guided meditations",
+    "Sleep sounds",
+    "Quick mental resets"
+   ],
+   "evidence": [
+    "over 500+ guided meditations",
+    "guided sleep meditations, sleep sounds, sleepcasts",
+    "quick 3-minute mental resets"
+   ],
+   "free": null,
+   "icon": "factory/icons/headspace.png",
+   "source": "https://apps.apple.com/us/app/headspace-sleep-meditation/id493145008"
+  },
+  {
+   "key": "wakingup",
+   "name": "Waking Up",
+   "iosId": 1307736395,
+   "android": "org.wakingup.android",
+   "seller": "Waking Up Course, LLC",
+   "category": "calm",
+   "jobs": [
+    "Guided meditation",
+    "28-day intro course",
+    "Meditation timer"
+   ],
+   "evidence": [
+    "Daily Meditations—regular guided sessions with Sam Harris",
+    "Introductory Course—a transformative 28-day program",
+    "Meditation Timer—customize your own sessions"
+   ],
+   "free": null,
+   "icon": "factory/icons/wakingup.png",
+   "source": "https://apps.apple.com/us/app/waking-up-meditation-wisdom/id1307736395"
+  },
+  {
+   "key": "mindshift",
+   "name": "MindShift CBT",
+   "iosId": 634684825,
+   "android": "com.bstro.MindShift",
+   "seller": "247 Labs Inc",
+   "category": "calm",
+   "jobs": [
+    "CBT-based tools",
+    "Thought journal",
+    "Daily check-ins"
+   ],
+   "evidence": [
+    "science-backed tools based on Cognitive Behavioral Therapy (CBT)",
+    "a thought journal and fear ladder",
+    "daily check-ins and insights",
+    "Always Free: No subscriptions, no hidden costs"
+   ],
+   "free": true,
+   "icon": "factory/icons/mindshift.png",
+   "source": "https://apps.apple.com/us/app/mindshift-cbt-anxiety-relief/id634684825"
+  },
+  {
+   "key": "daylio",
+   "name": "Daylio",
+   "iosId": 1194023242,
+   "android": "net.daylio",
+   "seller": "Relaxio s.r.o.",
+   "category": "mood",
+   "jobs": [
+    "Log mood fast",
+    "No-typing journal",
+    "Spot your patterns"
+   ],
+   "evidence": [
+    "create your first entry in two steps",
+    "keep a private journal without having to type a single line",
+    "You can measure their impact on your mood in stats",
+    "Try this beautifully designed & stunningly simple micro-diary app right now for FREE!"
+   ],
+   "free": true,
+   "icon": "factory/icons/daylio.png",
+   "source": "https://apps.apple.com/us/app/daylio-journal-mood-tracker/id1194023242"
+  },
+  {
+   "key": "howwefeel",
+   "name": "How We Feel",
+   "iosId": 1562706384,
+   "android": "org.howwefeel.moodmeter",
+   "seller": "The How We Feel Project, Inc.",
+   "category": "mood",
+   "jobs": [
+    "Name your feelings",
+    "Regulation strategies",
+    "One-minute exercises"
+   ],
+   "evidence": [
+    "find the right word to describe how they feel",
+    "find emotional regulation strategies that will work for you",
+    "step-by-step video strategies you can do in as little as one minute",
+    "How We Feel is a free app"
+   ],
+   "free": true,
+   "icon": "factory/icons/howwefeel.png",
+   "source": "https://apps.apple.com/us/app/how-we-feel/id1562706384"
+  },
+  {
+   "key": "bearable",
+   "name": "Bearable",
+   "iosId": 1482581097,
+   "android": "com.bearable",
+   "seller": "Bearable Ltd",
+   "category": "mood",
+   "jobs": [
+    "Track mood and energy",
+    "Find your triggers",
+    "See what helps"
+   ],
+   "evidence": [
+    "Log mood, energy, stress, sleep and anxiety",
+    "shows the correlations between your symptoms and your sleep, food, weather, stress, medication and habits",
+    "work out what makes your symptoms, pain, migraine and mental health better or worse"
+   ],
+   "free": null,
+   "icon": "factory/icons/bearable.png",
+   "source": "https://apps.apple.com/us/app/bearable-symptom-tracker/id1482581097"
+  },
+  {
+   "key": "medisafe",
+   "name": "Medisafe",
+   "iosId": 573916946,
+   "android": "com.medisafe.android.client",
+   "seller": "MediSafe Inc.",
+   "category": "meds",
+   "jobs": [
+    "Med reminders",
+    "Interaction warnings",
+    "Reports for your doctor"
+   ],
+   "evidence": [
+    "Reminds you to take medication doses on time every time",
+    "See crucial drug-to-drug interaction warnings",
+    "send it to the doctor or nurse as a visual informative PDF"
+   ],
+   "free": null,
+   "icon": "factory/icons/medisafe.png",
+   "source": "https://apps.apple.com/us/app/medisafe-medication-management/id573916946"
+  },
+  {
+   "key": "sleepcycle",
+   "name": "Sleep Cycle",
+   "iosId": 320606217,
+   "android": "com.northcube.sleepcycle",
+   "seller": "Sleep Cycle AB",
+   "category": "sleep",
+   "jobs": [
+    "Smart alarm",
+    "Track your sleep",
+    "Sleep sounds"
+   ],
+   "evidence": [
+    "Wake up gently during your lightest sleep phase with our Smart Alarm clock",
+    "Track every night using patented sound technology",
+    "sleep sounds library of relaxing stories, sleepy soundscapes and guided meditations"
+   ],
+   "free": null,
+   "icon": "factory/icons/sleepcycle.png",
+   "source": "https://apps.apple.com/us/app/sleep-cycle-tracker-sounds/id320606217"
+  },
+  {
+   "key": "rise",
+   "name": "RISE",
+   "iosId": 1453884781,
+   "android": "com.risesci.nyx",
+   "seller": "Rise Science Inc",
+   "category": "sleep",
+   "jobs": [
+    "Track sleep debt",
+    "Energy levels",
+    "Habit reminders"
+   ],
+   "evidence": [
+    "the only sleep tracker that also measures your sleep debt and energy levels",
+    "habit reminders",
+    "A Paid Subscription (or free trial) is required to access the content of the app"
+   ],
+   "free": false,
+   "icon": "factory/icons/rise.png",
+   "source": "https://apps.apple.com/us/app/rise-sleep-tracker/id1453884781"
+  },
+  {
+   "key": "pokesleep",
+   "name": "Pokémon Sleep",
+   "iosId": 1579464667,
+   "android": "jp.pokemon.pokemonsleep",
+   "seller": "The Pokemon Company",
+   "category": "sleep",
+   "jobs": [
+    "Gamified sleep",
+    "Sleep tracking",
+    "Morning sleep report"
+   ],
+   "evidence": [
+    "Collect Pokémon Through Sleeping!",
+    "track your sleep!",
+    "Your sleep report contains tidbits like how long you took to fall asleep"
+   ],
+   "free": null,
+   "icon": "factory/icons/pokesleep.png",
+   "source": "https://apps.apple.com/us/app/pok%C3%A9mon-sleep/id1579464667"
+  },
+  {
+   "key": "plantnanny",
+   "name": "Plant Nanny",
+   "iosId": 1424178757,
+   "android": "com.fourdesire.plantnanny2",
+   "seller": "SPARKFUL INC.",
+   "category": "habits",
+   "jobs": [
+    "Drink water reminders",
+    "Grow cute plants",
+    "Track hydration"
+   ],
+   "evidence": [
+    "This water reminder app motivates you to drink water daily",
+    "grow adorable plants in parallel with your hydration journey",
+    "Comprehensive Hydration Tracking"
+   ],
+   "free": null,
+   "icon": "factory/icons/plantnanny.png",
+   "source": "https://apps.apple.com/us/app/plant-nanny-cute-water-tracker/id1424178757"
+  },
+  {
+   "key": "pikmin",
+   "name": "Pikmin Bloom",
+   "iosId": 1556357398,
+   "android": "com.nianticlabs.pikmin",
+   "seller": "Scopely Explore, Inc.",
+   "category": "habits",
+   "jobs": [
+    "Walk more",
+    "Shared step goals",
+    "Explore outside"
+   ],
+   "evidence": [
+    "earn rewards for going outside and exploring with friends",
+    "work towards a shared steps goal",
+    "EXPLORE your neighborhood",
+    "This app is free-to-play and offers in-game purchases"
+   ],
+   "free": true,
+   "icon": "factory/icons/pikmin.png",
+   "source": "https://apps.apple.com/us/app/pikmin-bloom-walking-game/id1556357398"
+  },
+  {
+   "key": "duolingo",
+   "name": "Duolingo",
+   "iosId": 570060128,
+   "android": "com.duolingo",
+   "seller": "Duolingo, Inc",
+   "category": "learning",
+   "jobs": [
+    "Bite-size lessons",
+    "Learn languages",
+    "Math and music too"
+   ],
+   "evidence": [
+    "quick, bite-sized lessons",
+    "learning 40+ languages",
+    "Math course",
+    "Music course",
+    "Every course is free"
+   ],
+   "free": true,
+   "icon": "factory/icons/duolingo.png",
+   "source": "https://apps.apple.com/us/app/duolingo-learn-languages/id570060128"
+  },
+  {
+   "key": "sweepy",
+   "name": "Sweepy",
+   "iosId": 1498897320,
+   "android": "app.sweepy.sweepy",
+   "seller": "Appsent (U.S.)",
+   "category": "cleaning",
+   "jobs": [
+    "Cleaning schedule",
+    "Split chores at home",
+    "Cleaning as a game"
+   ],
+   "evidence": [
+    "Create your house cleaning schedule",
+    "Distribute the workload among the residents in your home",
+    "turn your cleaning routine into a game"
+   ],
+   "free": null,
+   "icon": "factory/icons/sweepy.png",
+   "source": "https://apps.apple.com/app/id1498897320"
+  },
+  {
+   "key": "tody",
+   "name": "Tody",
+   "iosId": 595339588,
+   "android": "com.looploop.tody",
+   "seller": "Looploop IVS",
+   "category": "cleaning",
+   "jobs": [
+    "Clean what needs it",
+    "See where dirt builds",
+    "No deadlines"
+   ],
+   "evidence": [
+    "managing cleaning tasks by indicators of actual need rather than arbitrary dates",
+    "Tody visualizes dirtiness to motivate cleaning",
+    "There are no deadlines, alarms and notifications (optional)"
+   ],
+   "free": null,
+   "icon": "factory/icons/tody.png",
+   "source": "https://apps.apple.com/app/id595339588"
+  },
+  {
+   "key": "flylady",
+   "name": "FlyLady",
+   "iosId": 1115477521,
+   "android": "com.FlyLady.Premium",
+   "seller": "FLY Premium Services, inc.",
+   "category": "cleaning",
+   "jobs": [
+    "One zone a day",
+    "Daily home routines",
+    "Declutter step by step"
+   ],
+   "evidence": [
+    "a proven zone-based system",
+    "Pre-loaded Morning, Afternoon, and Evening routines",
+    "breaks it down step by step so you can clean a little each day"
+   ],
+   "free": null,
+   "icon": "factory/icons/flylady.png",
+   "source": "https://apps.apple.com/app/id1115477521"
+  },
+  {
+   "key": "chorsee",
+   "name": "Chorsee",
+   "iosId": 1611068600,
+   "android": "com.bennoland.chorsee",
+   "seller": "Boring But Good LLC",
+   "category": "cleaning",
+   "jobs": [
+    "Family chore chart",
+    "Rotate chores",
+    "Points for chores"
+   ],
+   "evidence": [
+    "a chores and allowance tracker designed for families",
+    "be set to rotate between family members",
+    "You will choose between Allowance, Points, or No Rewards"
+   ],
+   "free": null,
+   "icon": "factory/icons/chorsee.png",
+   "source": "https://apps.apple.com/app/id1611068600"
+  },
+  {
+   "key": "clutterfree",
+   "name": "Clutterfree",
+   "iosId": 1496816049,
+   "android": "com.becomingminimalist.clutterfree",
+   "seller": "Becoming Minimalist Limited Liability Company",
+   "category": "cleaning",
+   "jobs": [
+    "Room-by-room declutter plan",
+    "Declutter roadmap",
+    "Track your progress"
+   ],
+   "evidence": [
+    "receive a personalized, room-by-room plan",
+    "a personalized, step-by-step roadmap to declutter your home",
+    "Track progress, unlock achievements"
+   ],
+   "free": false,
+   "icon": "factory/icons/clutterfree.png",
+   "source": "https://apps.apple.com/app/id1496816049"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+NAME: ChatGPT
+SUBTITLE: Your everyday AI assistant
+SELLER: OpenAI OpCo, LLC
+GENRES: Productivity, Utilities | AGE: 12+ | SIZE: 282MB | LANGS: 60
+RELEASED: 2023-05-18T07:00:00Z | VERSION: 1.2026.279 (2026-10-16T15:51:32Z)
+RATING: 4.82535 from 11524846 | PRICE: Free
+PROMO: 
+IN-APP: ChatGPT Plus | $19.99 | ChatGPT Go | $8.00 | ChatGPT Pro 100 | $100.00 | 100 Credits | $4.00 | ChatGPT Pro 200 | $200.00 | ChatGPT Plus | $200.00 | ChatGPT Pro 500 | $500.00 | 500 Credits | $20.00 | 1000 Credits | $40.00 | Copyright | © 2026 OpenAI OpCo L.L.C.
+RELEASE NOTES (current): Bug fixes and small improvements.
+VERSION HISTORY: Version History Bug fixes and small improvements. 1.2026.279 5d ago Bug fixes and small improvements. 1.2026.272 Oct 6 Bug fixes and small improvements. 1.2026.267 Oct 2 Bug fixes and small improvements. 1.2026.266 Sep 30 Bug fixes and small improvements. 1.2026.265 Sep 29 Bug fixes and small improvements. 1.2026.258 Sep 23 Bug fixes and small improvements. 1.2026.251 Sep 18 Bug fixes and small improvements. 1.2026.244 Sep 8 Bug fixes and small improvements. 1.2026.237 Sep 1 Bug fixes and small improvements. 1.2026.230
+
+DESCRIPTION (1339 chars):
+Introducing ChatGPT for iOS: OpenAI’s latest advancements at your fingertips.
+
+This official app is free, syncs your history across devices, and brings you the latest from OpenAI, including the new image generator.
+
+With ChatGPT in your pocket, you’ll find:
+
+· Image generation–Generate original images from a description, or transform existing ones with a few simple words. 
+· Advanced Voice Mode–Tap the soundwave icon to have a real-time convo on the go. Settle a dinner table debate, or practice a new language. 
+· Photo upload—Snap or upload a picture to transcribe a handwritten recipe or get info about a landmark. 
+· Creative inspiration—Find custom birthday gift ideas or create a personalized greeting card.
+· Tailored advice—Talk through a tough situation, ask for a detailed travel itinerary, or get help crafting the perfect response. 
+· Personalized learning—Explain electricity to a dinosaur-loving kid or easily brush up yourself on a historic event.
+· Professional input—Brainstorm marketing copy or map out a business plan.
+· Instant answers—Get recipe suggestions when you only have a few ingredients.
+
+Join hundreds of millions of users and try the app captivating the world. Download ChatGPT today.
+
+Terms of service & privacy policy:
+https://openai.com/policies/terms-of-use
+https://openai.com/policies/privacy-policy

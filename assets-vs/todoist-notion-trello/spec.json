@@ -1,0 +1,8 @@
+[
+ {"name":"todoist-vs-notion-notion","app":"Notion","icon":"C:/Users/USER/foco website/foco-video/public/apps/notion-icon.png","line":"A blank workspace you build yourself","accent":"#9B9A97",
+  "chips":["Free for personal use","Pages, databases, templates","Notion AI on Business"],
+  "shots":[{"img":"C:/Users/USER/foco website/foco-video/public/apps/notion-2.png","top":0.27,"bottom":1},{"img":"C:/Users/USER/foco website/foco-video/public/apps/notion-3.png","top":0.27,"bottom":1},{"img":"C:/Users/USER/foco website/foco-video/public/apps/notion-6.png","top":0.27,"bottom":1}]},
+ {"name":"todoist-vs-trello-trello","app":"Trello","icon":"C:/Users/USER/foco website/foco-video/public/apps/trello-icon.png","line":"Tasks as cards you drag across boards","accent":"#0C66E4",
+  "chips":["Free: 10 boards","Inbox + kanban boards","Planner on Standard"],
+  "shots":[{"img":"C:/Users/USER/foco website/foco-video/public/apps/trello-2.png","top":0,"bottom":0.72},{"img":"C:/Users/USER/foco website/foco-video/public/apps/trello-3.png","top":0.2,"bottom":0.98},{"img":"C:/Users/USER/foco website/foco-video/public/apps/trello-5.png","top":0.24,"bottom":0.92}]}
+]

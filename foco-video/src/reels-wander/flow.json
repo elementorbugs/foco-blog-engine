@@ -1,0 +1,6 @@
+{
+  "edgeVoice": "en-US-AndrewNeural",
+  "edgeRate": "+8%",
+  "text": "Ever notice this pattern? Someone with ADHD starts the conversation. They're excited, they have a great story, and they're the one talking. Then, halfway through their own sentence, their brain walks through a side door. Wait, what was I saying? Now they're three topics away, and their friend is just politely waiting. It's not rudeness. It's a brain that follows every interesting door it passes. So if your friend with ADHD loses their own story, hand them back the last thing they said. They'll find their way. Send this to the friend who always loses the plot.",
+  "scenes": [["Ever notice this", "a0"], ["Someone with ADHD", "a1"], ["Then, halfway through", "b1"], ["Wait, what was", "b2"], ["Now they're three", "c1"], ["It's not rudeness", "c2"], ["So if your", "d1"], ["Send this to", "d2"]]
+}

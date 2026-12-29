@@ -24,7 +24,7 @@ function req(method, p, body) {
     const file = path.join(root, 'posts-new', `post-${slug}.html`);
     try { execFileSync('node', [path.join(root, 'tasks', 'review-format', 'lint.js'), file], { stdio: 'pipe' }); }
     catch (e) { console.log(`✗ ${slug}: lint failed\n${e.stdout}`); continue; }
-    const g = await req('GET', `/wp-json/wp/v2/posts?slug=${slug}&context=edit&_fields=id,content,status`);
+    const g = await req('GET', `/wp-json/wp/v2/posts?slug=${slug}&status=publish,draft,pending,private&context=edit&_fields=id,content,status`);
     const post = Array.isArray(g.data) && g.data[0];
     if (!post) { console.log(`✗ ${slug}: not found (HTTP ${g.status})`); continue; }
     const raw = post.content.raw; const i = raw.indexOf('<!--foco-light-start');

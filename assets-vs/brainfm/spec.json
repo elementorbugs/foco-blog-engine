@@ -1,0 +1,9 @@
+[{ "name": "brain-fm-review-showcase", "app": "Brain.fm", "icon": "bfm-icon.png", "line": "Focus music with fast pulses built in, for work, study and sleep", "accent": "#9B4DCA", "accent2": "#E0559B",
+   "chips": ["Focus, relax, sleep, meditate", "Pick an activity, press play", "Web, iPhone, Android, desktop"],
+   "shots": [{ "img": "bfm-2.png", "box": {"l":0.117,"t":0.32,"r":0.883,"b":1} }, { "img": "bfm-6.png", "box": {"l":0.117,"t":0.32,"r":0.883,"b":1} }, { "img": "bfm-5.png", "box": {"l":0.117,"t":0.32,"r":0.883,"b":1} }] },
+ { "name": "brain-fm-adhd-mode", "app": "Brain.fm", "icon": "bfm-icon.png", "line": "A High neural effect setting it recommends for ADHD", "accent": "#7C3AED", "accent2": "#E0559B",
+   "chips": ["Low, Medium or High effect", "Deep work, creative flow, study", "Timer and interval modes"],
+   "shots": [{ "img": "bfm-4.png", "box": {"l":0.05,"t":0.33,"r":0.95,"b":1} }, { "img": "bfm-3.png", "box": {"l":0.117,"t":0.32,"r":0.883,"b":1} }] },
+ { "name": "endel-brain-fm-alternative", "app": "Endel", "icon": "endel-icon.png", "line": "AI soundscapes that shift with time of day, with a free edition", "accent": "#5B6B8C", "accent2": "#F2994A",
+   "chips": ["Free edition + Premium", "Focus, sleep, relax, move", "Apple Watch and offline"],
+   "shots": [{ "img": "endel-3.jpg", "box": {"l":0.09,"t":0.2,"r":0.91,"b":0.97} }, { "img": "endel-6.jpg", "box": {"l":0.09,"t":0.2,"r":0.91,"b":0.72} }] }]

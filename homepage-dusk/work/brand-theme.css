@@ -1,0 +1,86 @@
+/* ===== FOCO brand theme (tokens from foco-theme/style.css): one dark world, violet light, orange for wins ===== */
+:root{--bg:#040208;--bg-2:#0a0410;--card:#100822;--card-2:#160c2e;--stroke:rgba(167,139,250,.18);--stroke-2:rgba(167,139,250,.4);--primary-soft:rgba(124,58,237,.18);--muted:#B8B0CC;--muted-2:#7d738f;
+  --paper:#0a0410;--haze:#040208;--ink:#fff;--ink-2:#B8B0CC}
+body{background:var(--bg);color:#fff}
+.lead{color:var(--muted)}
+
+/* buttons: violet is the action, white the quiet one */
+.btn-ink{background:var(--violet);color:#fff;box-shadow:0 8px 28px rgba(124,58,237,.45)}
+.btn-ink:hover{background:#8b4cf6}
+.btn-ink .arr{background:rgba(255,255,255,.18)}
+.btn-white{box-shadow:0 6px 24px rgba(0,0,0,.35)}
+
+/* hero: a night sky that warms to violet at the horizon */
+.hero{background:radial-gradient(70% 55% at 50% 105%,rgba(124,58,237,.75),transparent 70%),radial-gradient(40% 30% at 85% 20%,rgba(167,139,250,.14),transparent 70%),linear-gradient(180deg,#040208 0%,#0d0520 30%,#1a0a2e 55%,#2d1257 78%,#4c1d95 100%)}
+.cloud{background:#a78bfa;opacity:.10!important;filter:blur(60px)}
+.c3,.c4{opacity:.16!important}
+.stars{opacity:.9}
+.hero h1{text-shadow:0 10px 80px rgba(124,58,237,.45)}
+.glass{background:rgba(22,12,46,.6);box-shadow:inset 0 0 0 1px var(--stroke-2),0 24px 60px rgba(0,0,0,.45);color:#fff}
+.fc small{color:var(--muted)}
+.fc2 b{color:var(--orange)}
+.play{background:var(--violet)}
+.dock{background:rgba(10,4,16,.72);box-shadow:inset 0 0 0 1px var(--stroke),0 20px 50px rgba(0,0,0,.45)}
+
+/* sheets are the lifted surface (--bg-2) sliding over the sky */
+.sheet{background:var(--bg-2);box-shadow:0 -1px 0 var(--stroke)}
+.chip{background:var(--card-2);box-shadow:inset 0 0 0 1px var(--stroke-2)}
+
+/* feature cards: a horizontal row of proportional cards, scrolls sideways when it doesn't fit */
+.feats{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:var(--pad);padding-bottom:150px;scrollbar-width:none;margin:0 auto}
+.feats::-webkit-scrollbar{display:none}
+.feat{flex:0 0 calc((100% - 48px)/4);min-width:270px;aspect-ratio:3/4;scroll-snap-align:start}
+.feat p{opacity:1;transform:none}
+.feat::before{background:linear-gradient(180deg,rgba(4,2,8,.6),rgba(4,2,8,0) 36%,rgba(4,2,8,.25) 66%,rgba(4,2,8,.75))}
+.fnav{display:none;gap:8px;justify-content:flex-end;margin:-130px var(--pad) 90px}
+.fnav button{width:44px;height:44px;border-radius:50%;background:var(--card-2);box-shadow:inset 0 0 0 1px var(--stroke-2);color:#fff;font-size:16px;transition:background .3s,transform .4s var(--ease)}
+.fnav button:hover{background:var(--violet);transform:translateY(-2px)}
+.feats.scrolls+.fnav{display:flex}
+.feats.scrolls{padding-bottom:150px}
+
+/* one tiny step: the orb rises out of the dark */
+.haze{background:var(--bg)}
+.orb{background:radial-gradient(closest-side,rgba(139,92,246,.78) 0%,rgba(124,58,237,.62) 22%,rgba(109,40,217,.42) 42%,rgba(76,29,149,.24) 62%,rgba(45,18,87,.1) 80%,rgba(4,2,8,0) 100%);filter:blur(48px)}
+.haze .pin{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14%,#000 86%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 14%,#000 86%,transparent 100%)}
+.haze .mini{bottom:16vh}
+
+/* night chapter: from the lifted surface into deep night and back up to violet */
+.night{background:radial-gradient(60% 30% at 50% 100%,rgba(124,58,237,.55),transparent 70%),linear-gradient(180deg,#040208 0%,#0a0410 35%,#0d0520 60%,#1a0a2e 82%,#2d1257 100%)}
+.mpanel{background:linear-gradient(160deg,rgba(167,139,250,.1),rgba(255,255,255,.02));box-shadow:inset 0 0 0 1px var(--stroke)}
+.glist li{color:rgba(184,176,204,.25)}
+.fact.light{background:var(--card);color:#fff;box-shadow:inset 0 0 0 1px var(--stroke)}
+.fact.dark{background:#0a0410;box-shadow:inset 0 0 0 1px var(--stroke-2)}
+.fact.dark .n{color:var(--orange)}
+
+/* sounds, voice, pricing, faq */
+.sc small,.q .who,.rate small{color:var(--muted)}
+.sc .ph{box-shadow:inset 0 0 0 1px var(--stroke)}
+.rate .st{color:var(--orange)}
+.q{background:var(--card);box-shadow:inset 0 0 0 1px var(--stroke)}
+.q .tag{background:var(--primary-soft);color:var(--lilac)}
+.q .who b{color:#fff}
+.q .who img{background:var(--primary-soft)}
+.marq{mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.tog{background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px var(--stroke)}
+.tog button{color:var(--muted)}
+.tog button.on{background:#fff;color:#0a0410}
+.plan{background:var(--card);box-shadow:inset 0 0 0 1px var(--stroke);color:#fff}
+.plan .k small{background:var(--primary-soft);color:var(--lilac)}
+.plan .price small{color:var(--muted)}
+.plan ul{color:#e9e3ff}
+.plan li::before{background-color:var(--primary-soft)}
+.plan.best{background:linear-gradient(180deg,#1a0a2e,#0a0410 70%);box-shadow:inset 0 0 0 1.5px var(--stroke-2),0 30px 80px rgba(124,58,237,.3)}
+details{background:var(--card);box-shadow:inset 0 0 0 1px var(--stroke)}
+details[open]{box-shadow:inset 0 0 0 1px var(--stroke-2),0 20px 50px rgba(0,0,0,.35)}
+summary i{background:var(--primary-soft)}
+summary i::before,summary i::after{background:var(--lilac)}
+details p{color:var(--muted)}
+details p a{color:var(--lilac)}
+
+/* footer keeps the brand's night, lit from the planet */
+.final{background:radial-gradient(120% 70% at 50% 105%,#7C3AED 0%,#4c1d95 28%,#1a0a2e 55%,#040208 82%),#040208;box-shadow:0 -1px 0 var(--stroke)}
+
+@media (max-width:760px){
+  .feat{flex-basis:78%;min-width:0}
+  .fnav{display:none!important}
+}

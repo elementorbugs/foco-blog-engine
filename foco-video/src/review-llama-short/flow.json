@@ -1,0 +1,14 @@
+{
+  "edgeVoice": "en-US-AndrewNeural",
+  "edgeRate": "+6%",
+  "text": "Llama Life puts a countdown on every task, and for ADHD time blindness, that's genuinely useful. You see when your whole list will be done, you get confetti for every finish, and it shows the time you planned next to the time you spent. But it works best when your steps are already clear, and there's no free plan. If you can't start the task at all, try FOCO. It breaks the task into tiny steps and sits with you while you focus. The link is in the description.",
+  "scenes": [
+    ["Llama Life puts", "hook"],
+    ["You see when", "finish"],
+    ["you get confetti", "fun"],
+    ["and it shows", "spent"],
+    ["But it works", "short"],
+    ["If you can't", "foco"],
+    ["The link is", "cta"]
+  ]
+}

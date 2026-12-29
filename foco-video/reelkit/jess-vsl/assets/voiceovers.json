@@ -1,0 +1,894 @@
+{
+  "hook": {
+    "key": "assets/vo-hook.mp3",
+    "durationSec": 5.2,
+    "words": [
+      {
+        "word": "My",
+        "startSec": 0,
+        "endSec": 0.24
+      },
+      {
+        "word": "toddler",
+        "startSec": 0.28,
+        "endSec": 0.72
+      },
+      {
+        "word": "napped",
+        "startSec": 0.8,
+        "endSec": 1.04
+      },
+      {
+        "word": "for",
+        "startSec": 1.12,
+        "endSec": 1.36
+      },
+      {
+        "word": "two",
+        "startSec": 1.52,
+        "endSec": 1.68
+      },
+      {
+        "word": "hours",
+        "startSec": 1.92,
+        "endSec": 2.32
+      },
+      {
+        "word": "today.",
+        "startSec": 2.56,
+        "endSec": 3.2
+      },
+      {
+        "word": "And",
+        "startSec": 3.28,
+        "endSec": 3.36
+      },
+      {
+        "word": "I",
+        "startSec": 3.48,
+        "endSec": 3.6
+      },
+      {
+        "word": "didn't",
+        "startSec": 3.68,
+        "endSec": 3.92
+      },
+      {
+        "word": "start",
+        "startSec": 4.08,
+        "endSec": 4.24
+      },
+      {
+        "word": "anything.",
+        "startSec": 4.32,
+        "endSec": 5.2
+      }
+    ],
+    "text": "My toddler napped for two hours today. And I didn't start anything.",
+    "voiceId": "EXAVITQu4vr4xnSDxMaL",
+    "speed": 1
+  },
+  "nap": {
+    "key": "assets/vo-nap.mp3",
+    "durationSec": 8.56,
+    "words": [
+      {
+        "word": "It's",
+        "startSec": 0,
+        "endSec": 0.24
+      },
+      {
+        "word": "one",
+        "startSec": 0.32,
+        "endSec": 0.4
+      },
+      {
+        "word": "in",
+        "startSec": 0.48,
+        "endSec": 0.52
+      },
+      {
+        "word": "the",
+        "startSec": 0.56,
+        "endSec": 0.64
+      },
+      {
+        "word": "afternoon.",
+        "startSec": 0.72,
+        "endSec": 1.44
+      },
+      {
+        "word": "She's",
+        "startSec": 1.84,
+        "endSec": 2
+      },
+      {
+        "word": "asleep.",
+        "startSec": 2.08,
+        "endSec": 2.72
+      },
+      {
+        "word": "The",
+        "startSec": 3.12,
+        "endSec": 3.2
+      },
+      {
+        "word": "client",
+        "startSec": 3.28,
+        "endSec": 3.6
+      },
+      {
+        "word": "proposal",
+        "startSec": 3.88,
+        "endSec": 4.16
+      },
+      {
+        "word": "is",
+        "startSec": 4.24,
+        "endSec": 4.32
+      },
+      {
+        "word": "due",
+        "startSec": 4.4,
+        "endSec": 4.48
+      },
+      {
+        "word": "tomorrow.",
+        "startSec": 4.56,
+        "endSec": 5.28
+      },
+      {
+        "word": "I",
+        "startSec": 5.76,
+        "endSec": 5.92
+      },
+      {
+        "word": "sat",
+        "startSec": 6.04,
+        "endSec": 6.16
+      },
+      {
+        "word": "down",
+        "startSec": 6.24,
+        "endSec": 6.32
+      },
+      {
+        "word": "to",
+        "startSec": 6.4,
+        "endSec": 6.48
+      },
+      {
+        "word": "start,",
+        "startSec": 6.56,
+        "endSec": 7.36
+      },
+      {
+        "word": "and",
+        "startSec": 7.44,
+        "endSec": 7.52
+      },
+      {
+        "word": "I",
+        "startSec": 7.6,
+        "endSec": 7.68
+      },
+      {
+        "word": "waited.",
+        "startSec": 7.76,
+        "endSec": 8.56
+      }
+    ],
+    "text": "It's one in the afternoon. She's asleep. The client proposal is due tomorrow. I sat down to start, and I waited.",
+    "voiceId": "EXAVITQu4vr4xnSDxMaL",
+    "speed": 1
+  },
+  "waiting": {
+    "key": "assets/vo-waiting.mp3",
+    "durationSec": 8.4,
+    "words": [
+      {
+        "word": "Waited",
+        "startSec": 0,
+        "endSec": 0.4
+      },
+      {
+        "word": "for",
+        "startSec": 0.48,
+        "endSec": 0.56
+      },
+      {
+        "word": "what?",
+        "startSec": 0.72,
+        "endSec": 1.36
+      },
+      {
+        "word": "For",
+        "startSec": 1.6,
+        "endSec": 1.76
+      },
+      {
+        "word": "her",
+        "startSec": 1.84,
+        "endSec": 1.92
+      },
+      {
+        "word": "to",
+        "startSec": 1.96,
+        "endSec": 2
+      },
+      {
+        "word": "wake",
+        "startSec": 2.08,
+        "endSec": 2.24
+      },
+      {
+        "word": "up.",
+        "startSec": 2.32,
+        "endSec": 2.64
+      },
+      {
+        "word": "For",
+        "startSec": 2.96,
+        "endSec": 3.04
+      },
+      {
+        "word": "the",
+        "startSec": 3.12,
+        "endSec": 3.16
+      },
+      {
+        "word": "school",
+        "startSec": 3.2,
+        "endSec": 3.52
+      },
+      {
+        "word": "to",
+        "startSec": 3.6,
+        "endSec": 3.68
+      },
+      {
+        "word": "call.",
+        "startSec": 3.84,
+        "endSec": 4.08
+      },
+      {
+        "word": "For",
+        "startSec": 4.48,
+        "endSec": 4.56
+      },
+      {
+        "word": "the",
+        "startSec": 4.64,
+        "endSec": 4.72
+      },
+      {
+        "word": "next",
+        "startSec": 4.8,
+        "endSec": 5.04
+      },
+      {
+        "word": "thing.",
+        "startSec": 5.12,
+        "endSec": 5.68
+      },
+      {
+        "word": "It",
+        "startSec": 5.92,
+        "endSec": 6
+      },
+      {
+        "word": "has",
+        "startSec": 6.08,
+        "endSec": 6.24
+      },
+      {
+        "word": "a",
+        "startSec": 6.28,
+        "endSec": 6.32
+      },
+      {
+        "word": "name.",
+        "startSec": 6.4,
+        "endSec": 7.04
+      },
+      {
+        "word": "Waiting",
+        "startSec": 7.28,
+        "endSec": 7.6
+      },
+      {
+        "word": "mode.",
+        "startSec": 7.68,
+        "endSec": 8.4
+      }
+    ],
+    "text": "Waited for what? For her to wake up. For the school to call. For the next thing. It has a name. Waiting mode.",
+    "voiceId": "EXAVITQu4vr4xnSDxMaL",
+    "speed": 1
+  },
+  "client": {
+    "key": "assets/vo-client.mp3",
+    "durationSec": 8.72,
+    "words": [
+      {
+        "word": "At",
+        "startSec": 0,
+        "endSec": 0.16
+      },
+      {
+        "word": "two",
+        "startSec": 0.24,
+        "endSec": 0.32
+      },
+      {
+        "word": "forty,",
+        "startSec": 0.48,
+        "endSec": 1.2
+      },
+      {
+        "word": "my",
+        "startSec": 1.28,
+        "endSec": 1.36
+      },
+      {
+        "word": "client",
+        "startSec": 1.44,
+        "endSec": 1.76
+      },
+      {
+        "word": "checked",
+        "startSec": 1.92,
+        "endSec": 2.08
+      },
+      {
+        "word": "in.",
+        "startSec": 2.16,
+        "endSec": 2.68
+      },
+      {
+        "word": "Nap",
+        "startSec": 2.96,
+        "endSec": 3.28
+      },
+      {
+        "word": "almost",
+        "startSec": 3.44,
+        "endSec": 3.84
+      },
+      {
+        "word": "over.",
+        "startSec": 3.92,
+        "endSec": 4.64
+      },
+      {
+        "word": "Still",
+        "startSec": 4.96,
+        "endSec": 5.28
+      },
+      {
+        "word": "nothing.",
+        "startSec": 5.44,
+        "endSec": 6.16
+      },
+      {
+        "word": "And",
+        "startSec": 6.4,
+        "endSec": 6.56
+      },
+      {
+        "word": "now",
+        "startSec": 6.68,
+        "endSec": 6.8
+      },
+      {
+        "word": "I'm",
+        "startSec": 6.88,
+        "endSec": 7.04
+      },
+      {
+        "word": "mad",
+        "startSec": 7.12,
+        "endSec": 7.2
+      },
+      {
+        "word": "at",
+        "startSec": 7.28,
+        "endSec": 7.36
+      },
+      {
+        "word": "myself",
+        "startSec": 7.48,
+        "endSec": 7.92
+      },
+      {
+        "word": "too.",
+        "startSec": 8,
+        "endSec": 8.72
+      }
+    ],
+    "text": "At two forty, my client checked in. Nap almost over. Still nothing. And now I'm mad at myself too.",
+    "voiceId": "EXAVITQu4vr4xnSDxMaL",
+    "speed": 1
+  },
+  "tried": {
+    "key": "assets/vo-tried.mp3",
+    "durationSec": 6.64,
+    "words": [
+      {
+        "word": "I've",
+        "startSec": 0,
+        "endSec": 0.24
+      },
+      {
+        "word": "tried",
+        "startSec": 0.28,
+        "endSec": 0.48
+      },
+      {
+        "word": "the",
+        "startSec": 0.56,
+        "endSec": 0.6
+      },
+      {
+        "word": "planners.",
+        "startSec": 0.64,
+        "endSec": 1.48
+      },
+      {
+        "word": "The",
+        "startSec": 1.6,
+        "endSec": 1.68
+      },
+      {
+        "word": "lists.",
+        "startSec": 1.76,
+        "endSec": 2.56
+      },
+      {
+        "word": "They",
+        "startSec": 2.72,
+        "endSec": 2.88
+      },
+      {
+        "word": "all",
+        "startSec": 2.96,
+        "endSec": 3.2
+      },
+      {
+        "word": "help",
+        "startSec": 3.28,
+        "endSec": 3.44
+      },
+      {
+        "word": "me",
+        "startSec": 3.52,
+        "endSec": 3.6
+      },
+      {
+        "word": "plan.",
+        "startSec": 3.68,
+        "endSec": 4.4
+      },
+      {
+        "word": "My",
+        "startSec": 4.64,
+        "endSec": 4.8
+      },
+      {
+        "word": "problem",
+        "startSec": 4.88,
+        "endSec": 5.36
+      },
+      {
+        "word": "is",
+        "startSec": 5.52,
+        "endSec": 5.68
+      },
+      {
+        "word": "starting.",
+        "startSec": 5.76,
+        "endSec": 6.64
+      }
+    ],
+    "text": "I've tried the planners. The lists. They all help me plan. My problem is starting.",
+    "voiceId": "EXAVITQu4vr4xnSDxMaL",
+    "speed": 1
+  },
+  "turn": {
+    "key": "assets/vo-turn.mp3",
+    "durationSec": 15.76,
+    "words": [
+      {
+        "word": "So",
+        "startSec": 0,
+        "endSec": 0.18
+      },
+      {
+        "word": "I",
+        "startSec": 0.24,
+        "endSec": 0.4
+      },
+      {
+        "word": "opened",
+        "startSec": 0.56,
+        "endSec": 0.853
+      },
+      {
+        "word": "Foco,",
+        "startSec": 0.88,
+        "endSec": 1.6
+      },
+      {
+        "word": "and",
+        "startSec": 1.72,
+        "endSec": 1.84
+      },
+      {
+        "word": "just",
+        "startSec": 2,
+        "endSec": 2.16
+      },
+      {
+        "word": "said",
+        "startSec": 2.24,
+        "endSec": 2.4
+      },
+      {
+        "word": "it",
+        "startSec": 2.44,
+        "endSec": 2.48
+      },
+      {
+        "word": "out",
+        "startSec": 2.56,
+        "endSec": 2.64
+      },
+      {
+        "word": "loud.",
+        "startSec": 2.72,
+        "endSec": 3.12
+      },
+      {
+        "word": "One",
+        "startSec": 3.52,
+        "endSec": 3.68
+      },
+      {
+        "word": "tap,",
+        "startSec": 3.76,
+        "endSec": 4.24
+      },
+      {
+        "word": "and",
+        "startSec": 4.28,
+        "endSec": 4.32
+      },
+      {
+        "word": "it",
+        "startSec": 4.4,
+        "endSec": 4.48
+      },
+      {
+        "word": "broke",
+        "startSec": 4.56,
+        "endSec": 4.8
+      },
+      {
+        "word": "the",
+        "startSec": 4.84,
+        "endSec": 4.88
+      },
+      {
+        "word": "proposal",
+        "startSec": 5.16,
+        "endSec": 5.44
+      },
+      {
+        "word": "into",
+        "startSec": 5.52,
+        "endSec": 5.76
+      },
+      {
+        "word": "tiny",
+        "startSec": 5.84,
+        "endSec": 6.16
+      },
+      {
+        "word": "steps.",
+        "startSec": 6.24,
+        "endSec": 6.92
+      },
+      {
+        "word": "Step",
+        "startSec": 7.12,
+        "endSec": 7.36
+      },
+      {
+        "word": "one",
+        "startSec": 7.52,
+        "endSec": 7.76
+      },
+      {
+        "word": "was",
+        "startSec": 7.84,
+        "endSec": 8
+      },
+      {
+        "word": "two",
+        "startSec": 8.08,
+        "endSec": 8.16
+      },
+      {
+        "word": "minutes.",
+        "startSec": 8.24,
+        "endSec": 8.88
+      },
+      {
+        "word": "Open",
+        "startSec": 9.04,
+        "endSec": 9.28
+      },
+      {
+        "word": "the",
+        "startSec": 9.32,
+        "endSec": 9.36
+      },
+      {
+        "word": "doc.",
+        "startSec": 9.44,
+        "endSec": 10
+      },
+      {
+        "word": "Then",
+        "startSec": 10.24,
+        "endSec": 10.48
+      },
+      {
+        "word": "it",
+        "startSec": 10.64,
+        "endSec": 10.72
+      },
+      {
+        "word": "stayed",
+        "startSec": 10.8,
+        "endSec": 11.04
+      },
+      {
+        "word": "with",
+        "startSec": 11.12,
+        "endSec": 11.28
+      },
+      {
+        "word": "me.",
+        "startSec": 11.36,
+        "endSec": 11.6
+      },
+      {
+        "word": "A",
+        "startSec": 11.92,
+        "endSec": 12
+      },
+      {
+        "word": "timer,",
+        "startSec": 12.08,
+        "endSec": 12.8
+      },
+      {
+        "word": "a",
+        "startSec": 12.84,
+        "endSec": 12.88
+      },
+      {
+        "word": "calm",
+        "startSec": 12.96,
+        "endSec": 13.28
+      },
+      {
+        "word": "sound,",
+        "startSec": 13.36,
+        "endSec": 14.08
+      },
+      {
+        "word": "just",
+        "startSec": 14.16,
+        "endSec": 14.4
+      },
+      {
+        "word": "that",
+        "startSec": 14.48,
+        "endSec": 14.64
+      },
+      {
+        "word": "one",
+        "startSec": 14.8,
+        "endSec": 15.04
+      },
+      {
+        "word": "step.",
+        "startSec": 15.12,
+        "endSec": 15.76
+      }
+    ],
+    "text": "So I opened Foco, and just said it out loud. One tap, and it broke the proposal into tiny steps. Step one was two minutes. Open the doc. Then it stayed with me. A timer, a calm sound, just that one step.",
+    "voiceId": "EXAVITQu4vr4xnSDxMaL",
+    "speed": 1
+  },
+  "result": {
+    "key": "assets/vo-result.mp3",
+    "durationSec": 7.28,
+    "words": [
+      {
+        "word": "Two",
+        "startSec": 0,
+        "endSec": 0.24
+      },
+      {
+        "word": "fifty-eight.",
+        "startSec": 0.32,
+        "endSec": 1.36
+      },
+      {
+        "word": "First",
+        "startSec": 1.44,
+        "endSec": 1.68
+      },
+      {
+        "word": "page",
+        "startSec": 1.76,
+        "endSec": 2
+      },
+      {
+        "word": "done.",
+        "startSec": 2.08,
+        "endSec": 2.48
+      },
+      {
+        "word": "She",
+        "startSec": 3.04,
+        "endSec": 3.2
+      },
+      {
+        "word": "woke",
+        "startSec": 3.28,
+        "endSec": 3.44
+      },
+      {
+        "word": "up",
+        "startSec": 3.52,
+        "endSec": 3.6
+      },
+      {
+        "word": "at",
+        "startSec": 3.68,
+        "endSec": 3.76
+      },
+      {
+        "word": "three",
+        "startSec": 3.92,
+        "endSec": 4.08
+      },
+      {
+        "word": "oh",
+        "startSec": 4.16,
+        "endSec": 4.32
+      },
+      {
+        "word": "five.",
+        "startSec": 4.4,
+        "endSec": 5.28
+      },
+      {
+        "word": "For",
+        "startSec": 5.36,
+        "endSec": 5.44
+      },
+      {
+        "word": "once,",
+        "startSec": 5.68,
+        "endSec": 6.16
+      },
+      {
+        "word": "I'd",
+        "startSec": 6.2,
+        "endSec": 6.4
+      },
+      {
+        "word": "started.",
+        "startSec": 6.48,
+        "endSec": 7.28
+      }
+    ],
+    "text": "Two fifty-eight. First page done. She woke up at three oh five. For once, I'd started.",
+    "voiceId": "EXAVITQu4vr4xnSDxMaL",
+    "speed": 1
+  },
+  "cta": {
+    "key": "assets/vo-cta.mp3",
+    "durationSec": 6,
+    "words": [
+      {
+        "word": "I",
+        "startSec": 0,
+        "endSec": 0.16
+      },
+      {
+        "word": "don't",
+        "startSec": 0.2,
+        "endSec": 0.4
+      },
+      {
+        "word": "need",
+        "startSec": 0.48,
+        "endSec": 0.72
+      },
+      {
+        "word": "another",
+        "startSec": 0.88,
+        "endSec": 1.04
+      },
+      {
+        "word": "to-do",
+        "startSec": 1.12,
+        "endSec": 1.52
+      },
+      {
+        "word": "list.",
+        "startSec": 1.6,
+        "endSec": 2.32
+      },
+      {
+        "word": "I",
+        "startSec": 2.36,
+        "endSec": 2.4
+      },
+      {
+        "word": "need",
+        "startSec": 2.48,
+        "endSec": 2.64
+      },
+      {
+        "word": "help",
+        "startSec": 2.76,
+        "endSec": 2.88
+      },
+      {
+        "word": "starting.",
+        "startSec": 2.96,
+        "endSec": 4.08
+      },
+      {
+        "word": "Try",
+        "startSec": 4.2,
+        "endSec": 4.32
+      },
+      {
+        "word": "Foco",
+        "startSec": 4.4,
+        "endSec": 4.8
+      },
+      {
+        "word": "at",
+        "startSec": 4.88,
+        "endSec": 4.96
+      },
+      {
+        "word": "the",
+        "startSec": 5,
+        "endSec": 5.04
+      },
+      {
+        "word": "next",
+        "startSec": 5.12,
+        "endSec": 5.28
+      },
+      {
+        "word": "nap.",
+        "startSec": 5.36,
+        "endSec": 6
+      }
+    ],
+    "text": "I don't need another to-do list. I need help starting. Try Foco at the next nap.",
+    "voiceId": "EXAVITQu4vr4xnSDxMaL",
+    "speed": 1
+  }
+}

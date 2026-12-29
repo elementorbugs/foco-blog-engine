@@ -1,0 +1,12 @@
+[{ "name": "screenzen-app-blocker", "app": "ScreenZen", "icon": "screenzen-icon.png", "line": "A free blocker that makes you wait before an app opens", "accent": "#6E6BF0", "accent2": "#A78BFA",
+   "chips": ["Free, tips optional", "Delay grows each open", "Strict blocks and bedtime"],
+   "shots": [{ "img": "screenzen-2.jpg", "box": {"l":0.09,"t":0.27,"r":0.91,"b":1} }, { "img": "screenzen-6.jpg", "box": {"l":0.09,"t":0.27,"r":0.91,"b":1} }, { "img": "screenzen-7.jpg", "box": {"l":0.09,"t":0.27,"r":0.91,"b":1} }] },
+ { "name": "one-sec-app-blocker", "app": "one sec", "icon": "onesec-icon.png", "line": "A short pause and a question before Instagram opens", "accent": "#5B5FC7", "accent2": "#E05561",
+   "chips": ["Free for one app", "Asks why you're opening it", "Strict blocker mode too"],
+   "shots": [{ "img": "onesec-3.jpg", "box": {"l":0.07,"t":0.27,"r":0.93,"b":1} }, { "img": "onesec-4.jpg", "box": {"l":0.05,"t":0.33,"r":0.95,"b":1} }] },
+ { "name": "brainrot-app-blocker", "app": "Brainrot", "icon": "brainrot-icon.png", "line": "A cute brain that decays while you doomscroll", "accent": "#38B6F0", "accent2": "#F59E8B",
+   "chips": ["Blocks apps and sites", "Brain health score", "iPhone only, subscription"],
+   "shots": [{ "img": "brainrot-1.jpg", "box": {"l":0.15,"t":0.21,"r":0.82,"b":0.86} }, { "img": "brainrot-4.jpg", "card": true, "box": {"l":0.02,"t":0.3,"r":0.98,"b":0.95} }, { "img": "brainrot-9.jpg", "box": {"l":0.06,"t":0.24,"r":0.88,"b":1} }] },
+ { "name": "freedom-app-blocker", "app": "Freedom", "icon": "freedom-icon.png", "line": "Blocks apps and websites on your phone and computer at once", "accent": "#3F7D4E", "accent2": "#A7D3A6",
+   "chips": ["iPhone, Android, Mac, Windows", "Scheduled sessions", "Locked Mode can't be ended"],
+   "shots": [{ "img": "freedom-4.jpg", "box": {"l":0.06,"t":0.3,"r":0.91,"b":1} }, { "img": "freedom-9.jpg", "box": {"l":0.09,"t":0.23,"r":0.89,"b":0.68} }] }]

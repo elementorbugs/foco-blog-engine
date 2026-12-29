@@ -1,0 +1,133 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalFrames": 564,
+  "captions": "none",
+  "soundGain": {
+    "assets/lib/music-product-film-glide/track.mp3": 1.122,
+    "assets/lib/quantum-motion-whooshes-flow-whoosh-reverse/clip.mp3": 0.7943,
+    "assets/lib/sfx-ui-soft-impact/clip.mp3": 0.7499,
+    "assets/lib/sfx-ui-bubble-pop/clip.mp3": 0.7413,
+    "assets/lib/sfx-ui-glass-tap/clip.mp3": 0.7161,
+    "assets/lib/sfx-ui-sparkle-shimmer/clip.mp3": 1.4454,
+    "assets/lib/sfx-ui-success-chime/clip.mp3": 1.4289,
+    "assets/lib/cinematic-whooshes-whoosh-rise/clip.mp3": 0.7499
+  },
+  "music": {
+    "key": "assets/lib/music-product-film-glide/track.mp3",
+    "bpm": 112,
+    "beatFrames": [
+      2,
+      18,
+      34,
+      50,
+      66,
+      82,
+      98,
+      114,
+      130,
+      146,
+      162,
+      178,
+      194,
+      210,
+      227,
+      243,
+      259,
+      275,
+      291,
+      307,
+      323,
+      339,
+      355,
+      371,
+      387,
+      403,
+      419,
+      435,
+      451,
+      467,
+      484,
+      500,
+      516,
+      532,
+      548
+    ]
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "startFrame": 0,
+      "durationFrames": 66,
+      "words": [],
+      "userAssetKeys": []
+    },
+    {
+      "id": "pile",
+      "startFrame": 66,
+      "durationFrames": 48,
+      "words": [],
+      "userAssetKeys": []
+    },
+    {
+      "id": "one",
+      "startFrame": 114,
+      "durationFrames": 16,
+      "words": [],
+      "userAssetKeys": []
+    },
+    {
+      "id": "tell",
+      "startFrame": 130,
+      "durationFrames": 80,
+      "words": [],
+      "userAssetKeys": [
+        "assets/user/a-a7c915ac-chat.png"
+      ]
+    },
+    {
+      "id": "split",
+      "startFrame": 210,
+      "durationFrames": 97,
+      "words": [],
+      "userAssetKeys": [
+        "assets/user/a-346cf38f-steps.png"
+      ]
+    },
+    {
+      "id": "focus",
+      "startFrame": 307,
+      "durationFrames": 80,
+      "words": [],
+      "userAssetKeys": [
+        "assets/user/a-3637df44-timer.png"
+      ]
+    },
+    {
+      "id": "hit",
+      "startFrame": 387,
+      "durationFrames": 16,
+      "words": [],
+      "userAssetKeys": []
+    },
+    {
+      "id": "done",
+      "startFrame": 403,
+      "durationFrames": 64,
+      "words": [],
+      "userAssetKeys": [
+        "assets/user/a-b27ee421-done.png"
+      ]
+    },
+    {
+      "id": "end",
+      "startFrame": 467,
+      "durationFrames": 97,
+      "words": [],
+      "userAssetKeys": [
+        "assets/user/a-45c54aa2-foco-icon.png"
+      ]
+    }
+  ]
+}

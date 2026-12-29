@@ -1,0 +1,3 @@
+[{ "name": "structured-app-review-showcase", "app": "Structured", "icon": "app-icon-structured.png", "line": "A visual day planner where every task is a block of time", "accent": "#F28B8B",
+   "chips": ["Free: timeline, inbox, widgets", "Pro: AI, recurring tasks, calendar import", "iPhone, iPad, Mac, Watch, Android, web"],
+   "shots": [{ "img": "structured-4.jpg", "top": 0.27, "bottom": 1, "x": 0.5 }, { "img": "structured-6.jpg", "top": 0.27, "bottom": 1, "x": 0.5 }, { "img": "structured-5.jpg", "top": 0.22, "bottom": 0.8, "x": 0.5 }] }]

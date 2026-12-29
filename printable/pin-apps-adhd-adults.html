@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="pin-base.css">
+<style>
+  h1 { top: 205px; }
+  h1 .a { font-size: 86px; }
+  h1 .b { font-size: 120px; }
+  .swoosh { top: 425px; }
+  .lede { top: 458px; }
+  .probs { position: absolute; left: 56px; right: 56px; top: 545px; display: flex; flex-direction: column; gap: 16px; }
+  .pr { display: grid; grid-template-columns: 74px 1fr auto; align-items: center; gap: 18px; background: rgba(255,255,255,0.88); border-radius: 26px; padding: 16px 20px; box-shadow: 0 12px 28px rgba(91,33,182,0.10), inset 0 0 0 2px rgba(167,139,250,0.22); }
+  .pr .ic { width: 74px; height: 74px; border-radius: 20px; display: flex; align-items: center; justify-content: center; font-size: 40px; }
+  .pr b { display: block; font-family: 'Fredoka'; font-weight: 700; font-size: 31px; line-height: 1.05; }
+  .pr span.s { font-family: 'Caveat'; font-size: 25px; color: #4A4260; }
+  .pr .apps { display: flex; align-items: center; gap: 10px; }
+  .pr .apps img { width: 62px; height: 62px; border-radius: 16px; box-shadow: 0 6px 14px rgba(0,0,0,0.12); }
+  .pr .apps .arrow { font-family: 'Fredoka'; font-weight: 700; font-size: 30px; color: #A78BFA; margin-right: 4px; }
+  .y { background: linear-gradient(160deg, #FFF3CC, #FFE7A8); } .o { background: linear-gradient(160deg, #FFE3D3, #FFD0B8); } .bl { background: linear-gradient(160deg, #DDEEFF, #C9E2FF); } .p { background: linear-gradient(160deg, #ECE2FF, #DCCBFF); } .g { background: linear-gradient(160deg, #E4F8EE, #CDEFDF); }
+  .cta { top: 1300px; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+  <symbol id="sw" viewBox="0 0 200 14"><path d="M4 10 C 50 2, 120 2, 196 7" stroke="#F5B800" stroke-width="5" fill="none" stroke-linecap="round"/></symbol>
+  <symbol id="hrt" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="#2A1F66" stroke-width="2" stroke-linejoin="round"/></symbol>
+</defs></svg>
+
+<div class="brand">FOCO</div>
+<div class="tag">Small steps.<br>A calmer, brighter you.</div>
+<div class="sticky">Pick the app<br>for YOUR<br>stuck point ♡</div>
+
+<h1><span class="a">The Best Apps</span><span class="b">for ADHD Adults</span></h1>
+<svg class="swoosh"><use href="#sw"/></svg>
+<div class="lede">9 picks, sorted by the problem you actually have</div>
+<svg class="heart" style="left:120px;top:470px;transform:rotate(-12deg)"><use href="#hrt"/></svg>
+
+<div class="probs">
+  <div class="pr"><div class="ic y emo">🧊</div><div><b>Can't start tasks</b><span class="s">you know what to do, you just can't begin</span></div><div class="apps"><span class="arrow">→</span><img src="https://www.tryfoco.com/wp-content/uploads/2026/10/app-icon-foco.png"><img src="https://www.tryfoco.com/wp-content/uploads/2026/10/app-icon-goblin-tools.png"></div></div>
+  <div class="pr"><div class="ic o emo">⏳</div><div><b>Time slips away</b><span class="s">"later" never feels real</span></div><div class="apps"><span class="arrow">→</span><img src="https://www.tryfoco.com/wp-content/uploads/2026/10/app-icon-tiimo.png"><img src="https://www.tryfoco.com/wp-content/uploads/2026/10/app-icon-structured.png"></div></div>
+  <div class="pr"><div class="ic bl emo">🦋</div><div><b>You drift off</b><span class="s">started fine, then your phone won</span></div><div class="apps"><span class="arrow">→</span><img src="https://www.tryfoco.com/wp-content/uploads/2026/10/app-icon-llama-life.png"><img src="https://www.tryfoco.com/wp-content/uploads/2026/10/app-icon-forest.png"></div></div>
+  <div class="pr"><div class="ic p emo">🧠</div><div><b>Want to understand it</b><span class="s">the pattern behind getting stuck</span></div><div class="apps"><span class="arrow">→</span><img src="https://www.tryfoco.com/wp-content/uploads/2026/10/app-icon-inflow.png"></div></div>
+  <div class="pr"><div class="ic g emo">🌱</div><div><b>Habits keep collapsing</b><span class="s">make them kind, or make them a game</span></div><div class="apps"><span class="arrow">→</span><img src="https://www.tryfoco.com/wp-content/uploads/2026/10/app-icon-finch.png"><img src="https://www.tryfoco.com/wp-content/uploads/2026/10/app-icon-habitica.png"></div></div>
+</div>
+<img class="mascot" src="mascot-clean/foco_state_2_alignment.png" style="display:none">
+<img class="mascot" src="mascot-clean/foco_state_5_completion.png" style="width:150px;right:40px;top:1150px">
+
+<div class="cta"><b>See All 9 Apps</b><span class="arr">→</span></div>
+<div class="url">tryfoco.com</div>
+<div class="note" style="left:50px;top:1300px">Free + paid<br>picks inside</div>
+</body>
+</html>

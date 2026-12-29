@@ -1,0 +1,22 @@
+  0.0-  1.8  3D and Figma for beginners.
+  1.8-  2.7  Make a box then.
+  2.7-  3.2  A what?
+  3.2-  4.6  Like the ones used for packaging.
+  4.6-  6.7  Select the faces and make it a component set.
+  6.7- 10.0  Duplicate them as instances and add the 3D transform effect to each.
+ 10.0- 12.5  Rotate the sides into position and flip the back.
+ 12.5- 15.0  Wrap all that in a frame, add 3D and tilt.
+ 15.0- 15.8  But that looks weird.
+ 15.8- 16.5  You need depth.
+ 16.5- 17.8  Which is like Z positioning.
+ 17.8- 20.9  So move the front forward and the back backwards until the edges meet.
+ 20.9- 22.5  You've got a box!
+ 22.5- 26.4  Now since we're using components you can edit them and make different designs for your boxes.
+ 26.4- 27.0  Perfect!
+ 27.0- 28.7  Now do all that again but make a shelf.
+ 28.7- 30.0  Stuck it with your boxes.
+ 30.0- 32.7  Rotate that sideways to make an aisle with a fridge on the back.
+ 32.7- 33.7  Frame everything.
+ 33.7- 35.9  And now it's time to add perspective!
+ 35.9- 37.1  Add some motion keyframes and
+ 37.1- 40.0  Wow that's three dimensional!

@@ -1,0 +1,10 @@
+# Media stays local (the repo is public): videos, frame sheets, covers
+*.mp4
+*.mov
+*.jpg
+*.png
+*.wav
+*.mp3
+*.wav
+*.ai
+*.mp3

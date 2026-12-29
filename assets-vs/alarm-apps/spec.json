@@ -1,0 +1,156 @@
+[
+ {
+  "name": "alarm-alarmy",
+  "app": "Alarmy",
+  "icon": "app-icon-alarmy.jpg",
+  "line": "The alarm only stops when you finish a mission",
+  "accent": "#FF4D4D",
+  "chips": [
+   "Math, photo, shake and squat missions",
+   "Wake-up check after you stop it",
+   "Free with paid Premium"
+  ],
+  "shots": [
+   {
+    "img": "alarmy-2.jpg",
+    "top": 0.235
+   },
+   {
+    "img": "alarmy-5.jpg",
+    "top": 0.235
+   },
+   {
+    "img": "alarmy-3.jpg",
+    "top": 0.235
+   }
+  ]
+ },
+ {
+  "name": "alarm-wayk",
+  "app": "Wayk",
+  "icon": "app-icon-wayk.jpg",
+  "line": "Mission alarm with friends and streaks",
+  "accent": "#F2A33A",
+  "chips": [
+   "Photo, pushup and make-your-bed missions",
+   "Wake up with friends",
+   "Subscription required"
+  ],
+  "shots": [
+   {
+    "img": "wayk-2.jpg",
+    "top": 0.16
+   },
+   {
+    "img": "wayk-3.jpg",
+    "top": 0.16
+   },
+   {
+    "img": "wayk-6.jpg",
+    "top": 0.16
+   }
+  ]
+ },
+ {
+  "name": "alarm-sleep-cycle",
+  "app": "Sleep Cycle",
+  "icon": "app-icon-sleepcycle.jpg",
+  "line": "Smart alarm that wakes you in a light sleep phase",
+  "accent": "#6E59D9",
+  "chips": [
+   "Smart wake-up window",
+   "Sound-based sleep tracking",
+   "Free with paid Premium"
+  ],
+  "shots": [
+   {
+    "img": "sleepcycle-3.jpg",
+    "top": 0.33
+   },
+   {
+    "img": "sleepcycle-5.jpg",
+    "top": 0.33
+   }
+  ]
+ },
+ {
+  "name": "alarm-rise",
+  "app": "RISE",
+  "icon": "app-icon-rise.jpg",
+  "line": "Tracks sleep debt and your daily energy peaks and dips",
+  "accent": "#8E3FD9",
+  "chips": [
+   "Sleep debt",
+   "Melatonin window",
+   "Habit reminders"
+  ],
+  "shots": [
+   {
+    "img": "rise-2.jpg",
+    "top": 0.17
+   },
+   {
+    "img": "rise-3.jpg",
+    "top": 0
+   },
+   {
+    "img": "rise-5.jpg",
+    "top": 0
+   }
+  ]
+ },
+ {
+  "name": "alarm-galarm",
+  "app": "Galarm",
+  "icon": "app-icon-galarm.jpg",
+  "line": "Share an alarm so a buddy knows if you missed it",
+  "accent": "#2F80ED",
+  "chips": [
+   "Buddy and group alarms",
+   "Repeating reminders",
+   "Free, cheap Premium"
+  ],
+  "shots": [
+   {
+    "img": "galarm-1.jpg",
+    "top": 0.175
+   },
+   {
+    "img": "galarm-4.jpg",
+    "top": 0.175
+   }
+  ]
+ },
+ {
+  "name": "alarm-loud",
+  "app": "Loud Alarm Clock",
+  "icon": "app-icon-loud.jpg",
+  "line": "Volume-boosted, random sounds and a no-snooze cutoff",
+  "accent": "#1F6FB2",
+  "chips": [
+   "Loudest sounds",
+   "Random sound each morning",
+   "Set a time snooze stops"
+  ],
+  "shots": [
+   {
+    "img": "loud-3.jpg",
+    "box": {
+     "l": 0.725,
+     "t": 0.06,
+     "r": 0.93,
+     "b": 1
+    }
+   },
+   {
+    "img": "loud-2.jpg",
+    "box": {
+     "l": 0.37,
+     "t": 0.12,
+     "r": 0.63,
+     "b": 1
+    }
+   }
+  ]
+ }
+]

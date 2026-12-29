@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ADHD Cleaning Schedule (Fridge Sheet) - FOCO</title>
+<style>
+  @font-face { font-family: "Fredoka"; src: url("Fredoka.ttf"); font-weight: 300 700; }
+  @font-face { font-family: "Montserrat"; src: url("Montserrat.ttf"); font-weight: 100 900; }
+  @page { size: Letter; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --ink: #1a1130;
+    --ink-2: #4a4060;
+    --primary: #7C3AED;
+    --primary-ink: #5b21b6;
+    --lilac: #F1EBFE;
+    --lilac-2: #E4D8FD;
+    --lilac-3: #C4B5FD;
+    --deep: #1E0B45;
+    --paper: #ffffff;
+  }
+
+  body { font-family: "Montserrat", Arial, sans-serif; color: var(--ink); background: var(--paper); }
+  .page { width: 8.5in; height: 11in; display: flex; flex-direction: column; overflow: hidden; position: relative; }
+  .body { padding: 0 0.55in 0.3in; display: flex; flex-direction: column; flex: 1; }
+
+  /* hero band */
+  .hero { flex-shrink: 0; position: relative; background: var(--deep); color: #fff; padding: 0.36in 0.55in 20px; overflow: hidden; border-radius: 0 0 36px 36px; }
+  .hero .ring { position: absolute; right: -40px; top: -90px; width: 420px; height: 420px; border-radius: 50%; background: #2B1263; }
+  .hero .ring2 { position: absolute; right: 60px; top: 10px; width: 250px; height: 250px; border-radius: 50%; background: #3A1A85; }
+  .hero .mascot { position: absolute; right: 30px; top: 18px; width: 250px; }
+  .pill { position: relative; display: inline-flex; background: #fff; border-radius: 999px; padding: 6px 14px 5px 10px; }
+  .pill img { height: 26px; display: block; }
+  h1 { position: relative; font-family: "Fredoka", "Montserrat", sans-serif; font-weight: 700; font-size: 60px; line-height: 0.9; letter-spacing: -1.3px; margin-top: 14px; }
+  h1 span { color: var(--lilac-3); }
+  .lede { position: relative; font-size: 14px; font-weight: 600; color: #DDD3FA; margin-top: 10px; line-height: 1.4; }
+  .lede b { color: #fff; font-weight: 800; }
+
+  .meta { display: flex; align-items: flex-end; gap: 8px; font-size: 12px; font-weight: 800; color: var(--primary-ink); }
+  .meta span { display: block; width: 150px; border-bottom: 2px solid var(--primary); height: 16px; }
+
+  h2 { font-family: "Fredoka", sans-serif; font-weight: 600; font-size: 22px; letter-spacing: -0.3px; color: var(--ink); }
+  .h2row { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 6px; }
+  .h2note { font-size: 12px; font-weight: 600; color: var(--ink-2); }
+
+  /* daily reset */
+  .daily { margin-top: 12px; background: var(--lilac); border-radius: 18px; padding: 12px 18px 8px; }
+  table { width: 100%; border-collapse: collapse; }
+  .daily th { font-size: 11.5px; font-weight: 800; color: var(--primary-ink); text-align: center; padding-bottom: 4px; width: 34px; }
+  .daily th:first-child { text-align: left; width: auto; }
+  .daily td { font-size: 13.5px; font-weight: 600; padding: 3px 0; border-top: 1.5px solid var(--lilac-2); }
+  .daily td.c { text-align: center; }
+  .dot { display: inline-block; width: 17px; height: 17px; border-radius: 50%; border: 2px solid var(--primary); background: #fff; vertical-align: middle; }
+
+  /* weekly zones */
+  .zones { margin-top: 10px; }
+  .zone { display: grid; grid-template-columns: 92px 1fr 118px; gap: 14px; align-items: center; padding: 5px 0; border-top: 1.5px solid var(--lilac-2); }
+  .zone:last-child { border-bottom: 1.5px solid var(--lilac-2); }
+  .day { font-family: "Fredoka", sans-serif; font-weight: 700; font-size: 25px; line-height: 1; color: var(--primary); }
+  .zname { font-size: 11.5px; font-weight: 800; color: var(--ink); margin-top: 3px; line-height: 1.15; }
+  .tasks { font-size: 13px; font-weight: 500; line-height: 1.35; color: var(--ink); }
+  .start { display: inline-block; margin-top: 3px; font-size: 12px; font-weight: 700; color: #fff; background: var(--primary); border-radius: 999px; padding: 2px 11px; }
+  .weeks { display: flex; gap: 6px; justify-content: flex-end; }
+  .wk { text-align: center; font-size: 9.5px; font-weight: 800; color: var(--ink-2); }
+  .box { width: 22px; height: 22px; border: 2px solid var(--primary); border-radius: 6px; margin: 0 auto 2px; background: #fff; }
+  .zone.rest .day { color: var(--ink); }
+  .zone.rest .start { background: var(--ink); }
+
+  /* bad day */
+  .bad { position: relative; margin-top: 14px; background: var(--deep); color: #fff; border-radius: 20px; padding: 14px 18px 14px 128px; display: grid; grid-template-columns: 150px 1fr; gap: 14px; align-items: center; }
+  .bad .mascot { position: absolute; left: -8px; bottom: -6px; width: 138px; }
+  .bad .bubble { position: absolute; left: 70px; top: -16px; background: #fff; color: var(--primary-ink); font-family: "Fredoka", sans-serif; font-weight: 700; font-size: 14px; padding: 4px 11px; border-radius: 999px; border: 2px solid var(--deep); }
+  .bad h2 { color: #fff; font-size: 21px; line-height: 1.05; }
+  .bad ul { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .bad li { background: #fff; color: var(--ink); border-radius: 12px; padding: 8px 9px; font-size: 12px; font-weight: 700; line-height: 1.25; display: flex; gap: 7px; align-items: flex-start; }
+  .bad li .dot { flex-shrink: 0; margin-top: 0; }
+
+  /* footer */
+  .foot { margin-top: 10px; display: flex; align-items: center; justify-content: space-between; gap: 16px; background: var(--primary); color: #fff; border-radius: 16px; padding: 10px 16px; }
+  .foot p { font-size: 12.5px; font-weight: 600; line-height: 1.35; }
+  .foot b { font-weight: 800; }
+  .foot .url { font-family: "Fredoka", sans-serif; font-weight: 600; font-size: 17px; white-space: nowrap; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="hero">
+    <div class="ring"></div><div class="ring2"></div>
+    <img class="mascot" src="mascot-cheer.png" alt="">
+    <span class="pill"><img src="foco-logo.png" alt="FOCO"></span>
+    <h1>ADHD Cleaning<br><span>Schedule</span></h1>
+    <p class="lede">One zone a day. About 20 minutes. <b>Start with the tiny step.</b></p>
+  </header>
+
+  <div class="body">
+
+
+    <section class="daily">
+      <div class="h2row"><h2>Daily 10-minute reset</h2><span class="meta">Month<span></span></span></div>
+      <table>
+        <tr><th></th><th>M</th><th>T</th><th>W</th><th>T</th><th>F</th><th>S</th><th>S</th></tr>
+        <tr><td>Dishes into the sink or dishwasher</td><td class="c"><i class="dot"></i></td><td class="c"><i class="dot"></i></td><td class="c"><i class="dot"></i></td><td class="c"><i class="dot"></i></td><td class="c"><i class="dot"></i></td><td class="c"><i class="dot"></i></td><td class="c"><i class="dot"></i></td></tr>
+        <tr><td>Wipe one counter</td><td class="c"><i class="dot"></i></td><td class="c"><i class="dot"></i></td><td class="c"><i class="dot"></i></td><td class="c"><i class="dot"></i></td><td class="c"><i class="dot"></i></td><td class="c"><i class="dot"></i></td><td class="c"><i class="dot"></i></td></tr>
+        <tr><td>Trash out of one room</td><td class="c"><i class="dot"></i></td><td class="c"><i class="dot"></i></td><td class="c"><i class="dot"></i></td><td class="c"><i class="dot"></i></td><td class="c"><i class="dot"></i></td><td class="c"><i class="dot"></i></td><td class="c"><i class="dot"></i></td></tr>
+        <tr><td>Loose clothes into one basket</td><td class="c"><i class="dot"></i></td><td class="c"><i class="dot"></i></td><td class="c"><i class="dot"></i></td><td class="c"><i class="dot"></i></td><td class="c"><i class="dot"></i></td><td class="c"><i class="dot"></i></td><td class="c"><i class="dot"></i></td></tr>
+        <tr><td>Clear one surface (table, desk or nightstand)</td><td class="c"><i class="dot"></i></td><td class="c"><i class="dot"></i></td><td class="c"><i class="dot"></i></td><td class="c"><i class="dot"></i></td><td class="c"><i class="dot"></i></td><td class="c"><i class="dot"></i></td><td class="c"><i class="dot"></i></td></tr>
+      </table>
+    </section>
+
+    <section class="zones">
+      <div class="h2row"><h2>One zone a day</h2><span class="h2note">Tick a box each week. Four weeks per sheet.</span></div>
+
+      <div class="zone"><div><div class="day">Mon</div><div class="zname">Kitchen</div></div>
+        <div><div class="tasks">Toss old food from the fridge, wipe the stovetop, sweep the floor</div><span class="start">Start here: throw away one expired thing</span></div>
+        <div class="weeks"><div class="wk"><div class="box"></div>W1</div><div class="wk"><div class="box"></div>W2</div><div class="wk"><div class="box"></div>W3</div><div class="wk"><div class="box"></div>W4</div></div></div>
+
+      <div class="zone"><div><div class="day">Tue</div><div class="zname">Bathroom</div></div>
+        <div><div class="tasks">Toilet, sink and mirror, a quick shower wipe, fresh towel</div><span class="start">Start here: spray the toilet, then walk away for 5 min</span></div>
+        <div class="weeks"><div class="wk"><div class="box"></div>W1</div><div class="wk"><div class="box"></div>W2</div><div class="wk"><div class="box"></div>W3</div><div class="wk"><div class="box"></div>W4</div></div></div>
+
+      <div class="zone"><div><div class="day">Wed</div><div class="zname">Bedroom</div></div>
+        <div><div class="tasks">Change the sheets, clear the nightstand, empty the clothes chair</div><span class="start">Start here: pull off one pillowcase</span></div>
+        <div class="weeks"><div class="wk"><div class="box"></div>W1</div><div class="wk"><div class="box"></div>W2</div><div class="wk"><div class="box"></div>W3</div><div class="wk"><div class="box"></div>W4</div></div></div>
+
+      <div class="zone"><div><div class="day">Thu</div><div class="zname">Living areas</div></div>
+        <div><div class="tasks">Clear surfaces, vacuum the middle of the room, return stray items</div><span class="start">Start here: carry one cup to the kitchen</span></div>
+        <div class="weeks"><div class="wk"><div class="box"></div>W1</div><div class="wk"><div class="box"></div>W2</div><div class="wk"><div class="box"></div>W3</div><div class="wk"><div class="box"></div>W4</div></div></div>
+
+      <div class="zone"><div><div class="day">Fri</div><div class="zname">Laundry</div></div>
+        <div><div class="tasks">Wash, dry, fold. Folded into a basket counts as done.</div><span class="start">Start here: put the basket next to the machine</span></div>
+        <div class="weeks"><div class="wk"><div class="box"></div>W1</div><div class="wk"><div class="box"></div>W2</div><div class="wk"><div class="box"></div>W3</div><div class="wk"><div class="box"></div>W4</div></div></div>
+
+      <div class="zone"><div><div class="day">Sat</div><div class="zname">Floors &amp; trash</div></div>
+        <div><div class="tasks">Vacuum the busy paths, empty every bin, take out the recycling</div><span class="start">Start here: empty the smallest bin</span></div>
+        <div class="weeks"><div class="wk"><div class="box"></div>W1</div><div class="wk"><div class="box"></div>W2</div><div class="wk"><div class="box"></div>W3</div><div class="wk"><div class="box"></div>W4</div></div></div>
+
+      <div class="zone rest"><div><div class="day">Sun</div><div class="zname">Rest &amp; reset</div></div>
+        <div><div class="tasks">Nothing required. Optional: write down supplies you're out of.</div><span class="start">Start here: look at this sheet. That's it.</span></div>
+        <div class="weeks"><div class="wk"><div class="box"></div>W1</div><div class="wk"><div class="box"></div>W2</div><div class="wk"><div class="box"></div>W3</div><div class="wk"><div class="box"></div>W4</div></div></div>
+    </section>
+
+    <section class="bad">
+      <img class="mascot" src="mascot-happy.png" alt="">
+      <span class="bubble">It counts!</span>
+      <h2>Bad day?<br>Pick just one.</h2>
+      <ul>
+        <li><i class="dot"></i>Dishes into the sink</li>
+        <li><i class="dot"></i>One bag of trash out</li>
+        <li><i class="dot"></i>Clear the bed so you can sleep</li>
+      </ul>
+    </section>
+
+    <div class="foot">
+      <p><b>Stuck on the first step?</b> FOCO breaks any chore into tiny steps<br>and sits with you while you do them.</p>
+      <span class="url">tryfoco.com</span>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

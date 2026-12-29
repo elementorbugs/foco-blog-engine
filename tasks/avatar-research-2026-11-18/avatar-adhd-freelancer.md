@@ -1,5 +1,7 @@
 # The chosen avatar: an ADHD freelancer with no boss (2026-11-18)
 
+> **Read first (Adi, 2026-11-19: "the most important file there is"):** `tasks/avatar-research-2026-11-18/strategy-avatars-positioning-2026-11.md`: the 6 sub-avatars, pain map, positioning ("own the starting moment"), messaging, creative concepts and tests. This file = their exact words; pain-bank.md = the true FOCO answer.
+
 **Who:** a freelancer / self-employed person / one-person business, with ADHD. Mom, dad or no kids.
 **The essence in one sentence:** they don't have a problem starting. They have a problem starting **what only they are asking for**.
 A client deadline? They'll finish it at 2am. Their own invoice, their own website, the email they're scared of? "Any time" = never.

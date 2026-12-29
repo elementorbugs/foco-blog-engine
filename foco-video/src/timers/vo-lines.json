@@ -1,0 +1,33 @@
+{
+  "voice": "am_michael",
+  "lines": {
+    "h1": "If your brain loses track of time, a timer sounds like the easy fix.",
+    "h2": "So we tested five ADHD timers with one task: reply to the emails I've been avoiding.",
+    "h3": "Four checks. How fast can you start? Can you see time passing? Is there sound to keep you in it? And does it know what you're working on?",
+    "h4": "Every click you see is real. One of these is ours, and we'll say which.",
+    "vt1": "First, Visual Timer. Pick twenty five minutes, press start. Two clicks.",
+    "vt2": "And there's the big idea: a disc that shrinks as time runs out. For time blindness, seeing time beats reading it.",
+    "vt3": "We didn't find a background sound or a place for the task, so you have to remember why you started.",
+    "vt4": "Best for seeing time pass. Where it breaks: it doesn't know what you're working on.",
+    "pd1": "Pomodor was the fastest. One click, and the twenty five minute focus timer is running.",
+    "pd2": "A clean ring counts down, and that's about it. No task, and we didn't find focus sounds.",
+    "pd3": "Best for when you just need the clock running. Where it breaks: nothing pulls you back when you drift.",
+    "mn1": "My Noise isn't a timer first. It's a noise machine, and a lot of people with ADHD say brown noise helps them focus.",
+    "mn2": "We picked brown, pressed play, and the sound started right away.",
+    "mn3": "There is a timer button, but each tap adds a minute, and there's no countdown to look at.",
+    "mn4": "Best for drowning out noise so you can settle in. Where it breaks: you can't see the time.",
+    "fl1": "Flocus is the prettiest. A full screen focus dashboard, and you don't need an account.",
+    "fl2": "We typed the task, so it sits right above the timer.",
+    "fl3": "Then we added rain sounds and pressed start. It took the most clicks of the four, but everything was in one place.",
+    "fl4": "Best for a calm, beautiful place to work. Where it breaks: setting up the room can start to feel like the task.",
+    "fo1": "And the last one is ours. FOCO. Same task, you judge.",
+    "fo2": "In FOCO, the task gets broken into small steps first, so the timer starts on one tiny step, not the whole inbox.",
+    "fo3": "Pick a sound, like rainy or jazzy, and hit start focus.",
+    "fo4": "A breath, a countdown, and FOCO stays on screen with you while the time runs down.",
+    "fo5": "Best for when starting is the hard part. Where it breaks: it's built for starting, not for timing long study blocks.",
+    "r1": "So, here's what our test showed.",
+    "r2": "Want to see time? Visual Timer. Just need a clock? Pomodor. Need quiet? My Noise.",
+    "r3": "Want a beautiful space? Flocus. Can't start? FOCO.",
+    "r4": "Which one would you actually use? Tell us in the comments."
+  }
+}

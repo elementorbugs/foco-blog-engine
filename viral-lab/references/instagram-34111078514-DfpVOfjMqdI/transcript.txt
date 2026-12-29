@@ -1,0 +1,14 @@
+  0.0-  4.3  Building apps for beginners. Open ChatGBT. Tell it three things. What you're making,
+  4.3-  8.2  who it's for, and what it should help them do. For me, a running app that helps people
+  8.2- 12.3  stay on pace with a quick glance. When you've got all the contacts nailed, say help me visualize
+ 12.3- 17.3  the main screens in a few different directions. Wow! Pick one and tell it what you like and
+ 17.3- 21.0  annotate what you want to change. Now say review this design against the goal and tell
+ 21.0- 24.6  me what should stand out. For my running app, I need to know is it too fast, too slow,
+ 24.6- 28.9  how far off am I? And that gives us something specific to design around. So go make those
+ 29.0- 33.5  changes yourself. Connecting Figma and saying to ChatGBT, recreate this in this Figma file with
+ 33.5- 37.2  editable design layers. So now we'll make the main instructions bigger, keep the current and
+ 37.2- 41.4  target pace together, push down these extra stats, then we'll use color to communicate the pace.
+ 41.4- 46.3  But what if you're colorblind? Add words too. Speed up. A lot. So add some iconography to
+ 46.3- 50.6  signify how much. Each design decision keep checking against does this actually help
+ 50.6- 54.6  solve the current problem. Once you're happy, copy a link to the designs. Head to ChatGBT
+ 54.6- 59.4  and say build a working prototype with these designs. Wow, that's a prototype!

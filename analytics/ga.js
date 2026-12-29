@@ -1,4 +1,4 @@
-// Ad-hoc GA4 query helper: node analytics/ga.js '<runReport JSON body>' | node analytics/ga.js meta
+// Ad-hoc GA4 query helper: node analytics/ga.js '<runReport JSON body>' | node analytics/ga.js funnel '<runFunnelReport body>' | node analytics/ga.js meta
 const fs = require("fs"), path = require("path"), crypto = require("crypto"), https = require("https");
 const SA = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "ga4-service-account.json"), "utf8"));
 const P = "properties/543983823";
@@ -16,6 +16,11 @@ const req = (method, host, p, body, headers) => new Promise((res, rej) => {
   if (process.argv[2] === "meta") {
     const m = await req("GET", "analyticsdata.googleapis.com", `/v1beta/${P}/metadata`, null, H);
     m.dimensions.filter((d) => d.apiName.startsWith("customEvent")).forEach((d) => console.log(d.apiName));
+    return;
+  }
+  if (process.argv[2] === "funnel") {
+    const f = await req("POST", "analyticsdata.googleapis.com", `/v1alpha/${P}:runFunnelReport`, process.argv[3], H);
+    for (const row of f.funnelTable.rows || []) console.log([...row.dimensionValues.map((d) => d.value), ...row.metricValues.map((m) => m.value)].join("	"));
     return;
   }
   const r = await req("POST", "analyticsdata.googleapis.com", `/v1beta/${P}:runReport`, process.argv[2], H);

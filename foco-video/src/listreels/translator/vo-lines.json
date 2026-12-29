@@ -1,0 +1,16 @@
+{
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lines": {
+    "t1": "ADHD to English. A translation guide.",
+    "t2": "I'll do it later, means: I don't know where to start.",
+    "t3": "I work better under pressure, means: panic is the only thing that gets me moving.",
+    "t4": "I just need to get in the zone, means: I'm waiting for a feeling that might not come.",
+    "t5": "I'm almost done, means: I haven't started, but I've thought about it a lot.",
+    "t6": "I'm fine, means: I've been staring at the same task for an hour.",
+    "t7": "None of these mean, I don't care. They all mean, I can't find the first step.",
+    "t8": "So FOCO translates too. Snap a photo of the mess,",
+    "t9": "and it turns it into tasks you can actually start.",
+    "t10": "One tap, and step one is waiting for you."
+  }
+}

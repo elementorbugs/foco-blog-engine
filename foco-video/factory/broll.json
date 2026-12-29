@@ -1,0 +1,314 @@
+{
+ "banned": [
+  9465063,
+  9465167
+ ],
+ "stuck-desk": [
+  {
+   "id": 8136000,
+   "file": "stuck-desk-8136000.mp4",
+   "by": "ANTONI SHKRABA production",
+   "dur": 10
+  },
+  {
+   "id": 6032160,
+   "file": "stuck-desk-6032160.mp4",
+   "by": "https://kaboompics.com/",
+   "dur": 10
+  },
+  {
+   "id": 6189270,
+   "file": "stuck-desk-6189270.mp4",
+   "by": "Anna Tarazevich",
+   "dur": 10
+  },
+  {
+   "id": 6032156,
+   "file": "stuck-desk-6032156.mp4",
+   "by": "https://kaboompics.com/",
+   "dur": 10
+  },
+  {
+   "id": 6032131,
+   "file": "stuck-desk-6032131.mp4",
+   "by": "https://kaboompics.com/",
+   "dur": 10
+  }
+ ],
+ "phone-scroll": [
+  {
+   "id": 10374888,
+   "file": "phone-scroll-10374888.mp4",
+   "by": "RDNE Stock project",
+   "dur": 8
+  },
+  {
+   "id": 8279339,
+   "file": "phone-scroll-8279339.mp4",
+   "by": "RDNE Stock project",
+   "dur": 10
+  },
+  {
+   "id": 6031853,
+   "file": "phone-scroll-6031853.mp4",
+   "by": "https://kaboompics.com/",
+   "dur": 10
+  },
+  {
+   "id": 7310865,
+   "file": "phone-scroll-7310865.mp4",
+   "by": "https://kaboompics.com/",
+   "dur": 10
+  },
+  {
+   "id": 9787494,
+   "file": "phone-scroll-9787494.mp4",
+   "by": "Marcus Aurelius",
+   "dur": 10
+  }
+ ],
+ "bed-phone": [
+  {
+   "id": 6598883,
+   "file": "bed-phone-6598883.mp4",
+   "by": "Hanna Pad",
+   "dur": 10
+  },
+  {
+   "id": 6598885,
+   "file": "bed-phone-6598885.mp4",
+   "by": "Hanna Pad",
+   "dur": 10
+  },
+  {
+   "id": 7351362,
+   "file": "bed-phone-7351362.mp4",
+   "by": "cottonbro studio",
+   "dur": 10
+  },
+  {
+   "id": 8502588,
+   "file": "bed-phone-8502588.mp4",
+   "by": "Ivan S",
+   "dur": 10
+  },
+  {
+   "id": 6941383,
+   "file": "bed-phone-6941383.mp4",
+   "by": "cottonbro studio",
+   "dur": 10
+  }
+ ],
+ "student": [
+  {
+   "id": 8086495,
+   "file": "student-8086495.mp4",
+   "by": "Ron Lach",
+   "dur": 10
+  },
+  {
+   "id": 8086494,
+   "file": "student-8086494.mp4",
+   "by": "Ron Lach",
+   "dur": 10
+  },
+  {
+   "id": 9490523,
+   "file": "student-9490523.mp4",
+   "by": "Yaroslav Shuraev",
+   "dur": 10
+  },
+  {
+   "id": 8086502,
+   "file": "student-8086502.mp4",
+   "by": "Ron Lach",
+   "dur": 10
+  },
+  {
+   "id": 6550665,
+   "file": "student-6550665.mp4",
+   "by": "Tima Miroshnichenko",
+   "dur": 10
+  }
+ ],
+ "mom-home": [
+  {
+   "id": 8670995,
+   "file": "mom-home-8670995.mp4",
+   "by": "Ron Lach",
+   "dur": 10
+  },
+  {
+   "id": 8502728,
+   "file": "mom-home-8502728.mp4",
+   "by": "Ivan S",
+   "dur": 10
+  },
+  {
+   "id": 7394182,
+   "file": "mom-home-7394182.mp4",
+   "by": "Max Vakhtbovych",
+   "dur": 10
+  },
+  {
+   "id": 7491436,
+   "file": "mom-home-7491436.mp4",
+   "by": "MART  PRODUCTION",
+   "dur": 10
+  },
+  {
+   "id": 7394185,
+   "file": "mom-home-7394185.mp4",
+   "by": "Max Vakhtbovych",
+   "dur": 10
+  }
+ ],
+ "work-laptop": [
+  {
+   "id": 7660187,
+   "file": "work-laptop-7660187.mp4",
+   "by": "Alena Darmel",
+   "dur": 10
+  },
+  {
+   "id": 8136212,
+   "file": "work-laptop-8136212.mp4",
+   "by": "ANTONI SHKRABA production",
+   "dur": 10
+  },
+  {
+   "id": 10374887,
+   "file": "work-laptop-10374887.mp4",
+   "by": "RDNE Stock project",
+   "dur": 10
+  },
+  {
+   "id": 5716223,
+   "file": "work-laptop-5716223.mp4",
+   "by": "Artem Podrez",
+   "dur": 10
+  },
+  {
+   "id": 27430390,
+   "file": "work-laptop-27430390.mp4",
+   "by": "RingTheBell.com Task Manager",
+   "dur": 10
+  }
+ ],
+ "overwhelmed": [
+  {
+   "id": 6381035,
+   "file": "overwhelmed-6381035.mp4",
+   "by": "Liza Summer",
+   "dur": 10
+  },
+  {
+   "id": 12909004,
+   "file": "overwhelmed-12909004.mp4",
+   "by": "Mizuno K",
+   "dur": 10
+  },
+  {
+   "id": 7273680,
+   "file": "overwhelmed-7273680.mp4",
+   "by": "https://kaboompics.com/",
+   "dur": 10
+  },
+  {
+   "id": 7273606,
+   "file": "overwhelmed-7273606.mp4",
+   "by": "https://kaboompics.com/",
+   "dur": 10
+  }
+ ],
+ "morning": [
+  {
+   "id": 35585215,
+   "file": "morning-35585215.mp4",
+   "by": "khezez  | خزاز",
+   "dur": 10
+  },
+  {
+   "id": 6693824,
+   "file": "morning-6693824.mp4",
+   "by": "Monstera Production",
+   "dur": 10
+  },
+  {
+   "id": 6693825,
+   "file": "morning-6693825.mp4",
+   "by": "Monstera Production",
+   "dur": 10
+  },
+  {
+   "id": 9306258,
+   "file": "morning-9306258.mp4",
+   "by": "Monstera Production",
+   "dur": 10
+  },
+  {
+   "id": 6799024,
+   "file": "morning-6799024.mp4",
+   "by": "Michelle Leman",
+   "dur": 10
+  }
+ ],
+ "messy-room": [
+  {
+   "id": 8454998,
+   "file": "messy-room-8454998.mp4",
+   "by": "Ron Lach",
+   "dur": 10
+  },
+  {
+   "id": 8453549,
+   "file": "messy-room-8453549.mp4",
+   "by": "Ron Lach",
+   "dur": 10
+  },
+  {
+   "id": 8453544,
+   "file": "messy-room-8453544.mp4",
+   "by": "Ron Lach",
+   "dur": 10
+  },
+  {
+   "id": 8453723,
+   "file": "messy-room-8453723.mp4",
+   "by": "Ron Lach",
+   "dur": 10
+  },
+  {
+   "id": 8453727,
+   "file": "messy-room-8453727.mp4",
+   "by": "Ron Lach",
+   "dur": 10
+  }
+ ],
+ "focus-write": [
+  {
+   "id": 8714745,
+   "file": "focus-write-8714745.mp4",
+   "by": "Katya Wolf",
+   "dur": 10
+  },
+  {
+   "id": 6930965,
+   "file": "focus-write-6930965.mp4",
+   "by": "Mikhail Nilov",
+   "dur": 10
+  },
+  {
+   "id": 6930230,
+   "file": "focus-write-6930230.mp4",
+   "by": "Mikhail Nilov",
+   "dur": 6
+  },
+  {
+   "id": 6391724,
+   "file": "focus-write-6391724.mp4",
+   "by": "William  Fortunato",
+   "dur": 10
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+  @page { size: letter; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; color: #26203A; background: #FFFFFF; }
+  .page { width: 8.5in; height: 11in; padding: 0.5in 0.6in; position: relative; display: flex; flex-direction: column; page-break-after: always; overflow: hidden; }
+  .page::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 7px; background: linear-gradient(90deg, #7C3AED, #A78BFA, #FB923C); }
+
+  .header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 4px; }
+  .brand-name { font-weight: 800; font-size: 18px; color: #5B21B6; letter-spacing: 0.5px; }
+  .kicker { font-size: 11px; color: #8B82A3; font-weight: 600; text-transform: uppercase; letter-spacing: 1.2px; }
+
+  h1 { font-size: 34px; color: #160F22; margin: 8px 0 2px; font-weight: 800; text-align: center; letter-spacing: -0.5px; }
+  .menu-rule { display: flex; align-items: center; gap: 12px; justify-content: center; margin: 4px 0 6px; color: #A78BFA; font-size: 11px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; }
+  .menu-rule::before, .menu-rule::after { content: ""; height: 1px; width: 1.4in; background: #D9CCF2; }
+  .subtitle { font-size: 12.5px; color: #6E6684; line-height: 1.5; margin: 0 auto 14px; max-width: 6.4in; text-align: center; }
+  .subtitle strong { color: #5B21B6; }
+
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; flex: 1; }
+  .course { border: 1.5px solid #ECE5F6; border-radius: 14px; padding: 12px 14px 10px; background: #FBF9FE; display: flex; flex-direction: column; }
+  .course.wide { grid-column: span 2; }
+  .course.warn { background: #FFF8F1; border-color: #FBD9B8; }
+  .course-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+  .course-name { font-size: 16px; font-weight: 800; color: #160F22; }
+  .course-tag { font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; color: #FFFFFF; background: #6D28D9; padding: 3px 8px; border-radius: 999px; white-space: nowrap; }
+  .warn .course-tag { background: #C2410C; }
+  .course-desc { font-size: 11px; color: #6E6684; margin: 3px 0 6px; line-height: 1.4; }
+  .course-eg { font-size: 10.5px; color: #8B82A3; font-style: italic; margin-bottom: 4px; }
+  .line { border-bottom: 1.5px dotted #C9B8E8; height: 26px; }
+
+  .footer { margin-top: 12px; padding-top: 10px; border-top: 1px solid #EEE8F7; display: flex; justify-content: space-between; align-items: center; }
+  .footer .fine { font-size: 10px; color: #8B82A3; }
+  .footer .url { font-size: 11px; color: #5B21B6; font-weight: 700; }
+
+  /* page 2 */
+  .steps { display: flex; flex-direction: column; gap: 12px; flex: 1; }
+  .step { flex: 1; display: flex; gap: 14px; border: 1.5px solid #ECE5F6; border-radius: 14px; padding: 14px 16px; background: #FBF9FE; }
+  .num { width: 38px; height: 38px; border-radius: 50%; background: #6D28D9; color: #FFFFFF; font-weight: 800; font-size: 18px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .step.go .num { background: #C2410C; }
+  .step-body { flex: 1; }
+  .step-title { font-size: 15px; font-weight: 800; color: #160F22; }
+  .step-desc { font-size: 11.5px; color: #6E6684; margin: 3px 0 4px; line-height: 1.45; }
+  .tips { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 12px; }
+  .tip { font-size: 11px; color: #4A4260; background: #F4EFFC; border-radius: 10px; padding: 9px 11px; line-height: 1.45; }
+  .tip strong { color: #5B21B6; }
+</style>
+</head>
+<body>
+  <!-- PAGE 1: blank menu -->
+  <div class="page">
+    <div class="header"><span class="brand-name">FOCO</span><span class="kicker">Free Printable</span></div>
+    <h1>My Dopamine Menu</h1>
+    <div class="menu-rule">ADHD edition</div>
+    <p class="subtitle">Fill this in on a <strong>good day</strong>, use it on a flat one. When your brain wants stimulation and can't pick, order from the menu instead of deciding from scratch.</p>
+
+    <div class="grid">
+      <div class="course">
+        <div class="course-head"><span class="course-name">Appetizers</span><span class="course-tag">2-5 min</span></div>
+        <div class="course-desc">Quick lifts that don't swallow your afternoon. Also great as a warm-up right before a hard task.</div>
+        <div class="course-eg">e.g. one song at full volume, 20 jumping jacks, cold water on your face</div>
+        <div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div>
+      </div>
+      <div class="course">
+        <div class="course-head"><span class="course-name">Entrées</span><span class="course-tag">30+ min</span></div>
+        <div class="course-desc">Bigger things that actually refill you. Worth scheduling, not just squeezing in.</div>
+        <div class="course-eg">e.g. a long walk, playing an instrument, a workout, cooking something new</div>
+        <div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div>
+      </div>
+      <div class="course">
+        <div class="course-head"><span class="course-name">Sides</span><span class="course-tag">add to a task</span></div>
+        <div class="course-desc">Stimulation you pair with a boring task so you can stay in it.</div>
+        <div class="course-eg">e.g. a podcast while folding laundry, a fidget during calls, a body double</div>
+        <div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div>
+      </div>
+      <div class="course warn">
+        <div class="course-head"><span class="course-name">Desserts</span><span class="course-tag">set a limit</span></div>
+        <div class="course-desc">Easy, fun, and easy to overdo. Write the limit next to each one.</div>
+        <div class="course-eg">e.g. scrolling (15 min timer), one episode, a game round</div>
+        <div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div>
+      </div>
+      <div class="course wide">
+        <div class="course-head"><span class="course-name">Specials</span><span class="course-tag">once in a while</span></div>
+        <div class="course-desc">Things that need planning, money or other people. Put one on the calendar so it's something to look forward to.</div>
+        <div class="course-eg">e.g. a concert, a day trip, a class you've wanted to try</div>
+        <div class="line"></div><div class="line"></div><div class="line"></div>
+      </div>
+    </div>
+
+    <div class="footer"><span class="fine">A self-help tool, not medical advice.</span><span class="url">tryfoco.com/adhd-dopamine-menu</span></div>
+  </div>
+
+  <!-- PAGE 2: starter order -->
+  <div class="page">
+    <div class="header"><span class="brand-name">FOCO</span><span class="kicker">Free Printable</span></div>
+    <h1>The Starter Order</h1>
+    <div class="menu-rule">For a task you keep avoiding</div>
+    <p class="subtitle">Most dopamine menus are about what to do <strong>after</strong> the work. This page uses the menu to get you <strong>into</strong> the work: one small lift, one side switched on, one tiny first step.</p>
+
+    <div class="steps">
+      <div class="step">
+        <div class="num">1</div>
+        <div class="step-body">
+          <div class="step-title">Pick one appetizer. Set a timer.</div>
+          <div class="step-desc">5 minutes max, then it ends. The timer is the point: an appetizer with no end turns into a dessert.</div>
+          <div class="line"></div><div class="line"></div><div class="line"></div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <div class="step-body">
+          <div class="step-title">Switch on one side before you sit down.</div>
+          <div class="step-desc">Music, a podcast, a fidget, a body double. Get it running before the task, not halfway through.</div>
+          <div class="line"></div><div class="line"></div><div class="line"></div>
+        </div>
+      </div>
+      <div class="step go">
+        <div class="num">3</div>
+        <div class="step-body">
+          <div class="step-title">Do the smallest first step. Only that.</div>
+          <div class="step-desc">Not "write the report". Open the file and type the title. If it still feels heavy, make it smaller.</div>
+          <div class="line"></div><div class="line"></div><div class="line"></div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="num">4</div>
+        <div class="step-body">
+          <div class="step-title">Book the entrée for afterwards.</div>
+          <div class="step-desc">Decide now what you get when the session ends, so the reward isn't a decision you make while tired.</div>
+          <div class="line"></div><div class="line"></div><div class="line"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tips">
+      <div class="tip"><strong>Order from paper, not your phone.</strong> Opening your phone to check the menu is how a 5-minute appetizer becomes 40 minutes of dessert.</div>
+      <div class="tip"><strong>Update it monthly.</strong> Things that worked in spring can feel flat by autumn. Cross out what's stale, add what's new.</div>
+    </div>
+
+    <div class="footer"><span class="fine">FOCO breaks a stuck task into tiny first steps for you.</span><span class="url">tryfoco.com</span></div>
+  </div>
+</body>
+</html>

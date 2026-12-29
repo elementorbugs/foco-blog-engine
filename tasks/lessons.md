@@ -20,6 +20,8 @@ Pruned quarterly. Keep under 60 lines.
 - The picker logic itself is correct: queue items get score 1e9, sort first, run 3/day in order, and drop out via the live-slug filter (`status=publish,future,draft`) as they publish. Latent risk: that fetch is `per_page=100` single-page; total live posts hit 98 on 2026-06-06, so once it passes 100 the filter will start missing slugs and may re-create dupes. Add pagination before then.
 
 ## Product accuracy (FOCO)
+- **Never remove RemindHer from posts (Adi, 2026-11-24).** I removed it from 6 live pages because it isn't in the app stores, on a one-click "Yes, until launch" in the next-step box; Adi reversed it within the hour ("you don't remove anything"). Everything was restored from the saved REST content. Changes to how Adi's own products appear on the site need a plain-text question with the exact pages listed, never a button answer.
+
 
 - **FOCO has NO free tier (Adi, 2026-10-08): the only way into the app is a 7-day free trial, then $9/mo or $59/yr.** The 2026-09-18 "manual tasks are free" fact was out of date, and I had spread it to 18 posts the same day; a 20-page sweep then fixed "free tier", "manual tasks free", "you can start free", table cells (Free plan: Yes / Free; paid Pro / Included free) and "FOCO, X and Y all have free tiers" lists. Canonical (superseded 2026-10-10, see next line): ~~"FOCO starts with a 7-day free trial, then $9/month or $59/year."~~ Before writing any free/paid claim, re-confirm with Adi even if memory has an answer.
 - **The 7-day trial is on the YEARLY plan only (Adi, 2026-10-10).** Monthly ($9) is billed right away. "7-day free trial, then $9/month or $59/year" implied monthly had a trial: a UK user bought monthly expecting it and was refunded within 30 minutes (RevenueCat: all 30 trials in 60 days were annual). Fixed on 27 pages + homepage (scripts/fix-trial-claims.js, scan: scripts/trial-claims-scan.js); review lint now rejects the phrasing. Canonical: "FOCO is $59/year with a 7-day free trial, or $9/month."
@@ -198,3 +200,21 @@ Pruned quarterly. Keep under 60 lines.
 
 ## 2026-11-23 Image cost misquoted (Google Cloud report: ~₪34 of images in a week)
 - I quoted ~$0.04/image while running gemini-3-pro-image-preview (~$0.13). Default to gemini-2.5-flash-image; Pro only when needed, with the real total stated first. gemini-image.py now prints the cost per run.
+
+## 2026-11-23 Mascot reel images look "made" (Adi on hard-easy: "the images aren't good at all, everything looks very contrived")
+- What I did: glossy soft-3D Gemini rooms + the official FOCO pasted on top + props drawn in code (flat UI rectangles on screens, PIL sticky notes, white speech bubbles, a fake phone). Three visual languages in one frame = reads as a template, not an illustration.
+- Rule: one hand in every frame. The props that tell the joke are drawn by the image model inside the scene, in the reference genre's look (flat 2D, outlines, paper grain, muted solid bg), not added as code shapes. Code adds only captions. Look at the contact sheet next to a reference frame (GIFTED/DUCK) before rendering, and ask "would this pass as one artist's drawing?"
+
+## 2026-11-24 UGC edit of the Arcads actor ad "really not good" (Adi)
+- What I made: actor + a fixed dark panel over her lower half for 20 s with a small, low-res phone recording, one generic label, purple-square icons. It copied the reference's LAYOUT (board in the lower half) without its reason (the tier list is a game the viewer wants finished), so it read as a template box, not an edit.
+- Rule: before editing a UGC ad, study 2-3 real top-performing UGC app ads (ask Adi for refs, he offered) and list their actual moves (cut rhythm, full-screen b-roll, green-screen over the app, native text, zoom cuts). Copy the moves, not one reference's layout. Show Adi 3-4 stills of the direction before rendering the whole thing.
+
+## 2026-11-24 UGC overlays look "AI generic" (Adi on video-v2: right idea to demo, but not good enough, not authentic)
+- Generic tells I used: white pill chips with emoji, a purple rounded glowing panel, Poppins everywhere, spring pop-ins, centered "designed" titles. That is the default AI motion-graphics look.
+- Authentic stack instead: native platform text (TikTok Sans, plain or white box, lowercase); the product shown as a REAL phone in hand over a real desk (Downloads/foco_paper_scan_v1.mp4, IMG_6840.mov), not a floating panel; real objects (paper list) as b-roll; hard cuts + slight handheld zoom; at most one hand-drawn arrow. No designed cards, glows, chips or emoji icons.
+
+## 2026-11-24 What WORKED: Meital Pexels inbox video (Adi: "this is excellent")
+- Authentic = real footage of ONE woman from ONE Pexels shoot (never mixed people), the approved pool voice (Sulafat) telling her day as a voiceover (no fake lip-sync), and a REAL FOCO recording of the SAME task the story is about.
+- Pick the story from the footage you already have: the task came from the recording that exists (emails), and its real step 1 ("Open your email inbox tab") became the turn of the script (she's scared to open it).
+- Check every b-roll clip frame by frame before use (a calendar clip held a pregnancy test), and check rendered frames for text over the app screen or her face.
+- **B-roll sensitive context (Adi, 2026-11-25: a V2 video used footage of an autistic girl).** Pexels clips come from themed shoots; a neutral-looking clip can belong to an autism/therapy/medical shoot. Before using any clip: read its title, look at the creator's neighbouring clips from the same shoot, and drop disability/therapy/medical/pregnancy/grief shoots and any child who isn't clearly part of the story. Never use a person with a condition as b-roll for a different story.
