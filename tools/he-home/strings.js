@@ -16,9 +16,7 @@ module.exports = {
   text: {
     // hero
     "For ADHD brains who've tried every planner, know exactly what needs doing, and still end the day without starting…": 'למי שניסה כל יומן ומתכנן, יודע בדיוק מה צריך לעשות, ועדיין מסיים את היום בלי להתחיל…',
-    'The ADHD planner that actually gets you': 'מפסיקים לדחות.',
-    'started.': 'מתחילים לעשות.',
-    'Dump the mess in your head, get one tiny step, and start in seconds.': 'מוציאים את הבלגן מהראש, מקבלים צעד אחד קטן, ומתחילים תוך שניות.',
+    'Dump the mess in your head, get one tiny step, and start in seconds.': 'קוראים לו פוקו. הוא עושה סדר וארגון ביום שלכם, מפרק כל משימה לצעדים קטנים, ועוזר לכם לשפר את הפרודוקטיביות.',
     'No setup. No guilt when you miss a day.': 'בלי הגדרות. בלי רגשות אשם כשמפספסים יום.',
     '7-day free trial': '7 ימי ניסיון חינם',
     'on the yearly plan': 'במנוי השנתי',

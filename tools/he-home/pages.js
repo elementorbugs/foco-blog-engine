@@ -17,6 +17,12 @@ module.exports = [
     title: 'FOCO בעברית', menu: 'בית', strings: 'strings.js',
     // "Do I need ADHD?" moves to second place in the FAQ, so visitors without a diagnosis see it early
     prepare(html) {
+      // Hebrew headline with its own line breaks (Adi, 2026-12-29); the English h1 has a different shape.
+      const line = (t) => '<span style="display:block;white-space:nowrap">' + t + '</span>';
+      const h1 = /<h1 style="[^"]*">The ADHD planner that actually gets you [\s\S]*?<\/h1><p class="sub" style="margin:16px 0 0">/;
+      if (!h1.test(html)) throw new Error('home: hero headline not found');
+      html = html.replace(h1, () => '<h1 style="font-size:clamp(27px,4.6vw,60px) !important;line-height:1.12 !important">' + line('היצור החמוד שיעזור לכם')
+        + ' <span class="accent" style="font-size:inherit !important;line-height:inherit !important;display:block !important;margin:0 !important;font-weight:inherit !important">' + line('להתחיל כל משימה תקועה') + ' ' + line('ולשים קץ לדחיינות.') + '</span></h1><p class="sub" style="margin:16px 0 0;text-wrap:balance">');
       const m = html.match(/<details><summary>Do I need ADHD\?<\/summary>[\s\S]*?<\/details>/);
       const first = html.match(/<details open><summary>What is task paralysis\?<\/summary>[\s\S]*?<\/details>/);
       if (!m || !first) throw new Error('home: FAQ items not found for reordering');
