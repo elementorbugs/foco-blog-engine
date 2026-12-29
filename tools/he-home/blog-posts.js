@@ -3,6 +3,12 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
+    slug: 'atzlanut', id: 7011, live: false, date: '29 בדצמבר 2026', short: 'עצלנות',
+    title: 'עצלנות, או שפשוט נתקעתם? כך מבינים מה עוצר אתכם',
+    excerpt: 'לא בטוחים אם זו עצלנות או שפשוט נתקעתם? כך מבדילים, בודקים בכמה שניות מה עוצר אתכם, ומוצאים צעד ראשון קטן.',
+    image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-atzlanut.png',
+  },
+  {
     slug: 'chok-pareto', id: 7002, live: true, date: '29 בדצמבר 2026', short: 'חוק פארטו',
     title: 'חוק פארטו (80/20): איך בוחרים ממה להתחיל',
     excerpt: 'חוק פארטו אומר שמעט גורמים מביאים את רוב התוצאה. מה זה כלל 80/20, האם הוא נכון, דוגמאות וכלי קטן שעוזר לבחור ממה להתחיל היום.',
