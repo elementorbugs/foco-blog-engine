@@ -3,6 +3,12 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
+    slug: 'kabalat-hachlatot', id: 7032, live: false, date: '29 בדצמבר 2026', short: 'קבלת החלטות',
+    title: 'קבלת החלטות: איך מחליטים גם כשקשה לבחור',
+    excerpt: 'קשה לכם להחליט? שאלה אחת שחוסכת זמן, שישה שלבים להחלטה קשה, כללים לבחירות קטנות וכלי קצר לבחירה בין שתי אפשרויות.',
+    image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-kabalat-hachlatot.png',
+  },
+  {
     slug: 'mapat-hashiva', id: 7024, live: true, date: '29 בדצמבר 2026', short: 'מפת חשיבה',
     title: 'מפת חשיבה: איך מכינים, דוגמאות ודף ריק להורדה',
     excerpt: 'איך מכינים מפת חשיבה בעשר דקות? חמישה שלבים, שתי דוגמאות, דף ריק להדפסה וכלי חינמי לבניית מפה בעברית, בלי הרשמה.',
