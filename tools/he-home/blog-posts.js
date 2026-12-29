@@ -3,7 +3,7 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
-    slug: 'hyper-focus', id: 6890, live: false, date: '29 בדצמבר 2026', short: 'היפר פוקוס',
+    slug: 'hyper-focus', id: 6890, live: true, date: '29 בדצמבר 2026', short: 'היפר פוקוס',
     title: 'היפר פוקוס: מה זה, ולמה קשה כל כך לעצור',
     excerpt: 'חמש שעות על פרויקט צדדי, ואפס על המייל? מה זה היפר פוקוס, מה הקשר ל-ADHD, ו-6 דרכים לצאת ממנו בזמן.',
     image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-hyper-focus.png',
