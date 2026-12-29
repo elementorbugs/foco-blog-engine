@@ -1,0 +1,22 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><title>דף לפירוק משימה - פוקו</title>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;800&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet"><style>
+/* Hebrew task breakdown sheet, A4 portrait. #dugma = filled example. */
+@page{size:A4;margin:0}*{box-sizing:border-box;margin:0;padding:0}body{background:#fff;color:#170d2c;font-family:Rubik,sans-serif}
+.page{width:210mm;height:296.5mm;position:relative;overflow:hidden;padding:15mm 15mm 9mm;display:flex;flex-direction:column;background:#fff}
+.disc{position:absolute;width:260px;height:260px;left:-130px;top:-150px;border-radius:50%;border:20px solid #e6ddfb}
+h1{font-family:"Frank Ruhl Libre",serif;font-weight:800;font-size:50px;line-height:1}.sub{font-size:18px;color:#5a5175;margin-top:8px}
+.b{background:#f7f4fe;border:1.5px solid #cdbff0;border-radius:16px;padding:14px 18px;margin-top:16px}.b b,.t{font-size:20px;font-weight:600}.b small{font-size:15px;color:#5a5175;margin-right:8px}
+.ln{border-bottom:1.5px solid #b9a6ea;height:38px;font-size:21px;display:flex;align-items:flex-end;padding-bottom:4px}
+.t{margin:20px 0 4px;display:flex;justify-content:space-between}.t span{font-size:16px;color:#5a5175;font-weight:400}
+.s{display:flex;align-items:flex-end;gap:14px;flex:1;max-height:66px}.s i{width:26px;height:26px;border:2.5px solid #6d28d9;border-radius:7px;flex:none;margin-bottom:4px}.s .ln{flex:1}.s .m{flex:none;width:92px}
+.one{background:#e9e0fd;border-radius:14px;padding:0 12px 12px;margin:0 -12px;max-height:82px;flex:1.25}
+.foot{display:flex;justify-content:space-between;font-size:14px;color:#5a5175;margin-top:auto;padding-top:12px}.foot b{color:#170d2c}</style></head><body><section class="page"><div class="disc"></div>
+<h1>צעד אחד בכל פעם</h1><div class="sub">דף לפירוק משימה אחת. חמש דקות, ומתחילים.</div>
+<div class="b"><b>המשימה שמחכה לי</b><div class="ln" data-k="0"></div></div>
+<div class="b"><b>איך זה ייראה כשזה גמור?</b><small>משפט אחד</small><div class="ln" data-k="1"></div></div>
+<div class="t">הצעדים<span>דקות</span></div><div id="st" style="display:flex;flex-direction:column;flex:1;max-height:430px"></div>
+<div class="b"><b>מתי מתחילים?</b><small>"אם..., אני..."</small><div class="ln" data-k="2"></div></div>
+<div class="b" style="background:#fff"><b>נתקעתי? הצעד הקטן יותר הוא:</b><div class="ln" data-k="3"></div></div>
+<div class="foot"><span>את הצעד הראשון עושים קטן במיוחד. שתי דקות זה מספיק.</span><b>tryfoco.com/he</b></div></section><script>
+const X=location.hash==='#dugma',K=X?['הצעת מחיר לנועה','ההצעה נשלחה לנועה במייל','אם סיימתי את הקפה, אני פותחת הצעה קודמת','לכתוב רק את שם הלקוחה']:['','','',''],T=X?[['לפתוח הצעה קודמת ולשכפל',2],['להחליף שם ותאריך',2],['לכתוב מה נועה מקבלת, 3 שורות',10],['להוסיף מחיר ומועד',5],['לקרוא פעם אחת ולשלוח',5],['','']]:Array(6).fill(['','']);
+document.querySelectorAll('[data-k]').forEach(e=>e.textContent=K[e.dataset.k]);T.forEach((t,i)=>{const d=document.createElement('div');d.className='s'+(i?'':' one');d.innerHTML='<i></i><div class="ln"></div><div class="ln m"></div>';d.children[1].textContent=t[0];d.children[2].textContent=t[1];st.append(d)})</script></body></html>

@@ -3,6 +3,12 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
+    slug: 'peruk-mesimot', id: 6923, live: false, date: '29 בדצמבר 2026', short: 'פירוק משימות',
+    title: 'פירוק משימות לצעדים: 7 שיטות, דוגמאות ודף להדפסה',
+    excerpt: 'משימה גדולה תקועה אצלכם ברשימה? כך מפרקים אותה לצעדים קטנים: 7 שיטות מוכרות, 8 דוגמאות מוכנות מהחיים ודף להדפסה בחינם.',
+    image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-peruk-mesimot.png',
+  },
+  {
     slug: 'tismonet-hamitchaze', id: 6900, live: true, date: '29 בדצמבר 2026', short: 'תסמונת המתחזה',
     title: 'תסמונת המתחזה: מה זה, סימנים ומה עוזר',
     excerpt: 'הצלחתם, ועדיין בטוחים שזה היה מזל? מה זו תסמונת המתחזה, למה היא חוזרת גם אחרי הצלחה, מה הקשר ל-ADHD ומה עוזר.',
