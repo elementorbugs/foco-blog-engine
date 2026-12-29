@@ -3,7 +3,7 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
-    slug: 'meshaamem-li', id: 7040, live: false, date: '29 בדצמבר 2026', short: 'משעמם לי',
+    slug: 'meshaamem-li', id: 7040, live: true, date: '29 בדצמבר 2026', short: 'משעמם לי',
     title: 'משעמם לי: למה זה קורה ומה עושים עם שעמום',
     excerpt: 'משעמם לכם? 18 רעיונות לפי הזמן שיש, כפתור שבוחר בשבילכם, ודרכים להתחיל משימה משעממת.',
     image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-meshaamem-li.png',
