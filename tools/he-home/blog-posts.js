@@ -3,7 +3,7 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
-    slug: 'mapat-hashiva', id: 7024, live: false, date: '29 בדצמבר 2026', short: 'מפת חשיבה',
+    slug: 'mapat-hashiva', id: 7024, live: true, date: '29 בדצמבר 2026', short: 'מפת חשיבה',
     title: 'מפת חשיבה: איך מכינים, דוגמאות ודף ריק להורדה',
     excerpt: 'איך מכינים מפת חשיבה בעשר דקות? חמישה שלבים, שתי דוגמאות, דף ריק להדפסה וכלי חינמי לבניית מפה בעברית, בלי הרשמה.',
     image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-mapat-hashiva.png',
