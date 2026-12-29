@@ -8,7 +8,7 @@ module.exports = {
   },
 
   // the explainer paragraph under the four cards (rebuilt word by word for its animation)
-  explainer: 'פוקו הוא אפליקציה לניהול משימות לקשב וריכוז, שנבנתה בשביל התקיעות שלפני ההתחלה. בלי הגדרות ובלי מה ללמוד. מספרים לו ממה מתחמקים, מקבלים צעד קטן אחד שאפשר להתחיל עכשיו, ופוקו נשאר איתכם לאורך העבודה.',
+  explainer: 'יש משימה של עשר דקות שמחכה לכם כבר שבועיים. פוקו הוא אפליקציה לניהול משימות שנבנתה בדיוק בשביל הרגע הזה. מספרים לו מה תקוע, והוא מחזיר צעד ראשון כל כך קטן, שכבר יותר קל להתחיל מלדחות, וגם עוזר לכם לתכנן את היום. ואז הוא נשאר איתכם, עם טיימר ומוזיקה, עד שזה זז.',
 
   // text that stays as it is (store names, app sound names, the reviewer's name)
   keepAsIs: ['App Store', 'Google Play', 'Study', 'Jazzy', 'Chill', 'Rainy', 'Silence', 'Litald123', 'English'],

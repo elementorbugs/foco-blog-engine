@@ -74,7 +74,7 @@ function build(page) {
   const keepAsIs = COMMON.keepAsIs.concat(S.keepAsIs || []);
 
   // word-by-word animated paragraph (homepage)
-  if (S.explainer) html = html.replace(/<p class="fhg-say">[\s\S]*?<\/p>/, () => '<p class="fhg-say">' + S.explainer.split(' ').map((w, i) => '<span class="fhg-w" style="--i:' + i + '">' + enc(w) + '</span>').join(' ') + '</p>');
+  if (S.explainer) html = html.replace(/<p class="fhg-say">[\s\S]*?<\/p>/, () => '<p class="fhg-say" style="text-wrap:pretty">' + S.explainer.split(' ').map((w, i) => '<span class="fhg-w" style="--i:' + i + '">' + enc(w) + '</span>').join(' ') + '</p>');
   if (page.prepare) html = page.prepare(html);
 
   const keys = Object.keys(textMap).map((k) => [norm(k), textMap[k], k]);
