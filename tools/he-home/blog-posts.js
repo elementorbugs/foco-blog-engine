@@ -3,7 +3,7 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
-    slug: 'luach-chazon', id: 7050, live: false, date: '30 בדצמבר 2026', short: 'לוח חזון',
+    slug: 'luach-chazon', id: 7050, live: true, date: '30 בדצמבר 2026', short: 'לוח חזון',
     title: 'לוח חזון: איך מכינים, דוגמאות וכלי חינמי אונליין',
     excerpt: 'איך מכינים לוח חזון, ומה עושים איתו אחר כך? חמישה שלבים, דוגמאות לפי תחום, וכלי חינמי לבניית לוח דיגיטלי עם תמונות.',
     image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-luach-chazon.png',
