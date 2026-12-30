@@ -3,9 +3,9 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
-    slug: 'eich-leheradem-maher', id: 7058, live: false, date: '30 בדצמבר 2026', short: 'איך להירדם',
+    slug: 'eich-leheradem-maher', id: 7058, live: true, date: '30 בדצמבר 2026', short: 'איך להירדם',
     title: 'איך להירדם מהר: מה עושים עכשיו, והאם אפשר ב-2 דקות',
-    excerpt: 'איך להירדם מהר כשהראש מלא מחשבות? מה לעשות עכשיו במיטה, האם אפשר להירדם תוך 2 דקות, ותרגיל כתיבה של 5 דקות שעוזר לפרוק את הראש.',
+    excerpt: 'איך להירדם מהר כשהראש מלא מחשבות? מה לעשות עכשיו במיטה, האם באמת אפשר להירדם תוך 2 דקות, ותרגיל כתיבה של 5 דקות שיכול לעזור לפרוק את הראש.',
     image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-eich-leheradem-maher.png',
   },
   {
