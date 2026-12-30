@@ -296,6 +296,11 @@
       "icon": "https://www.tryfoco.com/wp-content/uploads/2026/12/app-icon-griply.png",
       "appStoreId": 1556692747
     },
+    "alpen": {
+      "name": "Alpen",
+      "icon": "https://www.tryfoco.com/wp-content/uploads/2026/12/app-icon-alpen.png",
+      "appStoreId": 6846815535
+    },
     "remindher": {
       "name": "RemindHer",
       "icon": "https://www.tryfoco.com/wp-content/uploads/2026/12/app-icon-remindher.png"
@@ -318,6 +323,19 @@
   },
   "autoCategory": "see AUTO_RULES in rebuild-app-directory.js: slug words vs/versus/comparison -> compare, alternative(s) -> alternatives, ends in review -> reviews; then the same on the title",
   "cards": [
+    {
+      "slug": "alpen-alarm-review",
+      "title": "Alpen Alarm Review: I Tried the Math Mission",
+      "desc": "Math-mission alarm I tried: free vs Pro, wake check and ADHD mornings.",
+      "cat": "reviews",
+      "need": [
+        "habits",
+        "free"
+      ],
+      "apps": [
+        "alpen"
+      ]
+    },
     {
       "slug": "griply-review",
       "title": "Griply Review: Is It Good for ADHD?",
