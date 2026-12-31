@@ -3,6 +3,12 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
+    slug: 'check-list', id: 7082, live: false, date: '31 בדצמבר 2026', short: 'צ\'ק ליסט',
+    title: 'צ\'ק ליסט: איך מכינים, תבניות מוכנות וכלי להדפסה',
+    excerpt: 'צ\'ק ליסט מוכן לטיסה, ליום החתונה, למעבר דירה וליציאה מהבית. בוחרים תבנית, עורכים ומדפיסים בחינם, ולומדים איך להכין צ\'ק ליסט שבאמת משתמשים בו.',
+    image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-check-list.png',
+  },
+  {
     slug: 'eich-leheradem-maher', id: 7058, live: true, date: '30 בדצמבר 2026', short: 'איך להירדם',
     title: 'איך להירדם מהר: מה עושים עכשיו, והאם אפשר ב-2 דקות',
     excerpt: 'איך להירדם מהר כשהראש מלא מחשבות? מה לעשות עכשיו במיטה, האם באמת אפשר להירדם תוך 2 דקות, ותרגיל כתיבה של 5 דקות שיכול לעזור לפרוק את הראש.',
