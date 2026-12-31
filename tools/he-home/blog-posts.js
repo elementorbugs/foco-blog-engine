@@ -3,7 +3,7 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
-    slug: 'nihul-zman-atzmaim', id: 7112, live: false, date: '31 בדצמבר 2026', short: 'ניהול זמן לעצמאים',
+    slug: 'nihul-zman-atzmaim', id: 7112, live: true, date: '31 בדצמבר 2026', short: 'ניהול זמן לעצמאים',
     title: 'ניהול זמן לעצמאים: איך בונים שבוע כשאין בוס',
     excerpt: 'ניהול זמן לעצמאים בלי שיטות מסובכות: מחשבון שמראה כמה שעות באמת נשארות ללקוחות, שבוע ויום לדוגמה, ודף שבועי חינם להדפסה.',
     image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-nihul-zman-atzmaim.png',
