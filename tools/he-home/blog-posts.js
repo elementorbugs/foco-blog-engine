@@ -3,7 +3,7 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
-    slug: 'check-list', id: 7082, live: false, date: '31 בדצמבר 2026', short: 'צ\'ק ליסט',
+    slug: 'check-list', id: 7082, live: true, date: '31 בדצמבר 2026', short: 'צ\'ק ליסט',
     title: 'צ\'ק ליסט: איך מכינים, תבניות מוכנות וכלי להדפסה',
     excerpt: 'צ\'ק ליסט מוכן לטיסה, ליום החתונה, למעבר דירה וליציאה מהבית. בוחרים תבנית, עורכים ומדפיסים בחינם, ולומדים איך להכין צ\'ק ליסט שבאמת משתמשים בו.',
     image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-check-list.png',
