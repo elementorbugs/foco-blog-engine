@@ -48,7 +48,7 @@ module.exports = [
     prepare(html) {
       const next = '<h2 id="vt-vs-h">';
       if (html.split(next).length !== 2) throw new Error('timer: place for the white noise line not found');
-      return html.replace(next, () => '<p>הרעשים מסביב מפריעים לכם? הפעילו <a href="https://www.tryfoco.com/raash-lavan/">רעש לבן ברקע</a> לפני שמתחילים את הטיימר.</p>' + next);
+      return html.replace(next, () => '<p>הרעשים מסביב מפריעים לכם? הפעילו <a href="https://www.tryfoco.com/raash-lavan/">רעש לבן ברקע</a> לפני שמתחילים את הטיימר.</p><p>רוצים למדוד כמה זמן עבר, ולא כמה נשאר? יש לנו גם <a href="https://www.tryfoco.com/he/stopper/">סטופר אונליין</a>.</p>' + next);
     },
   },
   {
@@ -69,6 +69,11 @@ module.exports = [
           .map(([u, t]) => '<li><a href="https://www.tryfoco.com' + u + '">' + t + '</a></li>').join('') + '</ul>');
       return html;
     },
+  },
+  {
+    // Hebrew only: no English stopwatch, so no "en" (build and deploy skip hreflang for it)
+    key: 'stopper', src: 'pages-live/5565.rendered.html', path: '/he/stopper/', slug: 'stopper', parentSlug: 'he',
+    title: 'סטופר אונליין', strings: require('./stopper.js').strings, prepare: require('./stopper.js').prepare,
   },
   {
     key: 'timer-5', src: 'pages-live/5578.rendered.html', en: '/visual-timer/5-minute/', path: '/he/timer/5-minute/', slug: '5-minute', parentSlug: 'timer',

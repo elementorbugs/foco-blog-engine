@@ -108,7 +108,7 @@ FOCOCHROME, true);
   // Every English page with a Hebrew version points back to it: Google ignores hreflang that only one side carries
   // (Adi, 2026-12-29). Done on the finished HTML, because the timer and focus room pages never call wp_head.
   const S = 'https://www.tryfoco.com';
-  const pairs = PAGES.map((p) => `'${p.en}' => '${p.path}'`).join(', ');
+  const pairs = PAGES.filter((p) => p.en).map((p) => `'${p.en}' => '${p.path}'`).join(', ');
   const enHead = LIVE ? `
 add_action('template_redirect', function () {
 	$pairs = array(${pairs});

@@ -119,7 +119,7 @@ function build(page) {
   html = html.replace(/<a href="https:\/\/www\.tryfoco\.com\/" class="(logo|custom-logo-link)"/g, '<a href="' + SITE + '/he/" class="$1"');
   html = html.replace(/<a class="vt-brand" href="https:\/\/www\.tryfoco\.com\/"/g, '<a class="vt-brand" href="' + SITE + '/he/"');
   html = html.replace(/href="https:\/\/tryfoco\.com\//g, 'href="' + SITE + '/'); // some links skip the www
-  for (const p of PAGES) if (p.en !== '/') html = html.split('href="' + SITE + p.en + '"').join('href="' + SITE + p.path + '"');
+  for (const p of PAGES) if (p.en && p.en !== '/') html = html.split('href="' + SITE + p.en + '"').join('href="' + SITE + p.path + '"');
   html = hebrewOnly(html);
   // inline left alignment beats any stylesheet rule: flip it
   html = html.replace(/text-align:\s*left/g, 'text-align:right');
@@ -131,13 +131,14 @@ function build(page) {
   html = html.replace(/<title>[\s\S]*?<\/title>/, '<title>' + enc(S.seo.title) + '</title>');
   html = html.replace(/<meta name="description"[^>]*>/, '<meta name="description" content="' + enc(S.seo.description) + '"/>');
   html = html.replace(/<meta name="robots"[^>]*>/, LIVE ? '<meta name="robots" content="index, follow, max-image-preview:large"/>' : '<meta name="robots" content="noindex, nofollow"/>');
-  html = html.replace(/<link rel="canonical"[^>]*>/, '<link rel="canonical" href="' + url + '" />' + (LIVE ? hreflang : ''));
+  html = html.replace(/<link rel="canonical"[^>]*>/, '<link rel="canonical" href="' + url + '" />' + (LIVE && page.en ? hreflang : ''));
   html = html.replace(/<meta property="og:locale"[^>]*>/, '<meta property="og:locale" content="he_IL" />');
   html = html.replace(/<meta property="og:url"[^>]*>/, '<meta property="og:url" content="' + url + '" />');
   html = html.replace(/<meta property="og:(title|description)"[^>]*>/g, (m, k) => '<meta property="og:' + k + '" content="' + enc(k === 'title' ? S.seo.title : S.seo.description) + '" />');
   html = html.replace(/<meta name="twitter:(title|description)"[^>]*>/g, (m, k) => '<meta name="twitter:' + k + '" content="' + enc(k === 'title' ? S.seo.title : S.seo.description) + '" />');
   html = html.replace(/<script type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>/g, '');
-  html = html.replace('</head>', '<style id="foco-he">' + require('./he-css.js')() + (S.css ? ' ' + fs.readFileSync(path.join(__dirname, S.css), 'utf8').replace(/\s*\n\s*/g, ' ') : '') + '</style>\n</head>');
+  html = html.replace('</head>', '<style id="foco-he">' + require('./he-css.js')() + (S.css ? ' ' + fs.readFileSync(path.join(__dirname, S.css), 'utf8').replace(/\s*\n\s*/g, ' ') : '') + '</style>\n' + (S.schema || []).map((x) => '<script type="application/ld+json">' + JSON.stringify(x).replace(/</g, '\\u003c') + '</script>\n').join('') + '</head>');
+  if (S.ogImage) html = html.replace(/(<meta (?:property="og:image"|name="twitter:image") content=")[^"]*/g, (m, a) => a + S.ogImage[0]).replace(/(<meta property="og:image:alt" content=")[^"]*/, (m, a) => a + enc(S.ogImage[1]));
 
   if (/—/.test(html.replace(/<(style|script)[\s\S]*?<\/\1>/g, ''))) throw new Error(page.key + ': em dash in the visible page');
   const out = path.join(__dirname, 'dist', page.key + '.html');
