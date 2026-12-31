@@ -3,6 +3,12 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
+    slug: 'omes-mentali', id: 7122, live: false, date: '31 בדצמבר 2026', short: 'עומס מנטלי',
+    title: 'עומס מנטלי: מה זה ואיך מוציאים הכול מהראש',
+    excerpt: 'עומס מנטלי הוא כל מה שהראש מחזיק ברקע. הסבר קצר, כלי שעוזר למיין מה עושים עכשיו, מה נכנס ליומן ומה משחררים, ודף חינם להדפסה.',
+    image: 'https://www.tryfoco.com/wp-content/uploads/2026/12/cover-omes-mentali.png',
+  },
+  {
     slug: 'nihul-zman-atzmaim', id: 7112, live: true, date: '31 בדצמבר 2026', short: 'ניהול זמן לעצמאים',
     title: 'ניהול זמן לעצמאים: איך בונים שבוע כשאין בוס',
     excerpt: 'ניהול זמן לעצמאים בלי שיטות מסובכות: מחשבון שמראה כמה שעות באמת נשארות ללקוחות, שבוע ויום לדוגמה, ודף שבועי חינם להדפסה.',
