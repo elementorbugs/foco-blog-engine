@@ -121,6 +121,8 @@ function build(page) {
   html = html.replace(/href="https:\/\/tryfoco\.com\//g, 'href="' + SITE + '/'); // some links skip the www
   for (const p of PAGES) if (p.en && p.en !== '/') html = html.split('href="' + SITE + p.en + '"').join('href="' + SITE + p.path + '"');
   html = hebrewOnly(html);
+  // Hebrew pages show the Hebrew app banner, never the English one (Adi, 2026-12-31)
+  html = html.replace(/<img [^>]*foco-what-gets-you-moving\.png[^>]*>/g, '<img src="' + SITE + '/wp-content/uploads/2026/12/foco-baner-ivrit-2.webp" alt="אפליקציית פוקו בעברית: יומן עם משימות, הכנת מצגת שמפורקת לצעדים עם זמן, ובחירת מוזיקה לריכוז" width="1600" height="800" loading="lazy">');
   // inline left alignment beats any stylesheet rule: flip it
   html = html.replace(/text-align:\s*left/g, 'text-align:right');
 
