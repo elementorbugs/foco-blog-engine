@@ -3,6 +3,12 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
+    slug: 'produktiviyut', id: 7183, live: false, date: '2 בינואר 2027', short: 'פרודוקטיביות',
+    title: 'פרודוקטיביות: מה זה ואיך להספיק יותר ביום',
+    excerpt: 'להיות פרודוקטיבי זה לא להיות עסוק, אלא לקדם את מה שחשוב. פירוש קצר, דוגמה ליום פרודוקטיבי, 6 דרכים להספיק יותר וכלי חינמי לרישום מה שעשיתם היום.',
+    image: 'https://www.tryfoco.com/wp-content/uploads/2027/01/cover-produktiviyut.png',
+  },
+  {
     slug: 'omes-mentali', id: 7122, live: true, date: '31 בדצמבר 2026', short: 'עומס מנטלי',
     title: 'עומס מנטלי: מה זה ואיך מוציאים הכול מהראש',
     excerpt: 'עומס מנטלי הוא כל מה שהראש מחזיק ברקע. הסבר קצר, כלי שעוזר למיין מה עושים עכשיו, מה נכנס ליומן ומה משחררים, ודף חינם להדפסה.',
