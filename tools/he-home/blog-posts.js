@@ -3,6 +3,24 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
+    slug: 'aplikatziot-nihul-zman', id: 7227, live: false, date: '2 בינואר 2027', short: 'אפליקציות לניהול זמן',
+    title: '5 אפליקציות מנצחות לניהול זמן',
+    excerpt: '5 אפליקציות לניהול זמן: מה בחינם, מה בעברית ואיך לבחור אחת לפי מה שמפריע לכם. יומן Google, Any.do, Structured, Toggl ופוקו.',
+    image: 'https://www.tryfoco.com/wp-content/uploads/2027/01/cover-aplikatziot-nihul-zman.png',
+  },
+  {
+    slug: 'aplikatziot-lefokus', id: 7250, live: false, date: '2 בינואר 2027', short: 'אפליקציות לפוקוס',
+    title: '6 האפליקציות הכי טובות לפוקוס וריכוז',
+    excerpt: '6 אפליקציות לפוקוס וריכוז: טיימר בעברית, חסימת אפליקציות, מוזיקה לעבודה ועזרה להתחיל. מה כל אחת עושה, כמה היא עולה ולמי היא מתאימה.',
+    image: 'https://www.tryfoco.com/wp-content/uploads/2027/01/cover-aplikatziot-lefokus.png',
+  },
+  {
+    slug: 'aplikatziot-produktiviyut', id: 7252, live: false, date: '2 בינואר 2027', short: 'אפליקציות לפרודוקטיביות',
+    title: '7 האפליקציות הכי טובות לשיפור הפרודוקטיביות',
+    excerpt: '7 אפליקציות לשיפור הפרודוקטיביות: משימות, פתקים, הרגלים ו-AI. מה בחינם, מה בעברית, ואיך לבחור בלי להעמיס.',
+    image: 'https://www.tryfoco.com/wp-content/uploads/2027/01/cover-aplikatziot-produktiviyut.png',
+  },
+  {
     slug: 'shaon-meorer', id: 7192, live: true, date: '2 בינואר 2027', short: 'שעון מעורר',
     title: 'שעון מעורר בטלפון: איך מגדירים ומה עושים כשלא קמים',
     excerpt: 'איך מגדירים שעון מעורר באייפון, באנדרואיד ובסמסונג, מה בודקים כשהוא לא מצלצל, ואילו אפליקציות בעברית מתאימות למי שמכבה את השעון וחוזר לישון. כולל כלי בדיקה קצר.',
