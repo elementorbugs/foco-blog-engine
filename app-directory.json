@@ -323,10 +323,26 @@
     "impulse": {
       "name": "Impulse",
       "icon": "https://www.tryfoco.com/wp-content/uploads/2027/01/app-icon-impulse.png"
+    },
+    "nibble": {
+      "name": "Nibble",
+      "icon": "https://www.tryfoco.com/wp-content/uploads/2027/01/app-icon-nibble.png"
     }
   },
   "autoCategory": "see AUTO_RULES in rebuild-app-directory.js: slug words vs/versus/comparison -> compare, alternative(s) -> alternatives, ends in review -> reviews; then the same on the title",
   "cards": [
+    {
+      "slug": "nibble-app-review",
+      "title": "Nibble App Review: Is It Legit and Worth It?",
+      "desc": "Short lessons instead of scrolling: prices, the free trial and the refund rules.",
+      "cat": "reviews",
+      "need": [
+        "focus"
+      ],
+      "apps": [
+        "nibble"
+      ]
+    },
     {
       "slug": "impulse-app-review",
       "title": "Impulse App Review: Is It Legit and Worth It?",
