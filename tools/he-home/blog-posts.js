@@ -3,7 +3,7 @@
 // Hebrew menu and footer and keeps them out of the English blog. Add every new Hebrew post here.
 module.exports = [
   {
-    slug: 'shaon-meorer', id: 7192, live: false, date: '2 בינואר 2027', short: 'שעון מעורר',
+    slug: 'shaon-meorer', id: 7192, live: true, date: '2 בינואר 2027', short: 'שעון מעורר',
     title: 'שעון מעורר בטלפון: איך מגדירים ומה עושים כשלא קמים',
     excerpt: 'איך מגדירים שעון מעורר באייפון, באנדרואיד ובסמסונג, מה בודקים כשהוא לא מצלצל, ואילו אפליקציות בעברית מתאימות למי שמכבה את השעון וחוזר לישון. כולל כלי בדיקה קצר.',
     image: 'https://www.tryfoco.com/wp-content/uploads/2027/01/cover-shaon-meorer.png',
