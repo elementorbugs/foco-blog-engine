@@ -319,10 +319,26 @@
       "name": "Huckleberry",
       "icon": "https://www.tryfoco.com/wp-content/uploads/2026/12/app-icon-huckleberry.png",
       "appStoreId": 1169136078
+    },
+    "impulse": {
+      "name": "Impulse",
+      "icon": "https://www.tryfoco.com/wp-content/uploads/2027/01/app-icon-impulse.png"
     }
   },
   "autoCategory": "see AUTO_RULES in rebuild-app-directory.js: slug words vs/versus/comparison -> compare, alternative(s) -> alternatives, ends in review -> reviews; then the same on the title",
   "cards": [
+    {
+      "slug": "impulse-app-review",
+      "title": "Impulse App Review: Is It Legit and Worth It?",
+      "desc": "Brain games and an IQ test: real prices, ads and how to cancel.",
+      "cat": "reviews",
+      "need": [
+        "focus"
+      ],
+      "apps": [
+        "impulse"
+      ]
+    },
     {
       "slug": "alpen-alarm-review",
       "title": "Alpen Alarm Review: I Tried the Math Mission",
